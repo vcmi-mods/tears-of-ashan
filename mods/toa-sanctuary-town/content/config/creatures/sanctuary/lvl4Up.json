@@ -57,7 +57,7 @@
 				"type" : "FLYING"
 			},
 			"painMirror" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "fireShield",
 				"val" : 20,
 				"description" : "{Pain Mirror}\nReflects 20% of incoming melee damage back to the attacker.",

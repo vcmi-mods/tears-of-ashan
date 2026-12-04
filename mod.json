@@ -2,13 +2,16 @@
 	"name" : "Tears of Ashan",
 	"author" : "Aphra; see website for full list of credits!",
 	"contact" : "https://sites.google.com/view/tearsofashan/home",
-	"version" : "1.8.00",
+	"version" : "1.8.01",
 	"modType" : "Expansion",
 	"compatibility" : {
 		"min" : "1.7.3"
 	},
 
 	"changelog" : {
+		"Public Beta 1.8.01" : [
+			"Renamed COMBAT_EVENT_TRIGGER to BATTLE_EVENT_TRIGGER so battle abilities resolve on VCMI 1.8"
+		],
 		"Public Beta 1.8.00" : [
 			"Added the Forge, Sanctuary, Cathedral, and Dwarven Bulwark (Crownwork) factions as submods",
 			"Added the Dark Mode submod",

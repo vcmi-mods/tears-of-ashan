@@ -33,7 +33,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"fireShield" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "fireShield",
 					"val" : 20
 				}
