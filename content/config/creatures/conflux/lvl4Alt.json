@@ -59,7 +59,7 @@
 				"icon" : "zvs/Lib1.res/vulnerabilitywater.png"
 			},
 			"fireShield" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "fireShield",
 				"val" : 25
 			}

@@ -46,7 +46,8 @@
 			"Altered the effects of the Fear spell",
 			"New Old Spells version of Fear has been disabled to avoid configuration and formatting issues",
 			"Updated assorted texts",
-			"Fixed various bonus icons not displaying correctly"
+			"Fixed various bonus icons not displaying correctly",
+			"Renamed COMBAT_EVENT_TRIGGER to BATTLE_EVENT_TRIGGER so battle abilities resolve on VCMI 1.8 (thank you, Vita)"
 		],
 		"Public Beta 1.7.13" : [
 			"Updated to VCMI 1.8 format"
