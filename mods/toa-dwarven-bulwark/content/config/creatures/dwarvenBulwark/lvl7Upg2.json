@@ -51,7 +51,7 @@
 				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
 			"fireShield" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "fireShield",
 				"val" : 20
 			},
@@ -60,7 +60,7 @@
 				"subtype" : "spellSchool.fire"
 			},
 			"liquidFlameBreath" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "liquidFlameBreath",
 				"val" : 100,
 				"description" : "{Liquid Flame Breath}\nSpews liquid flames over the enemy unit after attacking (25 Damage per Lava Dragon).",

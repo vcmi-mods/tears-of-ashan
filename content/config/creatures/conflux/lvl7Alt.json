@@ -43,7 +43,7 @@
 				"val" : 1
 			},
 			"rebirth" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "rebirth",
 				"addInfo" : {
 					"guaranteed" : false
@@ -60,7 +60,7 @@
 				"val" : 0
 			},
 			"fireShield" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "fireShield",
 				"val" : 30
 			}
