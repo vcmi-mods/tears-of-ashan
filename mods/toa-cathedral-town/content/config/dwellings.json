@@ -11,7 +11,7 @@
 				"guards" : false,
 				"sounds" : {
 					"ambient" : [
-						"LOOPCAMP"
+						"LOOPTAV"
 					]
 				},
 				"visit" : [
@@ -38,7 +38,7 @@
 				"guards" : false,
 				"sounds" : {
 					"ambient" : [
-						"LOOPVENT"
+						"LOOPPIKE"
 					]
 				},
 				"visit" : [
@@ -64,7 +64,7 @@
 				"guards" : false,
 				"sounds" : {
 					"ambient" : [
-						"LOOPFIRE"
+						"LOOPARCH"
 					]
 				},
 				"visit" : [
@@ -91,7 +91,7 @@
 				"guards" : false,
 				"sounds" : {
 					"ambient" : [
-						"LOOPOGRE"
+						"LOOPGATE"
 					]
 				},
 				"visit" : [
@@ -118,7 +118,7 @@
 				"guards" : true,
 				"sounds" : {
 					"ambient" : [
-						"LOOPAIR"
+						"LOOPMONK"
 					]
 				},
 				"visit" : [
@@ -145,7 +145,7 @@
 				"guards" : true,
 				"sounds" : {
 					"ambient" : [
-						"LOOPNAGA"
+						"LOOPSHRIN"
 					]
 				},
 				"visit" : [
@@ -172,7 +172,7 @@
 				"guards" : true,
 				"sounds" : {
 					"ambient" : [
-						"LOOPMON2"
+						"LOOPGATE"
 					]
 				},
 				"visit" : [
