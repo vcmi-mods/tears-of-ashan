@@ -7,7 +7,6 @@
 		},
 		"level" : 5,
 		"power" : 1,
-
 		"defaultGainChance" : 10,
 		"gainChance" : {
 			"rampart" : 0,
