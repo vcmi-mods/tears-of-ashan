@@ -19,8 +19,8 @@
 		"images" : {
 			"small" : "heroes/bulwark/karli/portraitSmall.png",
 			"large" : "heroes/bulwark/karli/portraitLarge.png",
-			"specialtySmall" : "heroes/specialtySmall/Jotunns.png",
-			"specialtyLarge" : "heroes/specialtyLarge/Jotunns.png"
+			"specialtySmall" : "heroes/specialtySmall/Spearwielders (H5).png",
+			"specialtyLarge" : "heroes/specialtyLarge/Spearwielders (H5).png"
 		},
 
 		"skills" : [

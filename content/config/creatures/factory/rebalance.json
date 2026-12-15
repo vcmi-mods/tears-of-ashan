@@ -99,12 +99,12 @@
 			},
 			"castDetonation" : {
 				"type" : "SPELLCASTER",
-				"subtype" : "detonates02",
+				"subtype" : "abilityDetonation",
 				"val" : 0
 			},
 			"detonationPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",
-				"subtype" : "detonates02",
+				"subtype" : "abilityDetonation",
 				"val" : 25
 			},
 			"castCount" : {
