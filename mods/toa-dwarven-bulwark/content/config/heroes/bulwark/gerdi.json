@@ -19,8 +19,8 @@
 		"images" : {
 			"small" : "heroes/bulwark/gerdi/portraitSmall.png",
 			"large" : "heroes/bulwark/gerdi/portraitLarge.png",
-			"specialtySmall" : "heroes/specialtySmall/Jotunns.png",
-			"specialtyLarge" : "heroes/specialtyLarge/Jotunns.png"
+			"specialtySmall" : "heroes/specialtySmall/Thanes (H5).png",
+			"specialtyLarge" : "heroes/specialtyLarge/Thanes (H5).png"
 		},
 
 		"skills" : [
