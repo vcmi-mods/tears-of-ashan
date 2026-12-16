@@ -44,7 +44,7 @@
 				"onVisitedMessage" : "You have found what was once a Dragon Dreamland, but it has been deserted for some time.",
 				"visitMode" : "once",
 				"selectMode" : "selectFirst",
-				"guardsLayout" : "creatureBankfairieDragon",
+				"guardsLayout" : "creatureBankFairieDragon",
 				"rewards" : [
 					{
 						"message" : 34,
