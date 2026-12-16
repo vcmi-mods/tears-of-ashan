@@ -14,7 +14,10 @@
 			"Added the Dark Mode submod",
 			"Merged the Ashan Menu submod into Tears of Ashan; TOA now conflicts with alternate menu mods",
 			"Renamed mods with categories for easier organising and legibility",
-			"Updated the Courtyard compatibility submod with balanced starting armies",
+			"Updated the Courtyard Compatibility submod with balanced starting armies",
+			"Updated the Factional Neutral Dragons submod with compatibility for the Crownwork",
+			"Added new creature banks: Dragon Dreamland (Faerie Dragons), Dragon Dystopia (Dracoliches),",
+			"Added a new creature bank to the Crownwork submod: Dragon Frosthome (Azure Dragons)",
 			"Added the Sanctuary campaign",
 			"Pikeman line gains Long Weapon",
 			"Crossbowman Damage 3–5 → 3–4",
@@ -33,6 +36,11 @@
 			"Hell Steed Cost 1100 → 1000",
 			"Hell Stallion Damage 20–24 → 20–30",
 			"Renamed Seamen to Privateers",
+			"Peasants have been rebalanced",
+			"Leprechaun Cost 100 → 120",
+			"Faerie Dragons are now correctly Level 10",
+			"Dragon Mech Cost 40000 + 15M + 15S → 30000 + 15M + 15S",
+			"Griffin Bastion only requires the Guardhouse instead of the Blacksmith & Barracks",
 			"Dendroid Arches Cost 2500 → 2000/10W",
 			"Upg. Dendroid Arches Cost 1500 → 2000/5W",
 			"Labyrinth Cost 4000/10O/10G → 4000/10O/5G",
@@ -973,7 +981,10 @@
 		"config/marketOfTime.json",
 		"config/seafaringAcademy.json",
 		"config/university.json",
-		"config/witchHut.json"
+		"config/witchHut.json",
+		
+		"config/banks/dracolichBank.json",
+		"config/banks/faerieDragonBank.json"
 	],
 
 	"scripts" : {
@@ -985,16 +996,78 @@
 	},
 
 	"settings" : {
+		"heroes" : {
+			"skillPerHero" : 10,
+			"levelupTotalSkillsAmount" : 3
+		},
 		"combat" : {
 			"badLuckChance" : [
 				2,
 				4,
 				6
-			]
-		},
-		"heroes" : {
-			"skillPerHero" : 10,
-			"levelupTotalSkillsAmount" : 3
+			],
+			"layouts" : {
+				"creatureBankDracolich" : {
+					"tacticsAllowed" : false,
+					"obstaclesAllowed" : false,
+					"attackerCommander" : 86,
+					"defenderCommander" : 83,
+					"attackerUnits" : [
+						57,
+						61,
+						90,
+						93,
+						96,
+						125,
+						129
+					],
+					"attackerWarMachines" : [
+						52,
+						18,
+						154,
+						120
+					],
+					"defenderUnits" : [
+						15,
+						185,
+						172,
+						2,
+						8,
+						174,
+						181
+					]
+				},
+				"creatureBankFaerieDragon" : {
+					"tacticsAllowed" : false,
+					"obstaclesAllowed" : false,
+					"attackerCommander" : 86,
+					"defenderCommander" : 83,
+					"attackerUnits" : [
+						57,
+						61,
+						90,
+						93,
+						96,
+						125,
+						129
+					],
+					"attackerWarMachines" : [
+						52,
+						18,
+						154,
+						120
+					],
+					"defenderUnits" : [
+						15,
+						185,
+						172,
+						2,
+						8,
+						174,
+						181
+					]
+				}
+			}
 		}
 	},
 

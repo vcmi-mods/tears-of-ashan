@@ -276,6 +276,14 @@
 						]
 					]
 				},
+				"dwellingLvl3" : {
+					"requires#override" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						]
+					]
+				},
 				"dwellingUpLvl3" : {
 					"description" : "The Griffin Tower allows you to recruit Royal Griffins and Battle Griffins."
 				},

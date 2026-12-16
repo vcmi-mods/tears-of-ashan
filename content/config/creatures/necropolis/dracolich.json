@@ -66,14 +66,15 @@
 			},
 			"dragonSkeleton" : {
 				"type" : "SKELETON_TRANSFORMER_TARGET",
-				"subtype" : "boneDragon"
+				"subtype" : "dracolichAU"
 			},
 			"canShoot" : {
 				"type" : "SHOOTER"
 			},
 			"deathCloud" : {
 				"type" : "SPELL_LIKE_ATTACK",
-				"subtype" : "deathCloud"
+				"subtype" : "deathCloud",
+				"icon" : "zvs/Lib1.res/deathcloudattack.png"
 			},
 			"magicResistance" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",

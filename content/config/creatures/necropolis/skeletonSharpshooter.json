@@ -38,7 +38,11 @@
 			},
 			"noWallPenalty" : {
 				"type" : "NO_WALL_PENALTY"
-			}
+			},
+			"remainSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "skeletonSharpshooterAU"
+			},
 		},
 		"graphics" : {
 			"animation" : "creatures/necropolis/battle/skeletonSharpshooter.def",

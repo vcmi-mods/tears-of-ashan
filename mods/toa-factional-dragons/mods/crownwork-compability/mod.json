@@ -1,0 +1,16 @@
+{
+	"name" : "Crownwork Compatibility",
+	"author" : "Aphra",
+	"contact" : "",
+	"description" : "Moves Azure Dragons to Crownwork if enabled.",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+
+	"depends" : [
+		"tears-of-ashan.toa-dwarven-bulwark"
+	],
+
+	"creatures" : [
+		"config/enabled.json"
+	]
+}

@@ -1,0 +1,16 @@
+{
+	"name" : "Crownwork Original Background Compatibility",
+	"author" : "Aphra",
+	"contact" : "",
+	"description" : "Changes the portrait of the Azure Dragon back to that of the HOTA Bulwark.",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+
+	"depends" : [
+		"tears-of-ashan.toa-dwarven-bulwark.original-backgrounds"
+	],
+
+	"creatures" : [
+		"config/enabled.json"
+	]
+}
