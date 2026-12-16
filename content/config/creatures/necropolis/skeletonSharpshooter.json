@@ -42,7 +42,7 @@
 			"remainSkeleton" : {
 				"type" : "SKELETON_TRANSFORMER_TARGET",
 				"subtype" : "skeletonSharpshooterAU"
-			},
+			}
 		},
 		"graphics" : {
 			"animation" : "creatures/necropolis/battle/skeletonSharpshooter.def",

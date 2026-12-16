@@ -35,7 +35,7 @@
 				"description" : "{Generates Gold}\nPeasants produce 2 Gold per unit per day."
 			}
 		}
-	},	
+	},
 	"core:boar" : {
 		"name" : {
 			"singular" : "Boar Rider",
