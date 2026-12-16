@@ -19,7 +19,7 @@
 		"aiValue" : 90000,
 		"fightValue" : 75000,
 		"cost" : {
-			"gold" : 40000,
+			"gold" : 30000,
 			"mercury" : 15,
 			"sulfur" : 15
 		},
@@ -33,6 +33,9 @@
 				"type" : "KING",
 				"val" : 3,
 				"valueType" : "ADDITIVE_VALUE"
+			},
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
 			},
 			"mechanical" : {
 				"type" : "MECHANICAL"

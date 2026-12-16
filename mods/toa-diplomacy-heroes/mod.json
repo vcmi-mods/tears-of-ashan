@@ -2,7 +2,7 @@
 	"name" : "Gameplay: Enable Diplomacy Specialists",
 	"author" : "Aphra",
 	"contact" : "",
-	"description" : "Enables Biara, Markal, Melchior, and Oidana. Also enables Diane if Cathedral is installed and Jun if Sanctuary is installed.",
+	"description" : "Enables Biara, Markal, Melchior, and Oidana. Also enables Diane if Cathedral is enabled and Jun if Sanctuary is enabled.",
 	"version" : "1.0.0",
 	"modType" : "Heroes",
 

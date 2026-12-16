@@ -9,17 +9,17 @@
 		"attack" : 17,
 		"defense" : 13,
 		"damage" : {
-			"min" : 20,
-			"max" : 30
+			"min" : 25,
+			"max" : 35
 		},
-		"hitPoints" : 160,
+		"hitPoints" : 120,
 		"speed" : 8,
 		"growth" : 2,
 		"aiValue" : 3250,
 		"fightValue" : 2675,
 		"cost" : {
 			"gold" : 1800,
-			"mercury" : 1
+			"sulfur" : 1
 		},
 		"advMapAmount" : {
 			"min" : 5,
