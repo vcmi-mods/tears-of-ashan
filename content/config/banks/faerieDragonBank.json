@@ -1,7 +1,7 @@
 {
 	"core:creatureBank" : {
 		"types" : {
-			"fairieDragonBank" : {
+			"faerieDragonBank" : {
 				"name" : "Dragon Dreamland",
 				"templates" : {
 					"base" : {
