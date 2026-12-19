@@ -47,7 +47,7 @@
 				"subtype" : "spell.animateDead",
 				"val" : 2,
 				"description" : "{Spellcaster}\nCan cast Advanced Animate Dead (40% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/animatedead2.png"
+				"icon" : "bonuses/spellBonusIcons/earthAnimateDead2.png"
 			},
 			"animateDeadPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",

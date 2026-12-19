@@ -56,7 +56,7 @@
 				"subtype" : "incendiaryShell",
 				"val" : 1,
 				"description" : "{Incendiary Shell}\nCan fire an incendiary rocket thrice per combat (Expert Fireball (50%) after shooting).",
-				"icon" : "zvs/Lib1.res/spellsSOD/fireball3.png"
+				"icon" : "bonuses/spellBonusIcons/fireFireball3.png"
 			},
 			"incendiaryShellDuration" : {
 				"type" : "CREATURE_ENCHANT_POWER",

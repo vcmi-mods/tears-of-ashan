@@ -41,7 +41,7 @@
 					2
 				],
 				"description" : "{Cast After Attack}\nHas a 20% chance to cast Advanced Disrupting Ray after attacking (3 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/disruptingray2.png"
+				"icon" : "bonuses/spellBonusIcons/airDisruptingRay2.png"
 			},
 			"spellPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",

@@ -49,7 +49,7 @@
 					0,
 					2
 				],
-				"icon" : "zvs/Lib1.res/spellsSOD/curse2",
+				"icon" : "bonuses/spellBonusIcons/fireCurse2",
 				"description" : "{Cast After Attack}\nHas a 30% chance to cast Advanced Curse after attacking."
 			},
 			"fearsome" : {

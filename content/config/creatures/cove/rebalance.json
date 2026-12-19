@@ -168,7 +168,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Basic Weakness after attacking.",
-				"icon" : "zvs/Lib1.res/spellsSOD/weakness1"
+				"icon" : "bonuses/spellBonusIcons/waterWeakness1"
 			},
 			"castsDisruptingRay" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -180,7 +180,7 @@
 					1
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Basic Disrupting Ray after attacking.",
-				"icon" : "zvs/Lib1.res/spellsSOD/disruptingray1"
+				"icon" : "bonuses/spellBonusIcons/airDisruptingRay1"
 			}
 		}
 	},
@@ -213,7 +213,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Advanced Weakness after attacking.",
-				"icon" : "zvs/Lib1.res/spellsSOD/weakness2"
+				"icon" : "bonuses/spellBonusIcons/waterWeakness2"
 			},
 			"castsDisruptingRay" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -225,7 +225,7 @@
 					1
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Advanced Disrupting Ray after attacking.",
-				"icon" : "zvs/Lib1.res/spellsSOD/disruptingray2"
+				"icon" : "bonuses/spellBonusIcons/airDisruptingRay2"
 			}
 		}
 	},

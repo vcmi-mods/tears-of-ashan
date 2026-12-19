@@ -71,7 +71,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 50% chance to cast Advanced Weakness after attacking",
-				"icon" : "zvs/Lib1.res/spellsSOD/weakness2"
+				"icon" : "bonuses/spellBonusIcons/waterWeakness2"
 			}
 			//"holyWordVulnerablity" : { POINTLESS UNTIL LIGHT DAMAGE SPELLS ARE MADE
 			//	"type" : "MORE_DAMAGE_FROM_SPELL",

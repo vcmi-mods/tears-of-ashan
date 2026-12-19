@@ -52,7 +52,7 @@
 					2
 				],
 				"description" : "{Cast Before Attack}\nCasts Basic Death Ripple before attacking (10% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/deathripple1.png"
+				"icon" : "bonuses/spellBonusIcons/darkDeathRipple1.png"
 			},
 			"spellPower" : {
 				"type" : "CREATURE_SPELL_POWER",

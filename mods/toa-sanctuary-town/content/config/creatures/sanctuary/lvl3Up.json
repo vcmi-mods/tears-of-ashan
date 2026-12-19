@@ -74,14 +74,14 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Advanced Slow after attacking.",
-				"icon" : "zvs/Lib1.res/spellsSOD/slow2"
+				"icon" : "bonuses/spellBonusIcons/earthSlow2"
 			},
 			"resurrects" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.resurrection",
 				"val" : 2,
 				"description" : "{Spellcaster}\nCan cast Advanced Resurrection (15% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/resurrect2.png"
+				"icon" : "bonuses/spellBonusIcons/earthResurrection2.png"
 			},
 			"resurrectionPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",

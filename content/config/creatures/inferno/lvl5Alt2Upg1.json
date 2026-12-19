@@ -64,7 +64,8 @@
 				"type" : "SPELLCASTER",
 				"subtype" : "puppetMaster",
 				"val" : 3,
-				"description" : "{Spellcaster}\nCan cast Expert Puppet Master (3 Power)."
+				"description" : "{Spellcaster}\nCan cast Expert Puppet Master (3 Power).",
+				"icon" : "bonuses/spellBonusIcons/darkPuppetMaster3"
 			},
 			"puppetPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",

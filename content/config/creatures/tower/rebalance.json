@@ -93,7 +93,7 @@
 					1
 				],
 				"description" : "{Cast After Attack}\nHas a 40% chance to cast Advanced Magic Arrow after attacking (60% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/magicarrow2.png"
+				"icon" : "bonuses/spellBonusIcons/allMagicArrow2.png"
 			},
 			"spellPower" : {
 				"type" : "CREATURE_SPELL_POWER",

@@ -82,7 +82,7 @@
 				"subtype" : "frostRing",
 				"val" : 1,
 				"description" : "{Spellcaster}\nCan cast Basic Frost Ring (50% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/frostring1.png"
+				"icon" : "bonuses/spellBonusIcons/waterFrostRing1.png"
 			},
 			"frostRingPower" : {
 				"type" : "CREATURE_SPELL_POWER",

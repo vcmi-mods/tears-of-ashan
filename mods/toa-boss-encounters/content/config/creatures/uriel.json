@@ -54,7 +54,7 @@
 				"subtype" : "spell.resurrection",
 				"val" : 3,
 				"description" : "{Spellcaster}\nCan cast Expert Resurrection (1000% Power)",
-				"icon" : "zvs/Lib1.res/spellsSOD/resurrect3.png"
+				"icon" : "bonuses/spellBonusIcons/earthResurrection3.png"
 			},
 			"resurrectionPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",
@@ -66,7 +66,7 @@
 				"subtype" : "prayer",
 				"val" : 3,
 				"description" : "{Spellcaster}\nCan cast Expert Prayer (10 Power)",
-				"icon" : "zvs/Lib1.res/spellsSOD/prayer3.png"
+				"icon" : "bonuses/spellBonusIcons/lightPrayer3.png"
 			},
 			"prayerPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",
@@ -78,7 +78,7 @@
 				"subtype" : "spell.cure",
 				"val" : 3,
 				"description" : "{Spellcaster}\nCan cast Expert Cure (1000% Power)",
-				"icon" : "zvs/Lib1.res/spellsSOD/cure3.png"
+				"icon" : "bonuses/spellBonusIcons/waterCure3.png"
 			},
 			"curePower" : {
 				"type" : "SPECIFIC_SPELL_POWER",

@@ -39,6 +39,16 @@
 			"disruptingRayImmunity" : {
 				"type" : "SPELL_IMMUNITY",
 				"subtype" : "disruptingRay"
+			},
+			"slayer" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "slayer"
+				},
+				"val" : 1,
+				"description" : "{Enchanted}\nPermanently affected by Basic Slayer.",
+				"icon" : "bonuses/spellBonusIcons/fireSlayer1.png"
 			}
 		},
 		"graphics" : {

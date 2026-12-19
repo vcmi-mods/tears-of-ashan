@@ -34,7 +34,7 @@
 				"subtype" : "bless",
 				"val" : 3,
 				"description" : "{Spellcaster}\nCan cast Expert Bless (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/bless3.png"
+				"icon" : "bonuses/spellBonusIcons/lightDivineStrength3.png"
 			},
 			"blessPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",

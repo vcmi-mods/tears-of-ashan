@@ -49,7 +49,7 @@
 					2,
 					2
 				],
-				"icon" : "zvs/Lib1.res/spellsSOD/blind2.png"
+				"icon" : "bonuses/spellBonusIcons/lightBlind2.png"
 			},
 			"spellPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",

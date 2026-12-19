@@ -67,7 +67,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Advanced Misfortune after attacking (3 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/misfortune2.png"
+				"icon" : "bonuses/spellBonusIcons/darkMisfortune2.png"
 			}
 		},
 		"graphics" : {
