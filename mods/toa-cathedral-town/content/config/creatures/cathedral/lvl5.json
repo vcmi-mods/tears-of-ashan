@@ -41,7 +41,7 @@
 				"subtype" : "prayer",
 				"val" : 2,
 				"description" : "{Spellcaster}\nCan cast Advanced Prayer (3 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/prayer2.png"
+				"icon" : "bonuses/spellBonusIcons/lightPrayer2.png"
 			},
 			"prayerPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",

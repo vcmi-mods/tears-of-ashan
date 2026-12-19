@@ -48,7 +48,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Basic Disrupting Ray after attacking.",
-				"icon" : "zvs/Lib1.res/spellsSOD/disruptingray1"
+				"icon" : "bonuses/spellBonusIcons/airDisruptingRay1"
 			}
 		},
 		"graphics" : {

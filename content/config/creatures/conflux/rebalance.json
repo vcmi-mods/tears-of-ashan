@@ -50,7 +50,7 @@
 				"subtype" : "cure",
 				"val" : 1,
 				"description" : "{Spellcaster}\nCan cast Basic Cure (5% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/cure1.png"
+				"icon" : "bonuses/spellBonusIcons/waterCure1.png"
 			},
 			"curePower" : {
 				"type" : "SPECIFIC_SPELL_POWER",
@@ -397,7 +397,7 @@
 				"subtype" : "fireShield",
 				"val" : 1,
 				"description" : "{Spellcaster}\nCan cast Basic Fire Shield (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/fireshield1.png"
+				"icon" : "bonuses/spellBonusIcons/fireFireShield1.png"
 			},
 			"fireShieldPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",

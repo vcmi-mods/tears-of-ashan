@@ -51,7 +51,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 15% chance to cast Expert Blind after attacking (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/blind3"
+				"icon" : "bonuses/spellBonusIcons/lightBlind3"
 			},
 			"castsCurse" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -63,7 +63,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 15% chance to cast Advanced Curse after attacking (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/curse2"
+				"icon" : "bonuses/spellBonusIcons/fireCurse2"
 			},
 			"castsDisruptingRay" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -75,7 +75,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 15% chance to cast Expert Disrupting Ray after attacking (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/disruptingray3"
+				"icon" : "bonuses/spellBonusIcons/airDisruptingRay3"
 			},
 			"castsMisfortune" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -87,7 +87,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 15% chance to cast Advanced Misfortune after attacking (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/misfortune2"
+				"icon" : "bonuses/spellBonusIcons/darkMisfortune2"
 			},
 			"castsSlow" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -99,7 +99,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 15% chance to cast Advanced Slow after attacking (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/slow2"
+				"icon" : "bonuses/spellBonusIcons/earthSlow2"
 			},
 			"castsSorrow" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -111,7 +111,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 15% chance to cast Advanced Sorrow after attacking (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/sorrow2"
+				"icon" : "bonuses/spellBonusIcons/darkSorrow2"
 			},
 			"castsWeakness" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -123,7 +123,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 15% chance to cast Advanced Weakness after attacking (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/weakness2"
+				"icon" : "bonuses/spellBonusIcons/waterWeakness2"
 			},
 			"spellPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",

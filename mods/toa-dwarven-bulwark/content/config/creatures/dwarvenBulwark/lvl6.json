@@ -45,7 +45,7 @@
 					1
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Advanced Lightning Bolt after attacking (8 Damage per Thane).",
-				"icon" : "zvs/Lib1.res/spellsSOD/lightningbolt2.png"
+				"icon" : "bonuses/spellBonusIcons/airLightningBolt2.png"
 			},
 			"thunderPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",

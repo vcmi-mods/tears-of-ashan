@@ -52,7 +52,7 @@
 				"subtype" : "landMine",
 				"val" : 1,
 				"description" : "{Spellcaster}\nCan cast Basic Land Mine (5% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/landmine1.png"
+				"icon" : "bonuses/spellBonusIcons/fireLandMine1.png"
 			},
 			"landMinePower" : {
 				"type" : "CREATURE_SPELL_POWER",

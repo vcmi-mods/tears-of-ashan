@@ -41,7 +41,7 @@
 				"subtype" : "spell.resurrection",
 				"val" : 2,
 				"description" : "{Spellcaster}\nCan cast Advanced Resurrection (25% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/resurrect2.png"
+				"icon" : "bonuses/spellBonusIcons/earthResurrection2.png"
 			},
 			"resurrectionPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",

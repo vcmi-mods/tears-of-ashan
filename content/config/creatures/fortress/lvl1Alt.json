@@ -44,7 +44,7 @@
 				"val" : 2,
 				"addInfo" : 50,
 				"description" : "{Spellcaster}\n50% chance to cast Advanced Curse (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/curse2.png"
+				"icon" : "bonuses/spellBonusIcons/fireCurse2.png"
 			},
 			"castWeakness" : {
 				"type" : "SPELLCASTER",
@@ -52,7 +52,7 @@
 				"val" : 2,
 				"addInfo" : 50,
 				"description" : "{Spellcaster}\n50% chance to cast Advanced Weakness (6 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/weakness2.png"
+				"icon" : "bonuses/spellBonusIcons/waterWeakness2.png"
 			}
 		},
 		"graphics" : {

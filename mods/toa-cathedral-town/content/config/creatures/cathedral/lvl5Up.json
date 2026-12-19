@@ -38,7 +38,7 @@
 				"subtype" : "prayer",
 				"val" : 3,
 				"description" : "{Spellcaster}\nCan cast Expert Prayer (3 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/prayer3.png"
+				"icon" : "bonuses/spellBonusIcons/lightPrayer3.png"
 			},
 			"prayerPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",

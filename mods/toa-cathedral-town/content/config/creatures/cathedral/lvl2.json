@@ -38,7 +38,7 @@
 				},
 				"val" : 1,
 				"description" : "{Enchanted}\nPermanently affected by Basic Bloodlust.",
-				"icon" : "zvs/Lib1.res/spellsSOD/bloodlust1.png"
+				"icon" : "bonuses/spellBonusIcons/fireBloodlust1.png"
 			}
 		},
 		"graphics" : {

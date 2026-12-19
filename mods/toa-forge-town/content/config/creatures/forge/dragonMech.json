@@ -61,7 +61,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Expert Disrupting Ray after attacking.",
-				"icon" : "zvs/Lib1.res/spellsSOD/disruptingray3"
+				"icon" : "bonuses/spellBonusIcons/airDisruptingRay3"
 			}
 		},
 		"graphics" : {

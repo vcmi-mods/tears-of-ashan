@@ -54,7 +54,7 @@
 				"addInfo" : 40,
 				"val" : 2,
 				"description" : "{Spellcaster}\nHas a 40% chance to cast Advanced Magic Arrow (40% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/magicarrow2.png"
+				"icon" : "bonuses/spellBonusIcons/allMagicArrow2.png"
 			},
 			"castsIceBolt" : {
 				"type" : "SPELLCASTER",
@@ -62,7 +62,7 @@
 				"addInfo" : 35,
 				"val" : 2,
 				"description" : "{Spellcaster}\nHas a 35% chance to cast Advanced Ice Bolt (40% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/icebolt2.png"
+				"icon" : "bonuses/spellBonusIcons/waterIceBolt2.png"
 			},
 			"castsLightningBolt" : {
 				"type" : "SPELLCASTER",
@@ -70,7 +70,7 @@
 				"addInfo" : 25,
 				"val" : 2,
 				"description" : "{Spellcaster}\nHas a 25% chance to cast Advanced Lightning Bolt (30% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/lightningbolt2.png"
+				"icon" : "bonuses/spellBonusIcons/airLightningBolt2.png"
 			}
 		},
 		"graphics" : {

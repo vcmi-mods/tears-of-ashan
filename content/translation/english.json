@@ -1032,6 +1032,7 @@
 	"creatures.tears-of-ashan.toa-dwarven-bulwark.flameLordAU.bonus.markOfFire" : "{Mark of Fire}\nHas a 100% chance to damn the target with a Mark of Fire after attacking.",
 	"creatures.tears-of-ashan.toa-dwarven-bulwark.flameLordAU.name.plural" : "Flame Lords",
 	"creatures.tears-of-ashan.toa-dwarven-bulwark.flameLordAU.name.singular" : "Flame Lord",
+	"creatures.tears-of-ashan.toa-dwarven-bulwark.harpoonerAU.bonus.slayer" : "{Enchanted}\nPermanently affected by Basic Slayer.",
 	"creatures.tears-of-ashan.toa-dwarven-bulwark.harpoonerAU.name.plural" : "Harpooners",
 	"creatures.tears-of-ashan.toa-dwarven-bulwark.harpoonerAU.name.singular" : "Harpooner",
 	"creatures.tears-of-ashan.toa-dwarven-bulwark.lavaDragonAU.bonus.liquidFlameBreath" : "{Liquid Flame Breath}\nSpews liquid flames over the enemy unit after attacking (25 Damage per Lava Dragon).",

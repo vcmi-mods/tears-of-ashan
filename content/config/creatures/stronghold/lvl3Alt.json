@@ -55,7 +55,7 @@
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 20% chance to cast Basic Berserk after attacking (3 Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/berserk1.png"
+				"icon" : "bonuses/spellBonusIcons/fireBerserk1.png"
 			},
 			"strikeReturn" : {
 				"type" : "RETURN_AFTER_STRIKE"

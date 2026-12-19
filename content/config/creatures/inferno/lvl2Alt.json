@@ -53,7 +53,7 @@
 				"subtype" : "inferno",
 				"val" : 1,
 				"description" : "{Spellcaster}\nCan cast Basic Inferno (20% Power).",
-				"icon" : "zvs/Lib1.res/spellsSOD/inferno1.png"
+				"icon" : "bonuses/spellBonusIcons/fireInferno1.png"
 			},
 			"infernoPower" : {
 				"type" : "CREATURE_SPELL_POWER",

@@ -35,7 +35,7 @@
 				"subtype" : "dwarfBloodlust",
 				"val" : 0,
 				"description" : "{Spellcaster}\nCan cast Advanced Bloodlust (3 Power) on self without skipping a turn.",
-				"icon" : "zvs/Lib1.res/spellsSOD/bloodlust2.png"
+				"icon" : "bonuses/spellBonusIcons/fireBloodlust2.png"
 			},
 			"dwarfBloodlustPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",
