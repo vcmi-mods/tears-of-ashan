@@ -35,11 +35,14 @@
 			"Removed Efreeti Fire Shield; Cost 950 → 900",
 			"Hell Steed Cost 1100 → 1000",
 			"Hell Stallion Damage 20–24 → 20–30",
+			"Swapped Lizard Warrior & Lizard Assassin Damage",
+			"Cyclops Shots 16 → 12",
 			"Dark Elemental Health 160 → 120; Damage 20–30 → 25–35; Cost 1800 + 1M → 1800 + 1S",
 			"Renamed Seamen to Privateers",
 			"Peasants' rebalance in TOA Cathedral is also present in TOA",
 			"Leprechaun Cost 100 → 120",
 			"Faerie Dragons are now correctly Level 10",
+			"Rust Dragon Acid Breath Damage 25 → 50",
 			"Dragon Mech Cost 40000 + 15M + 15S → 30000 + 15M + 15S",
 			"Griffin Bastion only requires the Guardhouse instead of the Blacksmith & Barracks",
 			"Dendroid Arches Cost 2500 → 2000/10W",
@@ -54,7 +57,9 @@
 			"Magic Mirror affects a greater radius with Air Magic proficiency",
 			"Altered the effects of the Fear spell",
 			"New Old Spells version of Fear has been disabled to avoid configuration and formatting issues",
+			"Added new spell bonus icons",
 			"Updated assorted texts",
+			"Updated various AI & Fight Values",
 			"Fixed various bonus icons not displaying correctly",
 			"Renamed COMBAT_EVENT_TRIGGER to BATTLE_EVENT_TRIGGER so battle abilities resolve on VCMI 1.8 (thank you, Vita)"
 		],
@@ -735,6 +740,7 @@
 
 	"heroClasses" : [
 		"config/classes/classChanges.json",
+		//"config/classes/testClass.json",
 
 		"config/classes/gatekeeper.json",
 		"config/classes/gatekeeperDevilSpec.json",

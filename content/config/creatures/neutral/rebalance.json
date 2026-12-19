@@ -233,18 +233,22 @@
 			"acidBreath" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "acidBreathDamage",
-				"val" : 50
+				"val" : 50,
+				"description" : "{Acid Breath}\nHas a 50% chance to deal 25 Damage per Rust Dragon after attacking.",
+				"icon" : "bonuses/spellBonusIcons/earthAcidBreath3.png"
 			},
 			// damage of the cast above, multiplied by the number of creatures in the stack
 			"acidBreathDamage" : {
 				"type" : "SPECIFIC_SPELL_POWER",
 				"subtype" : "acidBreathDamage",
-				"val" : 25
+				"val" : 50
 			},
 			"reduceDefence" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.acidBreath",
-				"val" : 100
+				"val" : 100,
+				"description" : "{Erode Defense}\nTemporarily reduces the target's Defense by 3 after attacking.",
+				"icon" : "zvs/Lib1.res/acidattack.png"
 			},
 			"KING_1" : {
 				"type" : "KING",

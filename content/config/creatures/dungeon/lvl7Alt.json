@@ -58,7 +58,7 @@
 				"subtype" : "acidBreathDamage",
 				"val" : 30,
 				"description" : "{Acid Breath}\nHas a 30% chance to deal 25 Damage per Shadow Dragon after attacking.",
-				"icon" : "zvs/Lib1.res/spellsSOD/acid0.png"
+				"icon" : "bonuses/spellBonusIcons/earthAcidBreath3.png"
 			},
 			// damage of the cast above, multiplied by the number of creatures in the stack
 			"spellPower" : {
