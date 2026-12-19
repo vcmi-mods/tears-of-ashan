@@ -673,6 +673,8 @@
 	"creatures.core.ogreMage.bonus.castsBloodlust" : "{Spellcaster}\nCan cast Advanced Bloodlust (6 Power).",
 	"creatures.core.peasant.bonus.generateGold" : "{Generates Gold}\nPeasants produce 2 Gold per unit per day.",
 	"creatures.core.redDragon.bonus.hateColossi" : "{Hates Giants}\nDoes 50% more Damage to Giants, Titans, and Colossi.",
+	"creatures.core.rustDragon.bonus.acidBreath" : "{Acid Breath}\nHas a 50% chance to deal 25 Damage per Rust Dragon after attacking.",
+	"creatures.core.rustDragon.bonus.reduceDefence" : "{Erode Defense}\nTemporarily reduces the target's Defense by 3 after attacking.",
 	"creatures.core.sprite.bonus.castCure" : "{Spellcaster}\nCan cast Basic Cure (5% Power).",
 	"creatures.core.stormElemental.bonus.implosionVulnerablity" : "{Vulnerable to Earth}\nReceives 50% more Damage from Earth Magic spells.",
 	"creatures.core.thunderbird.bonus.thunderOnAttack" : "{Cast After Attack}\nHas a 30% chance to cast Thunderbolt after attacking (10 Damage per Thunderbird).",
