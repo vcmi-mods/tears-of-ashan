@@ -11,7 +11,7 @@
 		"shots" : 24,
 		"damage" : {
 			"min" : 3,
-			"max" : 5
+			"max" : 6
 		},
 		"hitPoints" : 15,
 		"speed" : 8,

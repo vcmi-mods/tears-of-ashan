@@ -15,8 +15,8 @@
 		"hitPoints" : 50,
 		"speed" : 7,
 		"growth" : 4,
-		"aiValue" : 700,
-		"fightValue" : 700,
+		"aiValue" : 740,
+		"fightValue" : 720,
 		"cost" : {
 			"gold" : 400
 		},

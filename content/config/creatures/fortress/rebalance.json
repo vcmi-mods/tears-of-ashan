@@ -18,7 +18,7 @@
 	"core:lizardWarrior" : {
 		"damage" : {
 			"min" : 3,
-			"max" : 6
+			"max" : 5
 		},
 		"speed" : 6,
 		"aiValue" : 250,

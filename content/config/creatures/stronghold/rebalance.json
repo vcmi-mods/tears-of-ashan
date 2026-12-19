@@ -187,8 +187,8 @@
 	"core:ogreMage" : {
 		"defense" : 10,
 		"speed" : 6,
-		"aiValue" : 700,
-		"fightValue" : 700,
+		"aiValue" : 740,
+		"fightValue" : 720,
 		"abilities#override" : {
 			"battlecryBonus" : {
 				"type" : "PRIMARY_SKILL",
@@ -303,6 +303,7 @@
 		}
 	},
 	"core:cyclop" : {
+		"shots" : 12,
 		"abilities" : {
 			"battlecryBonus" : {
 				"type" : "PRIMARY_SKILL",
