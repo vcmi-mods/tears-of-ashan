@@ -287,6 +287,12 @@
 				],
 				"description" : "{Freezing Shot}\nHas a 20% chance to freeze enemies after shooting.",
 				"icon" : "hota/bulwark/bonuses/freezingShot.png"
+			},
+			"immuneToFreezingShot" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "spell.freezingShot",
+				"icon" : "hota/bulwark/bonuses/freezingShotImmunity",
+				"description" : "Immune to Freezing Shot."
 			}
 		}
 	},
