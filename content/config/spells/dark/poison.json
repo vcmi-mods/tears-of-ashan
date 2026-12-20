@@ -29,7 +29,7 @@
 				"core:bonus.UNDEAD" : "normal",
 				"core:bonus.GARGOYLE" : "normal",
 				"core:bonus.MECHANICAL" : "normal",
-				"bonus.SIEGE_WEAPON" : "normal",
+				"bonus.SIEGE_WEAPON" : "normal"
 			}
 		},
 
