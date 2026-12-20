@@ -3,15 +3,11 @@
 		"shots" : 12
 	},
 	"hota.factory:hotaMechanic" : {
-		"hitPoints" : 15,
-		"aiValue" : 210,
-		"fightValue" : 210
+		"hitPoints" : 15
 	},
 	"hota.factory:hotaEngineer" : {
 		"hitPoints" : 15,
-		"defense" : 6,
-		"aiValue" : 210,
-		"fightValue" : 210
+		"defense" : 6
 	},
 	"hota.factory:armadillo" : {
 		"attack" : 6,
@@ -45,7 +41,7 @@
 		"aiValue" : 335,
 		"fightValue" : 310,
 		"cost" : {
-			"gold" : 240
+			"gold" : 250
 		},
 		"abilities" : {
 			"attackReduction" : {
@@ -149,7 +145,7 @@
 	"hota.factory:hotaJuggernaut" : {
 		"attack" : 22,
 		"defense" : 26,
-		"speed" : 9,
+		"speed" : 8,
 		"aiValue" : 6875,
 		"fightValue" : 5555
 	}

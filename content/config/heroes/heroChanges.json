@@ -5257,7 +5257,24 @@
 			"creature" : "hotaMechanic",
 			"creatureLevel" : 2,
 			"stepSize" : 20
-		}
+		},
+		"army#override" : [
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			}
+		]
 	},
 	"hota.factory:03tancred" : {
 		"texts" : {
@@ -5280,8 +5297,8 @@
 			},
 			{
 				"creature" : "hotaMechanic",
-				"min" : 7,
-				"max" : 9
+				"min" : 5,
+				"max" : 7
 			},
 			{
 				"creature" : "gunslinger",
@@ -5311,7 +5328,24 @@
 					}
 				}
 			}
-		}
+		},
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
 	},
 	"hota.factory:05floribert" : {
 		"texts" : {
@@ -5340,7 +5374,62 @@
 					}
 				}
 			}
-		}
+		},
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "firstAidTend",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+	"hota.factory:06wynona" : {
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+	"hota.factory:07dury" : {
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
 	},
 	"hota.factory:08morton" : {
 		"texts" : {
@@ -5354,13 +5443,64 @@
 			"creature" : "ballista",
 			"creatureLevel" : 5,
 			"stepSize" : 30
-		}
+		},
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "ballista",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
 	},
 	"hota.factory:09tavin" : {
-		"special" : false
+		"special" : false,
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
 	},
 	"hota.factory:10murdoch" : {
-		"special" : false
+		"special" : false,
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
 	},
 	"hota.factory:11celestine" : {
 		"texts" : {
@@ -5374,7 +5514,24 @@
 			"creature" : "armadillo",
 			"creatureLevel" : 3,
 			"stepSize" : 20
-		}
+		},
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
 	},
 	"hota.factory:12todd" : {
 		"texts" : {
@@ -5428,8 +5585,8 @@
 			},
 			{
 				"creature" : "hotaMechanic",
-				"min" : 7,
-				"max" : 9
+				"min" : 5,
+				"max" : 7
 			},
 			{
 				"creature" : "sandworm",
@@ -5451,7 +5608,100 @@
 					"val" : 500
 				}
 			}
-		}
+		},
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+	"hota.factory:15wrathmont" : {
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+	"hota.factory:16ziph" : {
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+	"hota.factory:17victoria" : {
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+	"hota.factory:18eanswythe" : {
+		"army#override" : [
+			{
+				"creature" : "halfling",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hotaMechanic",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "armadillo",
+				"min" : 4,
+				"max" : 5
+			}
+		]
 	},
 	"hota.factory:19frederick" : {
 		"special" : false,

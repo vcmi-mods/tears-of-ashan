@@ -47,6 +47,8 @@
 			"Halcyon Lightning Strike Damage 10 → 8",
 			"Haspid Poisonous 30%→ 100%",
 			"Abyss Serpent Speed 12 → 11",
+			"Bellwether Armadillo Cost 240 → 250",
+			"Juggernaut Speed 9 → 8",
 			"Peasants' rebalance in TOA Cathedral is also present in TOA",
 			"Leprechaun Cost 100 → 120",
 			"Faerie Dragons are now correctly Level 10",
@@ -684,7 +686,7 @@
 		"config/spells/dark/deathCloudDark.json",
 		"config/spells/dark/disease.json",
 		"config/spells/dark/fear.json",
-		"config/spells/dark/poison.json",
+		//"config/spells/dark/poison.json",
 		"config/spells/dark/summonDark.json",
 
 		"config/spells/gating/gateImp.json",
