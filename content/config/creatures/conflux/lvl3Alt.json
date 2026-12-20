@@ -91,6 +91,12 @@
 			"spellpoints" : {
 				"type" : "CASTS",
 				"val" : 2
+			},
+			"immuneToFreezingShot" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "spell.freezingShot",
+				"icon" : "hota/bulwark/bonuses/freezingShotImmunity",
+				"description" : "Immune to Freezing Shot."
 			}
 		},
 		"graphics" : {

@@ -234,7 +234,7 @@
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "acidBreathDamage",
 				"val" : 50,
-				"description" : "{Acid Breath}\nHas a 50% chance to deal 25 Damage per Rust Dragon after attacking.",
+				"description" : "{Acid Breath}\nHas a 50% chance to deal 50 Damage per Rust Dragon after attacking.",
 				"icon" : "bonuses/spellBonusIcons/earthAcidBreath3.png"
 			},
 			// damage of the cast above, multiplied by the number of creatures in the stack
