@@ -48,13 +48,13 @@
 			},
 			{
 				"creature" : "hotaMechanic",
-				"min" : 7,
-				"max" : 9
+				"min" : 5,
+				"max" : 7
 			},
 			{
 				"creature" : "armadillo",
 				"min" : 4,
-				"max" : 6
+				"max" : 5
 			}
 		]
 	}

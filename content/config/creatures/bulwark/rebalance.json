@@ -71,6 +71,10 @@
 			"spellDamageIncreaseAura" : {
 				"val" : -30,
 				"description" : "{Spell Damage Aura}\nAdjacent enemies receive +30% spell damage."
+			},
+			"deepFreezeImmunity" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "deepFreeze"
 			}
 		}
 	},
@@ -80,13 +84,13 @@
 	},
 	"hota.bulwark:steelElf" : {
 		"shots" : 16,
-		"hitPoints" : 24,
+		"hitPoints" : 25,
 		"aiValue" : 530,
 		"fightValue" : 325
 	},
 	"hota.bulwark:yeti" : {
-		"aiValue" : 275,
-		"fightValue" : 225,
+		"aiValue" : 555,
+		"fightValue" : 530,
 		"cost" : {
 			"gold" : 350
 		},
@@ -276,6 +280,10 @@
 	},
 	"hota.bulwark:jotunn" : {
 		"hitPoints" : 185,
+		"cost" : {
+			"gold" : 2200,
+			"gems" : 1
+		},
 		"aiValue" : 4280,
 		"fightValue" : 3550
 	},
