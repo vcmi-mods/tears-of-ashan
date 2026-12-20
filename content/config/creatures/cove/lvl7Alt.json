@@ -13,7 +13,7 @@
 			"max" : 55
 		},
 		"hitPoints" : 250,
-		"speed" : 12,
+		"speed" : 11,
 		"growth" : 1,
 		"aiValue" : 7300,
 		"fightValue" : 5600,

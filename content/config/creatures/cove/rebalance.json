@@ -23,7 +23,7 @@
 				"type" : "GENERATE_RESOURCE",
 				"subtype" : "gold",
 				"val" : 5,
-				"propagator" : "HERO",
+				"propagator" : "ARMY",
 				"updater" : {
 					"type" : "TIMES_ARMY_SIZE",
 					"stepSize" : 1,
@@ -31,7 +31,7 @@
 				},
 				"stacking" : "crewmate",
 				"icon" : "zvs/Lib1.res/gold.png",
-				"description" : "{Generates Gold}\nCrew Mates produce 5 Gold per unit per day while in a hero's army."
+				"description" : "{Generates Gold}\nCrew Mates produce 5 Gold per unit per day."
 			}
 		}
 	},
@@ -52,7 +52,7 @@
 				"type" : "GENERATE_RESOURCE",
 				"subtype" : "gold",
 				"val" : 8,
-				"propagator" : "HERO",
+				"propagator" : "ARMY",
 				"updater" : {
 					"type" : "TIMES_ARMY_SIZE",
 					"stepSize" : 1,
@@ -60,7 +60,7 @@
 				},
 				"stacking" : "seaman",
 				"icon" : "zvs/Lib1.res/gold2.png",
-				"description" : "{Generates Gold}\nPrivateers produce 7 Gold per unit per day while in a hero's army."
+				"description" : "{Generates Gold}\nPrivateers produce 8 Gold per unit per day."
 			}
 		}
 	},
@@ -109,6 +109,7 @@
 	},
 
 	"hota.cove:seadog" : {
+		"defense" : 10,
 		"abilities" : {
 			"navigationBonus" : {
 				"subtype" : "heroMovementSea",
@@ -240,6 +241,11 @@
 		"attack" : 30,
 		"speed" : 13,
 		"aiValue" : 7300,
-		"fightValue" : 5600
+		"fightValue" : 5600,
+		"abilities" : {
+			"poisonous" : {
+				"val" : 100
+			}
+		}
 	}
 }

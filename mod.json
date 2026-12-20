@@ -37,8 +37,16 @@
 			"Hell Stallion Damage 20–24 → 20–30",
 			"Swapped Lizard Warrior & Lizard Assassin Damage",
 			"Cyclops Shots 16 → 12",
+			"Frost Elemental Health 25 → 30",
+			"Lava Elementals follow the same immunity convention as the rest of the alternate Elementals",
 			"Dark Elemental Health 160 → 120; Damage 20–30 → 25–35; Cost 1800 + 1M → 1800 + 1S",
+			"Nereid Casts 2 → 1",
 			"Renamed Seamen to Privateers",
+			"Crew Mate line no longer needs to be in a hero's army to produce Gold",
+			"Sea Dog Defense 11 → 10",
+			"Halcyon Lightning Strike Damage 10 → 8",
+			"Haspid Poisonous 30%→ 100%",
+			"Abyss Serpent Speed 12 → 11",
 			"Peasants' rebalance in TOA Cathedral is also present in TOA",
 			"Leprechaun Cost 100 → 120",
 			"Faerie Dragons are now correctly Level 10",
@@ -676,6 +684,7 @@
 		"config/spells/dark/deathCloudDark.json",
 		"config/spells/dark/disease.json",
 		"config/spells/dark/fear.json",
+		"config/spells/dark/poison.json",
 		"config/spells/dark/summonDark.json",
 
 		"config/spells/gating/gateImp.json",
@@ -721,7 +730,7 @@
 		"config/spells/abilities/hateSpike.json",
 		"config/spells/abilities/lightningBreath.json",
 		"config/spells/abilities/ogreFrenzy.json",
-		"config/spells/abilities/raiseFangarm.json"
+		"config/spells/abilities/raiseFangarms.json"
 	],
 
 	"factions" : [

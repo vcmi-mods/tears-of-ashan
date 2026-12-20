@@ -39,7 +39,7 @@
 				"val" : 100,
 				"addInfo" : [
 					1,
-					1,
+					0,
 					0
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Basic Weakness after attacking.",
@@ -51,19 +51,20 @@
 				"val" : 100,
 				"addInfo" : [
 					1,
-					1,
+					0,
 					1
 				],
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Basic Disrupting Ray after attacking.",
 				"icon" : "bonuses/spellBonusIcons/airDisruptingRay1"
 			},
-			"castHornSpell" : {
+			"castRaiseFangarms" : {
 				"type" : "SPELLCASTER",
-				"subtype" : "tears-of-ashan:raiseFangarm",
+				"subtype" : "tears-of-ashan:raiseFangarms",
 				"val" : 2,
-				"description" : "{Spellcaster}\nCan cast Raise Fangarms (50% Power)."
+				"description" : "{Spellcaster}\nCan cast Raise Fangarms (50% Power).",
+				"icon" : "bonuses/spellBonusIcons/waterRaiseFangarms3"
 			},
-			"hornSpellPower" : {
+			"raiseFangarmsPower" : {
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 50
 			},

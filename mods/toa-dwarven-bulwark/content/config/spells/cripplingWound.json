@@ -29,12 +29,15 @@
 
 		"animation" : {
 			"affect" : [
-				"spells/markOfFire/animation.def"
+				{
+					"defName" : "C09SPE0",
+					"verticalPosition" : "bottom"
+				}
 			]
 		},
 
 		"sounds" : {
-			"cast" : "FIREBLST"
+			"cast" : "MUCKMIRE"
 		},
 
 		"levels" : {

@@ -83,12 +83,12 @@
 				"power" : 10
 			},
 			"basic" : {
-				"description" : "{Disease}\n\nCauses an enemy creature to fall ill.\n\nThe unit has their Attack and Defense values reduced by 2. Does not affect undead or non-living units.\n",
+				"description" : "{Basic Disease}\n\nCauses an enemy creature to fall ill.\n\nThe unit has their Attack and Defense values reduced by 2. Does not affect undead or non-living units.\n",
 				"cost" : 10,
 				"power" : 10
 			},
 			"advanced" : {
-				"description" : "{Disease}\n\nCauses an enemy creature to fall ill.\n\nThe unit has their Attack and Defense values reduced by 4. Does not affect undead or non-living units.\n",
+				"description" : "{Advanced Disease}\n\nCauses an enemy creature to fall ill.\n\nThe unit has their Attack and Defense values reduced by 4. Does not affect undead or non-living units.\n",
 				"cost" : 10,
 				"power" : 10,
 				"battleEffects" : {
@@ -106,7 +106,7 @@
 				}
 			},
 			"expert" : {
-				"description" : "{Disease}\n\nCauses all enemy creatures to fall ill.\n\nAll units have their Attack and Defense values reduced by 6. Does not affect undead or non-living units.\n",
+				"description" : "{Expert Disease}\n\nCauses all enemy creatures to fall ill.\n\nAll units have their Attack and Defense values reduced by 6. Does not affect undead or non-living units.\n",
 				"cost" : 10,
 				"power" : 10,
 				"battleEffects" : {

@@ -54,7 +54,7 @@
 			},
 			"casts" : {
 				"type" : "CASTS",
-				"val" : 2
+				"val" : 1
 			},
 			"spellPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",
