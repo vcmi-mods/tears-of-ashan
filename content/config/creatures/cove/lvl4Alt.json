@@ -42,7 +42,7 @@
 			"thunderStrength" : {
 				"type" : "SPECIFIC_SPELL_POWER",
 				"subtype" : "spell.thunderbolt",
-				"val" : 10
+				"val" : 8
 			}
 		},
 		"graphics" : {

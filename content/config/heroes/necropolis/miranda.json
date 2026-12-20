@@ -13,14 +13,17 @@
 				"name" : "Poisoner",
 				"tooltip" : "Battle Bonus: Poisoner",
 				"description" : "Casts Poison at the start of battle."
+				//"name" : "Poison",
+				//"tooltip" : "Spell Bonus: Poison",
+				//"description" : "Casts Poison with maximum Health reduction cap increased by 2 per hero level."
 			}
 		},
 
 		"images" : {
 			"small" : "heroes/necropolis/miranda/portraitSmall.png",
 			"large" : "heroes/necropolis/miranda/portraitLarge.png",
-			"specialtySmall" : "heroes/specialtySmall/Poison.png",
-			"specialtyLarge" : "heroes/specialtyLarge/Poison.png"
+			"specialtySmall" : "heroes/specialtySmall/Poisoner.png",
+			"specialtyLarge" : "heroes/specialtyLarge/Poisoner.png"
 		},
 
 		"skills" : [
@@ -42,6 +45,25 @@
 					"val" : 10,
 					"valueType" : "BASE_NUMBER"
 				}
+				//"poisonBuff" : {
+				//	"val" : 2,
+				//	"type" : "POISON",
+				//	"valueType" : "ADDITIVE_VALUE",
+				//	"propagator" : "BATTLE_WIDE",
+				//	"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				//	"limiters" : [
+				//		"OPPOSITE_SIDE",
+				//		{
+				//			"type" : "HAS_ANOTHER_BONUS_LIMITER",
+				//			"bonusSourceType" : "SPELL_EFFECT",
+				//			"bonusSourceID" : "spell.poisonTOA"
+				//		}
+				//	],
+				//	"updater" : {
+				//		"type" : "TIMES_HERO_LEVEL",
+				//		"stepSize" : 1
+				//	}
+				//}
 			}
 		},
 

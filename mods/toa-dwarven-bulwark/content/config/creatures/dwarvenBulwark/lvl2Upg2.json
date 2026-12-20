@@ -10,11 +10,11 @@
 		"defense" : 6,
 		"shots" : 24,
 		"damage" : {
-			"min" : 3,
-			"max" : 5
+			"min" : 2,
+			"max" : 4
 		},
-		"hitPoints" : 12,
-		"speed" : 6,
+		"hitPoints" : 20,
+		"speed" : 7,
 		"growth" : 9,
 		"aiValue" : 190,
 		"fightValue" : 165,

@@ -35,15 +35,16 @@
 			"immuneToMind" : {
 				"type" : "MIND_IMMUNITY"
 			},
-			"earthReduction" : {
-				"type" : "SPELL_DAMAGE_REDUCTION",
-				"subtype" : "earth",
-				"val" : 75
+			"immuneToEarth" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "spellSchool.earth"
 			},
-			"fireReduction" : {
-				"type" : "SPELL_DAMAGE_REDUCTION",
-				"subtype" : "fire",
-				"val" : 75
+			"immuneToFire" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "spellSchool.fire"
+			},
+			"fireEarthBuff" : {
+				"type" : "RECEPTIVE"
 			},
 			"lightningVulnerablity" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",

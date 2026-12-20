@@ -1,0 +1,124 @@
+{
+	"poisonTOA" : {
+		"type" : "combat",
+		"name" : "Poison",
+		"school" : {
+			"02darkSchool" : true
+		},
+		"level" : 3,
+		"power" : 10,
+		"defaultGainChance" : 10,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"tower" : 5,
+			"necropolis" : 20,
+			"stronghold" : 5,
+			"conflux" : 0
+		},
+
+		"flags" : {
+			"negative" : true
+		},
+
+		"targetCondition" : {
+			"allOf" : {},
+			"anyOf" : {},
+			"noneOf" : {
+				"core:bonus.NON_LIVING" : "normal",
+				"core:bonus.UNDEAD" : "normal",
+				"core:bonus.GARGOYLE" : "normal",
+				"core:bonus.MECHANICAL" : "normal",
+				"bonus.SIEGE_WEAPON" : "normal",
+			}
+		},
+
+		"graphics" : {
+			"iconBook" : "spells/poison/spellBook",
+			"iconScroll" : "spells/poison/spellScroll",
+			"iconScenarioBonus" : "spells/poison/spellBonus",
+			"iconEffect" : "SpellInt.def:0:72"
+		},
+
+		"animation" : {
+			"affect" : [
+				"SP11_"
+			]
+		},
+
+		"sounds" : {
+			"cast" : "POISON"
+		},
+
+		"targetType" : "CREATURE",
+
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"poisoning" : {
+						"type" : "timed",
+						"battleLogSingular" : "@core.genrltxt.561",
+						"battleLogPlural" : "@core.genrltxt.562",
+						"bonus" : {
+							"poison" : {
+								"val" : 20,
+								"type" : "POISON",
+								"valueType" : "AT_LEAST",
+								"duration" : "N_TURNS"
+							},
+							"stackHealth" : {
+								"val" : -10,
+								"type" : "STACK_HEALTH",
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "N_TURNS"
+							}
+						}
+					}
+				}
+			},
+			"none" : {
+				"description" : "{Poison}\n\nInflicts a deadly poison upon an enemy creature.\n\nThe unit has their maximum Health reduced by 10% per round until they have lost 20% maximum Health. Does not affect undead or non-living units.\n",
+				"cost" : 15,
+				"power" : 10
+			},
+			"basic" : {
+				"description" : "{Basic Poison}\n\nInflicts a deadly poison upon an enemy creature.\n\nThe unit has their maximum Health reduced by 10% per round until they have lost 20% maximum Health. Does not affect undead or non-living units.\n",
+				"cost" : 12,
+				"power" : 10
+			},
+			"advanced" : {
+				"description" : "{Advanced Poison}\n\nInflicts a deadly poison upon an enemy creature.\n\nThe unit has their maximum Health reduced by 10% per round until they have lost 30% maximum Health. Does not affect undead or non-living units.\n",
+				"cost" : 12,
+				"power" : 10,
+				"battleEffects" : {
+					"poisoning" : {
+						"bonus" : {
+							"poison" : {
+								"val" : 30
+							}
+						}
+					}
+				}
+			},
+			"expert" : {
+				"description" : "{Expert Poison}\n\nInflicts a deadly poison upon all enemy creatures.\n\nThe units have their maximum Health reduced by 10% per round until they have lost 40% maximum Health. Does not affect undead or non-living units.\n",
+				"cost" : 12,
+				"power" : 10,
+				"battleEffects" : {
+					"poisoning" : {
+						"bonus" : {
+							"poison" : {
+								"val" : 30
+							}
+						}
+					}
+				},
+				"range" : "X"
+			}
+		}
+	}
+}
