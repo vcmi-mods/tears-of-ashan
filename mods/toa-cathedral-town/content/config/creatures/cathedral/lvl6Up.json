@@ -37,7 +37,7 @@
 				"type" : "SPELLCASTER",
 				"subtype" : "bless",
 				"val" : 3,
-				"description" : "{Spellcaster}\nCan cast Expert Bless (6 Power).",
+				"description" : "{Spellcaster}\nCan cast Expert Divine Strength (6 Power).",
 				"icon" : "bonuses/spellBonusIcons/lightDivineStrength3.png"
 			},
 			"blessPower" : {
