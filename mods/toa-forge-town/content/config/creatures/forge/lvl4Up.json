@@ -16,10 +16,10 @@
 		"hitPoints" : 60,
 		"speed" : 7,
 		"growth" : 3,
-		"aiValue" : 1235,
-		"fightValue" : 960,
+		"aiValue" : 1315,
+		"fightValue" : 1030,
 		"cost" : {
-			"gold" : 725
+			"gold" : 700
 		},
 		"advMapAmount" : {
 			"min" : 10,
@@ -55,7 +55,7 @@
 				"type" : "SPELLCASTER",
 				"subtype" : "incendiaryShell",
 				"val" : 1,
-				"description" : "{Incendiary Shell}\nCan fire an incendiary rocket thrice per combat (Expert Fireball (50%) after shooting).",
+				"description" : "{Incendiary Shell}\nCan fire an incendiary rocket thrice per combat (Expert Fireball (60%) after shooting).",
 				"icon" : "bonuses/spellBonusIcons/fireFireball3.png"
 			},
 			"incendiaryShellDuration" : {
@@ -64,7 +64,7 @@
 			},
 			"spellPower" : {
 				"type" : "CREATURE_SPELL_POWER",
-				"val" : 50
+				"val" : 60
 			},
 			"spellPoints" : {
 				"type" : "CASTS",

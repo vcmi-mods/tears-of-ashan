@@ -17,8 +17,8 @@
 		"speed" : 7,
 		"growth" : 10,
 		"horde" : 5,
-		"aiValue" : 125,
-		"fightValue" : 105,
+		"aiValue" : 155,
+		"fightValue" : 135,
 		"cost" : {
 			"gold" : 100
 		},
