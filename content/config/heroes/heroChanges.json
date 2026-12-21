@@ -1191,8 +1191,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1228,8 +1228,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "ironGolem",
@@ -1247,8 +1247,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1278,8 +1278,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "ballista",
@@ -1319,8 +1319,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1359,8 +1359,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1396,8 +1396,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1415,8 +1415,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1434,8 +1434,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1453,8 +1453,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1493,8 +1493,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1530,8 +1530,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "mage",
@@ -1549,8 +1549,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1595,8 +1595,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1627,8 +1627,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -1712,8 +1712,8 @@
 		"army#override" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",
@@ -5382,7 +5382,7 @@
 				"max" : 25
 			},
 			{
-				"creature" : "firstAidTend",
+				"creature" : "firstAidTent",
 				"min" : 1,
 				"max" : 1
 			},

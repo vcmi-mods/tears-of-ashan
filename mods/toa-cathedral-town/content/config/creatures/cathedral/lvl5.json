@@ -36,6 +36,9 @@
 			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
 			},
+			"noWallPenalty" : {
+				"type" : "NO_WALL_PENALTY"
+			},
 			"castPrayer" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "prayer",

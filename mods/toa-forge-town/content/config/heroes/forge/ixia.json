@@ -37,8 +37,8 @@
 		"specialty" : {
 			"bonuses" : {
 				"clone" : {
-					"type" : "SPELL",
-					"subtype" : "spell.specialClone"
+					"type" : "SPECIALTY_CLONE",
+					"val" : 1
 				}
 			}
 		},
@@ -47,7 +47,7 @@
 			{
 				"creature" : "gruntAU",
 				"min" : 10,
-				"max" : 16
+				"max" : 20
 			},
 			{
 				"creature" : "cyberDeadAU",

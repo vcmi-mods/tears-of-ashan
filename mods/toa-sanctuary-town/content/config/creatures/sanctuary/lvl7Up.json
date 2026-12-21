@@ -102,7 +102,7 @@
 			},
 			"trailOfCloudsBonus" : {
 				"type" : "NONE",
-				"description" : "{Trail of Clouds}\nSacred Kirins and Enraged Kirins grant +2 Speed to Sanctuary creatures",
+				"description" : "{Trail of Clouds}\nSacred Kirins and Enraged Kirins grant +2 Speed to Sanctuary creatures.",
 				"icon" : "bonuses/trailOfClouds.png"
 			},
 			"freezingShot" : {
@@ -113,7 +113,7 @@
 					0,
 					0
 				],
-				"description" : "{Freezing Attack}\nHas a 50% chance to freeze enemies after attacking",
+				"description" : "{Freezing Attack}\nHas a 50% chance to freeze enemies after attacking.",
 				"icon" : "hota/bulwark/bonuses/freezingShot.png"
 			}
 		},

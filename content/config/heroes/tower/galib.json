@@ -50,8 +50,8 @@
 		"army" : [
 			{
 				"creature" : "gremlin",
-				"min" : 30,
-				"max" : 40
+				"min" : 20,
+				"max" : 30
 			},
 			{
 				"creature" : "stoneGargoyle",

@@ -53,6 +53,18 @@
 				"description" : "{Cast After Attack}\nHas a 15% chance to cast Expert Blind after attacking (6 Power).",
 				"icon" : "bonuses/spellBonusIcons/lightBlind3"
 			},
+			"castsConfusion" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.confusion",
+				"val" : 15,
+				"addInfo" : [
+					2,
+					0,
+					0
+				],
+				"description" : "{Cast After Attack}\nHas a 15% chance to cast Advanced Confusion after attacking (6 Power).",
+				"icon" : "bonuses/spellBonusIcons/waterConfusion2"
+			},
 			"castsCurse" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.curse",

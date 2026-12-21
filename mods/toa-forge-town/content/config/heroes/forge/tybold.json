@@ -39,7 +39,7 @@
 			{
 				"creature" : "gruntAU",
 				"min" : 10,
-				"max" : 16
+				"max" : 20
 			},
 			{
 				"creature" : "cyberDeadAU",

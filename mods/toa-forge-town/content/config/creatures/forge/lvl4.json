@@ -32,6 +32,46 @@
 		"abilities" : {
 			"canShoot" : {
 				"type" : "SHOOTER"
+			},
+			"incendiaryBonus" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "fireball",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					1
+				],
+				"duration" : [
+					"UNTIL_ATTACK",
+					"N_TURNS"
+				],
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "INCENDIARY_BONUS"
+					}
+				],
+				"stacking" : "incendiaryShell",
+				"hidden" : true
+			},
+			"incendiaryShell" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "incendiaryShell",
+				"val" : 1,
+				"description" : "{Incendiary Shell}\nCan fire an incendiary rocket once per combat (Expert Fireball (30%) after shooting).",
+				"icon" : "bonuses/spellBonusIcons/fireFireball3.png"
+			},
+			"incendiaryShellDuration" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 1
+			},
+			"spellPower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 30
+			},
+			"spellPoints" : {
+				"type" : "CASTS",
+				"val" : 1
 			}
 		},
 		"graphics" : {

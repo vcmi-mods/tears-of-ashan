@@ -13,7 +13,7 @@
 			"min" : 4,
 			"max" : 7
 		},
-		"hitPoints" : 18,
+		"hitPoints" : 20,
 		"speed" : 7,
 		"growth" : 7,
 		"horde" : 3,
@@ -76,11 +76,15 @@
 				"description" : "{Cast After Attack}\nHas a 100% chance to cast Advanced Slow after attacking.",
 				"icon" : "bonuses/spellBonusIcons/earthSlow2"
 			},
+			"slowPower" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 3
+			},
 			"resurrects" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.resurrection",
-				"val" : 2,
-				"description" : "{Spellcaster}\nCan cast Advanced Resurrection (15% Power).",
+				"val" : 1,
+				"description" : "{Spellcaster}\nCan cast Basic Resurrection (15% Power).",
 				"icon" : "bonuses/spellBonusIcons/earthResurrection2.png"
 			},
 			"resurrectionPower" : {
