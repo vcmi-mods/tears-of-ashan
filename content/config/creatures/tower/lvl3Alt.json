@@ -65,12 +65,12 @@
 					1,
 					0
 				],
-				"description" : "{Cast After Attack}\nHas a 100% chance to cast Basic Slow after attacking (2 Power).",
+				"description" : "{Cast After Attack}\nHas a 100% chance to cast Basic Slow after attacking (3 Power).",
 				"icon" : "bonuses/spellBonusIcons/earthSlow1.png"
 			},
 			"slowPower" : {
 				"type" : "CREATURE_ENCHANT_POWER",
-				"val" : 2
+				"val" : 3
 			}
 		},
 		"graphics" : {

@@ -7,7 +7,7 @@
 		"faction" : "sanctuary",
 		"level" : 4,
 		"attack" : 12,
-		"defense" : 8,
+		"defense" : 10,
 		"damage" : {
 			"min" : 10,
 			"max" : 14

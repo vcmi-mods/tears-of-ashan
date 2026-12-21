@@ -15,10 +15,10 @@
 		"hitPoints" : 15,
 		"speed" : 6,
 		"growth" : 10,
-		"aiValue" : 140,
-		"fightValue" : 120,
+		"aiValue" : 155,
+		"fightValue" : 145,
 		"cost" : {
-			"gold" : 110
+			"gold" : 130
 		},
 		"advMapAmount" : {
 			"min" : 16,
@@ -55,10 +55,6 @@
 				"subtype" : "spell.titanBolt",
 				"val" : 25,
 				"hidden" : true
-			},
-			"jousting" : {
-				"type" : "JOUSTING",
-				"val" : 5
 			},
 			"leaping" : {
 				"type" : "SPELLCASTER",

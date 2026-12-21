@@ -15,10 +15,10 @@
 		"hitPoints" : 15,
 		"speed" : 8,
 		"growth" : 10,
-		"aiValue" : 190,
-		"fightValue" : 145,
+		"aiValue" : 295,
+		"fightValue" : 235,
 		"cost" : {
-			"gold" : 140
+			"gold" : 180
 		},
 		"advMapAmount" : {
 			"min" : 16,
@@ -55,7 +55,7 @@
 			},
 			"jousting" : {
 				"type" : "JOUSTING",
-				"val" : 5
+				"val" : 3
 			},
 			"leaping" : {
 				"type" : "SPELLCASTER",

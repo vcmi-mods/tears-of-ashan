@@ -102,14 +102,14 @@
 			},
 			"trailOfCloudsBonus" : {
 				"type" : "NONE",
-				"description" : "{Trail of Clouds}\nSacred Kirins and Enraged Kirins grant +2 Speed to Sanctuary creatures",
+				"description" : "{Trail of Clouds}\nSacred Kirins and Enraged Kirins grant +2 Speed to Sanctuary creatures.",
 				"icon" : "bonuses/trailOfClouds.png"
 			},
 			"lightningOnAttack" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "lightningBreath",
 				"val" : 100,
-				"description" : "{Lightning Breath}\nStrikes up to 3 enemy targets with Lightning Breath after attacking",
+				"description" : "{Lightning Breath}\nStrikes up to 3 enemy targets with Lightning Breath after attacking (20 > 10 > 5 Damage).",
 				"icon" : "zvs/Lib1.res/PrismBreath.png"
 			},
 			"spellPower" : {

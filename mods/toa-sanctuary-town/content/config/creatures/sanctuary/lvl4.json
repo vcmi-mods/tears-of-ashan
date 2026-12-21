@@ -15,10 +15,10 @@
 		"hitPoints" : 30,
 		"speed" : 8,
 		"growth" : 4,
-		"aiValue" : 525,
-		"fightValue" : 400,
+		"aiValue" : 535,
+		"fightValue" : 455,
 		"cost" : {
-			"gold" : 325
+			"gold" : 350
 		},
 		"advMapAmount" : {
 			"min" : 10,
