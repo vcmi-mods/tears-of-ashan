@@ -95,5 +95,32 @@
 				}
 			}
 		}
+	},
+
+	"core:firstAid" : {
+		"basic" : {
+			"description" : "{Basic First Aid}\n\nBasic First Aid gives the hero control of the First Aid Tent. The First Aid Tent heals the first unit in a stack for 75–100 points of Damage and grants all allied creatures +5% Health. The First Aid Tent cannot be dealt more than 40% of its Health as Damage from any single attack.",
+			"effects" : {
+				"stackhp" : {
+					"val" : 5
+				}
+			}
+		},
+		"advanced" : {
+			"description" : "{Advanced First Aid}\n\nAdvanced First Aid gives the hero control of the First Aid Tent. The First Aid Tent heals the first unit in a stack for 100–150 points of Damage, resurrecting any fallen units, and grants all allied creatures +10% Health. The First Aid Tent cannot be dealt more than 40% of its Health as Damage from any single attack.",
+			"effects" : {
+				"stackhp" : {
+					"val" : 10
+				}
+			}
+		},
+		"expert" : {
+			"description" : "{Expert First Aid}\n\nExpert First Aid gives the hero control of the First Aid Tent. The First Aid Tent heals the first unit in a stack for 150–250 points of Damage, resurrecting any fallen units, and grants all allied creatures +15% Health. The First Aid Tent cannot be dealt more than 40% of its Health as Damage from any single attack.",
+			"effects" : {
+				"stackhp" : {
+					"val" : 15
+				}
+			}
+		}
 	}
 }

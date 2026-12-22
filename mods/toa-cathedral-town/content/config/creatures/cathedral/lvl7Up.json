@@ -27,9 +27,9 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"king3" : {
+			"king2" : {
 				"type" : "KING",
-				"val" : 3,
+				"val" : 2,
 				"valueType" : "ADDITIVE_VALUE"
 			},
 			"canFly" : {

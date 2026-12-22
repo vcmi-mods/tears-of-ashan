@@ -73,13 +73,13 @@
 				}
 			},
 			"none" : {
-				"description" : "{Reconstruction}\n\nTarget allied unliving (not undead) troop or siege weapon with destroyed creatures has (30 + (power x 50)) Health worth of creatures restored to life for the duration of the current battle.",
+				"description" : "{Reconstruction}\n\nTarget allied unliving (not undead) troop or siege weapon with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle.",
 				"cost" : 18,
 				"power" : 40
 			},
 			"basic" : {
-				"description" : "{Basic Reconstruction}\n\nTarget allied unliving (not undead) troop or siege weapon with destroyed creatures has (40 + (power x 50)) Health worth of creatures restored to life for the duration of the current battle.",
-				"cost" : 14,
+				"description" : "{Basic Reconstruction}\n\nTarget allied unliving (not undead) troop or siege weapon with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle.",
+				"cost" : 15,
 				"power" : 40,
 				"battleEffects" : {
 					"heal" : {
@@ -88,9 +88,9 @@
 				}
 			},
 			"advanced" : {
-				"description" : "{Advanced Reconstruction}\n\nTarget allied unliving (not undead) troop or siege weapon with destroyed creatures has (40 + (power x 50)) Health worth of creatures restored to life permanently.",
+				"description" : "{Advanced Reconstruction}\n\nTarget allied unliving (not undead) troop or siege weapon with destroyed creatures has (Spell Power x 50 + 80) Health worth of creatures restored to life permanently.",
 				"power" : 80,
-				"cost" : 14,
+				"cost" : 15,
 				"battleEffects" : {
 					"heal" : {
 						"healPower" : "permanent"
@@ -98,9 +98,9 @@
 				}
 			},
 			"expert" : {
-				"description" : "{Expert Reconstruction}\n\nTarget allied unliving (not undead) troop or siege weapon with destroyed creatures has (160 + (power x 50)) Health worth of creatures restored to life permanently.",
+				"description" : "{Expert Reconstruction}\n\nTarget allied unliving (not undead) troop or siege weapon with destroyed creatures has (Spell Power x 50 + 160) Health worth of creatures restored to life permanently.",
 				"power" : 160,
-				"cost" : 14,
+				"cost" : 15,
 				"battleEffects" : {
 					"heal" : {
 						"healPower" : "permanent"

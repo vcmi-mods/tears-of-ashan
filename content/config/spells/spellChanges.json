@@ -1,18 +1,128 @@
 {
+	//SPECIAL
+	"core:firstAid" : {
+		"levels" : {
+			"base#override" : {
+				"description" : "",
+				"range" : "0",
+				"cost" : 0,
+				"power" : 75,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"heal" : {
+						"type" : "heal",
+						"healLevel" : "heal",
+						"healPower" : "permanent",
+						"minValue" : 50,
+						"optional" : true
+					}
+				}
+			},
+			"none#override" : {
+				"power" : 75,
+				"battleEffects" : {
+					"heal" : {
+						"minValue" : 50
+					}
+				}
+			},
+			"basic#override" : {
+				"power" : 100,
+				"battleEffects" : {
+					"heal" : {
+						"minValue" : 75
+					}
+				}
+			},
+			"advanced#override" : {
+				"power" : 150,
+				"battleEffects" : {
+					"heal" : {
+						"healLevel" : "resurrect",
+						"minValue" : 100
+					}
+				}
+			},
+			"expert#override" : {
+				"power" : 250,
+				"battleEffects" : {
+					"heal" : {
+						"healLevel" : "resurrect",
+						"minValue" : 150
+					}
+				}
+			}
+		}
+	},
 	// ORIGINAL SPELLS
-	"core:armageddon" : {
+	"core:airShield" : {
 		"levels" : {
 			"none" : {
-				"cost" : 28
+				"description" : "{Air Shield}\n\nShields a target friendly unit, reducing the damage it receives from ranged attacks by 25%."
 			},
 			"basic" : {
-				"cost" : 24
+				"description" : "{Basic Air Shield}\n\nShields a target friendly unit, reducing the damage it receives from ranged attacks by 25%."
 			},
 			"advanced" : {
-				"cost" : 24
+				"description" : "{Advanced Air Shield}\n\nShields a target friendly unit, reducing the damage it receives from ranged attacks by 50%."
 			},
 			"expert" : {
-				"cost" : 24
+				"description" : "{Expert Air Shield}\n\nShields all friendly units, reducing the damage they receive from ranged attacks by 50%."
+			}
+		}
+	},
+	"core:antiMagic" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Anti-Magic}\n\nRenders the target allied unit immune to level 1–3 spells."
+			},
+			"basic" : {
+				"description" : "{Basic Anti-Magic}\n\nRenders the target allied unit immune to level 1–3 spells."
+			},
+			"advanced" : {
+				"description" : "{Advanced Anti-Magic}\n\nRenders the target allied unit immune to level 1–4 spells."
+			},
+			"expert" : {
+				"description" : "{Expert Anti-Magic}\n\nRenders the target allied unit immune to all spells."
+			}
+		}
+	},
+	"core:armageddon" : {
+		"power" : 50,
+		"levels" : {
+			"none" : {
+				"cost" : 28,
+				"description" : "{Armageddon}\n\nRains fire down upon the battlefield, damaging each and every unit caught in the fire storm.\n\nAll units receive (Spell Power x 50 + 30) damage.\n"
+			},
+			"basic" : {
+				"cost" : 24,
+				"description" : "{Basic Armageddon}\n\nRains fire down upon the battlefield, damaging each and every unit caught in the fire storm.\n\nAll units receive (Spell Power x 50 + 30) damage.\n"
+			},
+			"advanced" : {
+				"cost" : 24,
+				"description" : "{Advanced Armageddon}\n\nRains fire down upon the battlefield, damaging each and every unit caught in the fire storm.\n\nAll units receive (Spell Power x 50 + 60) damage.\n"
+			},
+			"expert" : {
+				"cost" : 24,
+				"description" : "{Expert Armageddon}\n\nRains fire down upon the battlefield, damaging each and every unit caught in the fire storm.\n\nAll units receive (Spell Power x 50 + 120) damage.\n"
+			}
+		}
+	},
+	"core:berserk" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Berserk}\n\nPsyches up the target unit, causing it to randomly attack the nearest creature upon its next turn, be it friend or foe."
+			},
+			"basic" : {
+				"description" : "{Basic Berserk}\n\nPsyches up the target unit, causing it to randomly attack the nearest creature upon its next turn, be it friend or foe."
+			},
+			"advanced" : {
+				"description" : "{Advanced Berserk}\n\nPsyches up the target unit and any units within 2 hexes of the target, causing them to randomly attack any nearby creature upon their next turn, be they friend or foe."
+			},
+			"expert" : {
+				"description" : "{Expert Berserk}\n\nPsyches up the target unit and any units within 3 hexes of the target, causing them to randomly attack any nearby creature upon their next turn, be they friend or foe."
 			}
 		}
 	},
@@ -24,13 +134,13 @@
 		},
 		"levels" : {
 			"none" : {
-				"description" : "{Divine Strength}\n\nCauses the selected allied unit to inflict maximum damage in combat. Removes Curse effect. Does not affect undead."
+				"description" : "{Divine Strength}\n\nCauses the target allied unit to inflict maximum damage in combat. Removes Curse effect. Does not affect undead."
 			},
 			"basic" : {
-				"description" : "{Basic Divine Strength}\n\nCauses the selected allied unit to inflict maximum damage in combat. Removes Curse effect. Does not affect undead."
+				"description" : "{Basic Divine Strength}\n\nCauses the target allied unit to inflict maximum damage in combat. Removes Curse effect. Does not affect undead."
 			},
 			"advanced" : {
-				"description" : "{Advanced Divine Strength}\n\nCauses the selected allied unit to inflict damage greater than their normal maximum damange in combat by 1. Removes Curse effect. Does not affect undead."
+				"description" : "{Advanced Divine Strength}\n\nCauses the target allied unit to inflict damage greater than their normal maximum damange in combat by 1. Removes Curse effect. Does not affect undead."
 			},
 			"expert" : {
 				"description" : "{Expert Divine Strength}\n\nCauses all allied units to inflict damage greater than their normal maximum damange in combat by 1. Removes Curse effect. Does not affect undead."
@@ -41,6 +151,75 @@
 		"school" : {
 			"fire" : false,
 			"01lightSchool" : true
+		}
+	},
+	"core:bloodlust" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Bloodlust}\n\nIncreases the Attack of a target friendly unit by 3 in melee combat."
+			},
+			"basic" : {
+				"description" : "{Basic Bloodlust}\n\nIncreases the Attack of a target friendly unit by 3 in melee combat."
+			},
+			"advanced" : {
+				"description" : "{Advanced Bloodlust}\n\nIncreases the Attack of a target friendly unit by 6 in melee combat."
+			},
+			"expert" : {
+				"description" : "{Expert Bloodlust}\n\nIncreases the Attack of all friendly units by 6 in melee combat."
+			}
+		}
+	},
+	"core:chainLightning" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Chain Lightning}\n\nCauses a bolt of lightning to strike the target enemy unit which then jumps to 3 additional targets. Friendly units can become chain targets if they are closer than enemy units.\n\nTarget enemy troop receives (Spell Power x 40 + 25) damage, with subsequent units receiving half the damage of the previous unit.\n"
+			},
+			"basic" : {
+				"description" : "{Basic Chain Lightning}\n\nCauses a bolt of lightning to strike the target enemy unit which then jumps to 3 additional targets. Friendly units can become chain targets if they are closer than enemy units.\n\nTarget enemy troop receives (Spell Power x 40 + 25) damage, with subsequent units receiving half the damage of the previous unit.\n"
+			},
+			"advanced" : {
+				"description" : "{Advanced Chain Lightning}\n\nCauses a bolt of lightning to strike the target enemy unit which then jumps to 3 additional targets. Friendly units can become chain targets if they are closer than enemy units.\n\nTarget enemy troop receives (Spell Power x 40 + 50) damage, with subsequent units receiving half the damage of the previous unit.\n"
+			},
+			"expert" : {
+				"description" : "{Expert Chain Lightning}\n\nCauses a bolt of lightning to strike the target enemy unit which then jumps to 3 additional targets. Friendly units can become chain targets if they are closer than enemy units.\n\nTarget enemy troop receives (Spell Power x 40 + 100) damage, with subsequent units receiving half the damage of the previous unit.\n"
+			}
+		}
+	},
+	"core:cure" : {
+		"power" : 10,
+		"levels" : {
+			"none" : {
+				"power" : 10,
+				"description" : "{Cure}\n\nRemoves all negative spell effects from the target friendly unit and heals it for (Spell Power x 10 + 10) Health."
+			},
+			"basic" : {
+				"power" : 10,
+				"description" : "{Basic Cure}\n\nRemoves all negative spell effects from the target friendly unit and heals it for (Spell Power x 10 + 10) Health."
+			},
+			"advanced" : {
+				"power" : 25,
+				"description" : "{Advanced Cure}\n\nRemoves all negative spell effects from the target friendly unit and heals it for (Spell Power x 10 + 25) Health."
+			},
+			"expert" : {
+				"power" : 50,
+				"description" : "{Expert Cure}\n\nRemoves all negative spell effects from the target friendly unit and heals it for (Spell Power x 10 + 50) Health."
+			}
+		}
+	},
+	"core:curse" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Curse}\n\nCauses the target enemy unit to inflict minimum damage when attacking."
+			},
+			"basic" : {
+				"description" : "{Basic Curse}\n\nCauses the target enemy unit to inflict minimum damage when attacking."
+			},
+			"advanced" : {
+				"description" : "{Advanced Curse}\n\nCauses the target enemy unit to inflict (minimum damage -1) when attacking. The base damage of the creature cannot be reduced below 1."
+			},
+			"expert" : {
+				"description" : "{Expert Curse}\n\nCauses all enemy units to inflict (minimum damage -1) when attacking. The base damage of each creature cannot be reduced below 1."
+			}
 		}
 	},
 	"core:deathRipple" : {
@@ -62,19 +241,19 @@
 				}
 			},
 			"none" : {
-				"description" : "{Death Ripple}\n\nSends a wave of death across the battlefield that damages all enemy living units.\n\nEach unit receives (Spell Power x 10 + 10) damage.",
+				"description" : "{Death Ripple}\n\nSends a wave of death across the battlefield that damages all enemy living units.\n\nEach unit receives (Spell Power x 10 + 10) damage.\n",
 				"cost" : 12
 			},
 			"basic" : {
-				"description" : "{Basic Death Ripple}\n\nSends a wave of death across the battlefield that damages all enemy living units.\n\nEach unit receives (Spell Power x 10 + 10) damage.",
+				"description" : "{Basic Death Ripple}\n\nSends a wave of death across the battlefield that damages all enemy living units.\n\nEach unit receives (Spell Power x 10 + 10) damage.\n",
 				"cost" : 10
 			},
 			"advanced" : {
-				"description" : "{Advanced Death Ripple}\n\nSends a wave of death across the battlefield that damages all enemy living units.\n\nEach unit receives (Spell Power x 10 + 20) damage.",
+				"description" : "{Advanced Death Ripple}\n\nSends a wave of death across the battlefield that damages all enemy living units.\n\nEach unit receives (Spell Power x 10 + 20) damage.\n",
 				"cost" : 10
 			},
 			"expert" : {
-				"description" : "{Expert Death Ripple}\n\nSends a wave of death across the battlefield that damages all enemy living units.\n\nEach unit receives (Spell Power x 10 + 30) damage.",
+				"description" : "{Expert Death Ripple}\n\nSends a wave of death across the battlefield that damages all enemy living units.\n\nEach unit receives (Spell Power x 10 + 30) damage.\n",
 				"cost" : 10
 			}
 		}
@@ -92,16 +271,16 @@
 				}
 			},
 			"none" : {
-				"description" : "{Destroy Undead}\n\nCasts a divine light that attempts to destroy all enemy undead units on the battlefield.\n\nEach unit receives (Spell Power x 20 + 10) damage."
+				"description" : "{Destroy Undead}\n\nCasts a divine light that attempts to destroy all enemy undead units on the battlefield.\n\nEach unit receives (Spell Power x 20 + 10) damage.\n"
 			},
 			"basic" : {
-				"description" : "{Basic Destroy Undead}\n\nCasts a divine light that attempts to destroy all enemy undead units on the battlefield.\n\nEach unit receives (Spell Power x 20 + 10) damage."
+				"description" : "{Basic Destroy Undead}\n\nCasts a divine light that attempts to destroy all enemy undead units on the battlefield.\n\nEach unit receives (Spell Power x 20 + 10) damage.\n"
 			},
 			"advanced" : {
-				"description" : "{Advanced Destroy Undead}\n\nCasts a divine light that attempts to destroy all enemy undead units on the battlefield.\n\nEach unit receives (Spell Power x 20 + 20) damage."
+				"description" : "{Advanced Destroy Undead}\n\nCasts a divine light that attempts to destroy all enemy undead units on the battlefield.\n\nEach unit receives (Spell Power x 20 + 20) damage.\n"
 			},
 			"expert" : {
-				"description" : "{Expert Destroy Undead}\n\nCasts a divine light that attempts to destroy all enemy undead units on the battlefield.\n\nEach unit receives (Spell Power x 20 + 50) damage."
+				"description" : "{Expert Destroy Undead}\n\nCasts a divine light that attempts to destroy all enemy undead units on the battlefield.\n\nEach unit receives (Spell Power x 20 + 50) damage.\n"
 			}
 		}
 	},
@@ -148,8 +327,32 @@
 			}
 		}
 	},
+	"core:disruptingRay" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Disrupting Ray}\n\nPermanently reduces the Defense of the target enemy unit by 3."
+			},
+			"basic" : {
+				"description" : "{Basic Disrupting Ray}\n\nPermanently reduces the Defense of the target enemy unit by 3."
+			},
+			"advanced" : {
+				"description" : "{Advanced Disrupting Ray}\n\nPermanently reduces the Defense of the target enemy unit by 4."
+			},
+			"expert" : {
+				"description" : "{Expert Disrupting Ray}\n\nPermanently reduces the Defense of the target enemy unit by 6.",
+				"battleEffects" : {
+					"disruptingRay" : {
+						"bonus" : {
+							"primarySkill" : {
+								"val" : -6
+							}
+						}
+					}
+				}
+			}
+		}
+	},
 	"core:fireball" : {
-		"power" : 10,
 		"levels" : {
 			"base" : {
 				"battleEffects" : {
@@ -171,15 +374,15 @@
 				}
 			},
 			"none" : {
-				"description" : "{Fireball}\n\nCauses the target area to burst into flames.\n\nEach unit receives (Spell Power x 10 + 20) damage and has their Health reduced by 5% for 3 turns.",
+				"description" : "{Fireball}\n\nCauses the target area to burst into flames.\n\nEach unit receives (Spell Power x 10 + 20) damage and has their Health reduced by 5% for 3 turns.\n",
 				"power" : 20
 			},
 			"basic" : {
-				"description" : "{Basic Fireball}\n\nCauses the target area to burst into flames.\n\nEach unit receives (Spell Power x 10 + 20) damage and has their Health reduced by 5% for 3 turns.",
+				"description" : "{Basic Fireball}\n\nCauses the target area to burst into flames.\n\nEach unit receives (Spell Power x 10 + 20) damage and has their Health reduced by 5% for 3 turns.\n",
 				"power" : 20
 			},
 			"advanced" : {
-				"description" : "{Advanced Fireball}\n\nCauses the target area to burst into flames.\n\nEach unit receives (Spell Power x 10 + 40) damage and has their Health reduced by 10% for 3 turns.",
+				"description" : "{Advanced Fireball}\n\nCauses the target area to burst into flames.\n\nEach unit receives (Spell Power x 10 + 40) damage and has their Health reduced by 10% for 3 turns.\n",
 				"power" : 40,
 				"battleEffects" : {
 					"effect01" : {
@@ -192,7 +395,7 @@
 				}
 			},
 			"expert" : {
-				"description" : "{Expert Fireball}\n\nCauses the target area to burst into flames.\n\nEach unit receives (Spell Power x 10 + 80) damage and has their Health reduced by 15% for 3 turns.",
+				"description" : "{Expert Fireball}\n\nCauses the target area to burst into flames.\n\nEach unit receives (Spell Power x 10 + 80) damage and has their Health reduced by 15% for 3 turns.\n",
 				"power" : 80,
 				"battleEffects" : {
 					"effect01" : {
@@ -203,6 +406,54 @@
 						}
 					}
 				}
+			}
+		}
+	},
+	"core:fireShield" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 20% of any melee damage dealt to it back to its attacker."
+			},
+			"basic" : {
+				"description" : "{Basic Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 20% of any melee damage dealt to it back to its attacker."
+			},
+			"advanced" : {
+				"description" : "{Advanced Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 25% of any melee damage dealt to it back to its attacker."
+			},
+			"expert" : {
+				"description" : "{Expert Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 30% of any melee damage dealt to it back to its attacker."
+			}
+		}
+	},
+	"core:fireWall" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Fire Wall}\n\nPlaces a 2-hex wildfire on the battlefield at a point specified by the caster.\n\nAny unit that passes through the fire receives (Spell Power x 15 + 10) damage.\n"
+			},
+			"basic" : {
+				"description" : "{Basic Fire Wall}\n\nPlaces a 2-hex wildfire on the battlefield at a point specified by the caster.\n\nAny unit that passes through the fire receives (Spell Power x 15 + 10) damage.\n"
+			},
+			"advanced" : {
+				"description" : "{Advanced Fire Wall}\n\nPlaces a 3-hex wildfire on the battlefield at a point specified by the caster.\n\nAny unit that passes through the fire receives (Spell Power x 15 + 20) damage.\n"
+			},
+			"expert" : {
+				"description" : "{Expert Fire Wall}\n\nPlaces a 3-hex wildfire on the battlefield at a point specified by the caster.\n\nAny unit that passes through the fire receives (Spell Power x 15 + 50) damage.\n"
+			}
+		}
+	},
+	"core:forgetfulness" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Forgetfulness}\n\nCauses 50% of the creatures in the target enemy stack of ranged units to forget how to use their ranged and melee attacks."
+			},
+			"basic" : {
+				"description" : "{Basic Forgetfulness}\n\nCauses 50% of the creatures in the target enemy stack of ranged units to forget how to use their ranged and melee attacks."
+			},
+			"advanced" : {
+				"description" : "{Advanced Forgetfulness}\n\nCauses 100% of the creatures in the target enemy stack of ranged units to forget how to use their ranged attacks, and 50% of them also forget how to use their melee attacks."
+			},
+			"expert" : {
+				"description" : "{Expert Forgetfulness}\n\nCauses all enemy ranged units to forget how to use their ranged attacks, and 50% of them also forget how to use their melee attacks."
 			}
 		}
 	},
@@ -258,17 +509,17 @@
 				}
 			},
 			"none" : {
-				"description" : "{Frost Ring}\n\nBlasts the affected units with a ring of ice-cold energy.\n\nEach unit receives (Spell Power x 10 + 20) damage and has their Speed reduced by 20% for 3 turns.",
+				"description" : "{Frost Ring}\n\nBlasts the affected units with a ring of ice-cold energy.\n\nEach unit receives (Spell Power x 10 + 20) damage and has their Speed reduced by 20% for 3 turns.\n",
 				"cost" : 14,
 				"power" : 20
 			},
 			"basic" : {
-				"description" : "{Basic Frost Ring}\n\nBlasts the affected units with a ring of ice-cold energy.\n\nEach unit receives (Spell Power x 10 + 20) damage and has their Speed reduced by 20% for 3 turns.",
+				"description" : "{Basic Frost Ring}\n\nBlasts the affected units with a ring of ice-cold energy.\n\nEach unit receives (Spell Power x 10 + 20) damage and has their Speed reduced by 20% for 3 turns.\n",
 				"cost" : 12,
 				"power" : 20
 			},
 			"advanced" : {
-				"description" : "{Advanced Frost Ring}\n\nBlasts the affected units with a ring of ice-cold energy.\n\nEach unit receives (Spell Power x 10 + 40) damage and has their Speed reduced by 25% for 3 turns.",
+				"description" : "{Advanced Frost Ring}\n\nBlasts the affected units with a ring of ice-cold energy.\n\nEach unit receives (Spell Power x 10 + 40) damage and has their Speed reduced by 25% for 3 turns.\n",
 				"cost" : 12,
 				"power" : 40,
 				"battleEffects" : {
@@ -282,7 +533,7 @@
 				}
 			},
 			"expert" : {
-				"description" : "{Expert Frost Ring}\n\nBlasts the affected units with a ring of ice-cold energy.\n\nEach unit receives (Spell Power x 10 + 80) damage and has their Speed reduced by 30% for 3 turns.",
+				"description" : "{Expert Frost Ring}\n\nBlasts the affected units with a ring of ice-cold energy.\n\nEach unit receives (Spell Power x 10 + 80) damage and has their Speed reduced by 30% for 3 turns.\n",
 				"cost" : 12,
 				"power" : 80,
 				"battleEffects" : {
@@ -294,6 +545,43 @@
 						}
 					}
 				}
+			}
+		}
+	},
+	"core:haste" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Haste}\n\nIncreases the speed of the target allied unit by 3."
+			},
+			"basic" : {
+				"description" : "{Basic Haste}\n\nIncreases the speed of the target allied unit by 3."
+			},
+			"advanced" : {
+				"description" : "{Advanced Haste}\n\nIncreases the speed of the target allied unit by 5."
+			},
+			"expert" : {
+				"description" : "{Expert Haste}\n\nIncreases the speed of all allied units by 5."
+			}
+		}
+	},
+	"core:hypnotize" : {
+		"name" : "Hypnotise",
+		"levels" : {
+			"none" : {
+				"power" : 50,
+				"description" : "{Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 50) Health under your control.\n\nDoes not affect undead or non-living units."
+			},
+			"basic" : {
+				"power" : 50,
+				"description" : "{Basic Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 50) Health under your control.\n\nDoes not affect undead or non-living units."
+			},
+			"advanced" : {
+				"power" : 150,
+				"description" : "{Advanced Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 150) Health under your control.\n\nDoes not affect undead or non-living units."
+			},
+			"expert" : {
+				"power" : 250,
+				"description" : "{Expert Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 250) Health under your control.\n\nDoes not affect undead or non-living units."
 			}
 		}
 	},
@@ -329,21 +617,68 @@
 				}
 			},
 			"none" : {
-				"description" : "{Ice Bolt}\n\nDrains the body heat from the selected enemy unit.\n\nTarget enemy troop receives (Spell Power x 20 + 10) damage and is frozen for 1 turn (or until attacked)."
+				"description" : "{Ice Bolt}\n\nDrains the body heat from the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 20 + 10) damage and is frozen for 1 turn (or until attacked).\n"
 			},
 			"basic" : {
-				"description" : "{Basic Ice Bolt}\n\nDrains the body heat from the selected enemy unit.\n\nTarget enemy troop receives (Spell Power x 20 + 10) damage and is frozen for 1 turn (or until attacked)."
+				"description" : "{Basic Ice Bolt}\n\nDrains the body heat from the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 20 + 10) damage and is frozen for 1 turn (or until attacked).\n"
 			},
 			"advanced" : {
-				"description" : "{Advanced Ice Bolt}\n\nDrains the body heat from the selected enemy unit.\n\nTarget enemy troop receives (Spell Power x 20 + 20) damage and is frozen for 1 turn (or until attacked)."
+				"description" : "{Advanced Ice Bolt}\n\nDrains the body heat from the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 20 + 20) damage and is frozen for 1 turn (or until attacked).\n"
 			},
 			"expert" : {
-				"description" : "{Expert Ice Bolt}\n\nDrains the body heat from the selected enemy unit.\n\nTarget enemy troop receives (Spell Power x 20 + 50) damage and is frozen for 1 turn (or until attacked)."
+				"description" : "{Expert Ice Bolt}\n\nDrains the body heat from the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 20 + 50) damage and is frozen for 1 turn (or until attacked).\n"
+			}
+		}
+	},
+	"core:inferno" : {
+		"power" : 15,
+		"levels" : {
+			"none" : {
+				"description" : "{Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 20) damage.\n"
+			},
+			"basic" : {
+				"description" : "{Basic Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 20) damage.\n"
+			},
+			"advanced" : {
+				"description" : "{Advanced Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 40) damage.\n"
+			},
+			"expert" : {
+				"description" : "{Expert Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 80) damage.\n"
 			}
 		}
 	},
 	"core:landMine" : {
-		"power" : 20
+		"power" : 20,
+		"levels" : {
+			"none" : {
+				"description" : "{Land Mine}\n\nPlaces land mines on 4 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 25) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n"
+			},
+			"basic" : {
+				"description" : "{Basic Land Mine}\n\nPlaces land mines on 4 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 25) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n"
+			},
+			"advanced" : {
+				"description" : "{Advanced Land Mine}\n\nPlaces land mines on 6 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 50) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n"
+			},
+			"expert" : {
+				"description" : "{Expert Land Mine}\n\nPlaces land mines on 8 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 100) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n"
+			}
+		}
+	},
+	"core:lightningBolt" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Lightning Bolt}\n\nCauses a bolt of lightning to strike the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 25 + 10) damage.\n"
+			},
+			"basic" : {
+				"description" : "{Basic Lightning Bolt}\n\nCauses a bolt of lightning to strike the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 25 + 10) damage.\n"
+			},
+			"advanced" : {
+				"description" : "{Advanced Lightning Bolt}\n\nCauses a bolt of lightning to strike the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 25 + 20) damage.\n"
+			},
+			"expert" : {
+				"description" : "{Expert Lightning Bolt}\n\nCauses a bolt of lightning to strike the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 25 + 50) damage.\n"
+			}
+		}
 	},
 	"core:magicArrow" : {
 		"school" : {
@@ -352,51 +687,54 @@
 		},
 		"levels" : {
 			"none" : {
-				"description" : "{Magic Arrow}\n\nCauses a bolt of magical energy to strike the selected enemy unit.\n\nTarget enemy troop receives (Spell Power x 10 + 10) damage."
+				"description" : "{Magic Arrow}\n\nCauses a bolt of magical energy to strike the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 10 + 10) damage.\n"
 			},
 			"basic" : {
-				"description" : "{Basic Magic Arrow}\n\nCauses a bolt of magical energy to strike the selected enemy unit.\n\nTarget enemy troop receives (Spell Power x 10 + 10) damage."
+				"description" : "{Basic Magic Arrow}\n\nCauses a bolt of magical energy to strike the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 10 + 10) damage.\n"
 			},
 			"advanced" : {
-				"description" : "{Advanced Magic Arrow}\n\nCauses a bolt of magical energy to strike the selected enemy unit.\n\nTarget enemy troop receives (Spell Power x 10 + 20) damage."
+				"description" : "{Advanced Magic Arrow}\n\nCauses a bolt of magical energy to strike the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 10 + 20) damage.\n"
 			},
 			"expert" : {
-				"description" : "{Expert Magic Arrow}\n\nCauses a bolt of magical energy to strike the selected enemy unit.\n\nTarget enemy troop receives (Spell Power x 10 + 30) damage."
+				"description" : "{Expert Magic Arrow}\n\nCauses a bolt of magical energy to strike the target enemy unit.\n\nTarget enemy troop receives (Spell Power x 10 + 30) damage.\n"
 			}
 		}
 	},
 	"core:magicMirror" : {
 		"levels" : {
 			"none" : {
-				"description" : "{Magic Mirror}\n\nProtects the target allied unit with a magical reflective barrier. The affected unit has a 20% chance to reflect hostile, single-target spells that would usually affect it, redirecting the effects to a random enemy unit. Also provides immunity to Hypnotize.\n\nDoes not protect against creature spells, mass spells, or spells that affect an area."
+				"description" : "{Magic Mirror}\n\nProtects the target allied unit with a magical reflective barrier. The affected unit has a 20% chance to reflect hostile, single-target spells that would usually affect it, redirecting the effects to a random enemy unit. Also provides immunity to Hypnotise.\n\nDoes not protect against creature spells, mass spells, or spells that affect an area."
 			},
 			"basic" : {
-				"description" : "{Basic Magic Mirror}\n\nProtects the target allied unit with a magical reflective barrier. The affected unit has a 20% chance to reflect hostile, single-target spells that would usually affect it, redirecting the effects to a random enemy unit. Also provides immunity to Hypnotize.\n\nDoes not protect against creature spells, mass spells, or spells that affect an area."
+				"description" : "{Basic Magic Mirror}\n\nProtects the target allied unit with a magical reflective barrier. The affected unit has a 20% chance to reflect hostile, single-target spells that would usually affect it, redirecting the effects to a random enemy unit. Also provides immunity to Hypnotise.\n\nDoes not protect against creature spells, mass spells, or spells that affect an area."
 			},
 			"advanced" : {
-				"description" : "{Advanced Magic Mirror}\n\nProtects the target allied unit and any allied units adjacent to the target with a magical reflective barrier. The affected units have a 30% chance to reflect hostile, single-target spells that would usually affect them, redirecting the effects to a random enemy unit. Also provides immunity to Hypnotize.\n\nDoes not protect against creature spells, mass spells, or spells that affect an area.",
+				"description" : "{Advanced Magic Mirror}\n\nProtects the target allied unit and any allied units adjacent to the target with a magical reflective barrier. The affected units have a 30% chance to reflect hostile, single-target spells that would usually affect them, redirecting the effects to a random enemy unit. Also provides immunity to Hypnotise.\n\nDoes not protect against creature spells, mass spells, or spells that affect an area.",
 				"range" : "0,1"
 			},
 			"expert" : {
-				"description" : "{Expert Magic Mirror}\n\nProtects the target allied unit and any allied units within 2 hexes of the target with a magical reflective barrier. The affected units have a 40% chance to reflect hostile, single-target spells that would usually affect them, redirecting the effects to a random enemy unit. Also provides immunity to Hypnotize.\n\nDoes not protect against creature spells, mass spells, or spells that affect an area.",
+				"description" : "{Expert Magic Mirror}\n\nProtects the target allied unit and any allied units within 2 hexes of the target with a magical reflective barrier. The affected units have a 40% chance to reflect hostile, single-target spells that would usually affect them, redirecting the effects to a random enemy unit. Also provides immunity to Hypnotise.\n\nDoes not protect against creature spells, mass spells, or spells that affect an area.",
 				"range" : "0,1,2"
 			}
 		}
 	},
 	"core:meteorShower" : {
-		"power" : 25,
 		"levels" : {
 			"none" : {
-				"cost" : 18
+				"cost" : 18,
+				"description" : "{Meteor Shower}\n\nBombards the area with a meteor shower.\n\nEach unit receives (Spell Power x 25 + 25) damage.\n"
 			},
 			"basic" : {
-				"cost" : 15
+				"cost" : 15,
+				"description" : "{Basic Meteor Shower}\n\nBombards the area with a meteor shower.\n\nEach unit receives (Spell Power x 25 + 25) damage.\n"
 			},
 			"advanced" : {
-				"cost" : 15
+				"cost" : 15,
+				"description" : "{Advanced Meteor Shower}\n\nBombards the area with a meteor shower.\n\nEach unit receives (Spell Power x 25 + 50) damage.\n"
 			},
 			"expert" : {
-				"cost" : 15
+				"cost" : 15,
+				"description" : "{Expert Meteor Shower}\n\nBombards the area with a meteor shower.\n\nEach unit receives (Spell Power x 25 + 100) damage.\n"
 			}
 		}
 	},
@@ -483,22 +821,120 @@
 		},
 		"levels" : {
 			"none" : {
-				"description" : "{Prayer}\n\nBestows a +2 bonus to the Attack, Defense, and Speed of the selected allied unit."
+				"description" : "{Prayer}\n\nBestows a +2 bonus to the Attack, Defense, and Speed of the target allied unit."
 			},
 			"basic" : {
-				"description" : "{Basic Prayer}\n\nBestows a +2 bonus to the Attack, Defense, and Speed of the selected allied unit."
+				"description" : "{Basic Prayer}\n\nBestows a +2 bonus to the Attack, Defense, and Speed of the target allied unit."
 			},
 			"advanced" : {
-				"description" : "{Advanced Prayer}\n\nBestows a +4 bonus to the Attack, Defense, and Speed of the selected allied unit."
+				"description" : "{Advanced Prayer}\n\nBestows a +4 bonus to the Attack, Defense, and Speed of the target allied unit."
 			},
 			"expert" : {
 				"description" : "{Expert Prayer}\n\nBestows a +4 bonus to the Attack, Defense, and Speed of all allied units."
 			}
 		}
 	},
+	"core:precision" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Precision}\n\nIncreases the Attack of a target friendly unit by 3 in ranged combat."
+			},
+			"basic" : {
+				"description" : "{Basic Precision}\n\nIncreases the Attack of a target friendly unit by 3 in ranged combat."
+			},
+			"advanced" : {
+				"description" : "{Advanced Precision}\n\nIncreases the Attack of a target friendly unit by 6 in ranged combat."
+			},
+			"expert" : {
+				"description" : "{Expert Precision}\n\nIncreases the Attack of all friendly units by 6 in ranged combat."
+			}
+		}
+	},
+	"core:quicksand" : {
+		"power" : 20,
+		"levels" : {
+			"none" : {
+				"description" : "{Quicksand}\n\nPlaces patches of quicksand on 4 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n"
+			},
+			"basic" : {
+				"description" : "{Basic Quicksand}\n\nPlaces patches of quicksand on 4 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n"
+			},
+			"advanced" : {
+				"description" : "{Advanced Quicksand}\n\nPlaces patches of quicksand on 6 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n"
+			},
+			"expert" : {
+				"description" : "{Expert Quicksand}\n\nPlaces patches of quicksand on 8 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n"
+			}
+		}
+	},
+	"core:shield" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Shield}\n\nShields a target friendly unit, reducing the damage it receives from melee attacks by 15%."
+			},
+			"basic" : {
+				"description" : "{Basic Shield}\n\nShields a target friendly unit, reducing the damage it receives from melee attacks by 15%."
+			},
+			"advanced" : {
+				"description" : "{Advanced Shield}\n\nShields a target friendly unit, reducing the damage it receives from melee attacks by 30%."
+			},
+			"expert" : {
+				"description" : "{Expert Shield}\n\nShields all friendly units, reducing the damage they receive from melee attacks by 30%."
+			}
+		}
+	},
+	"core:slayer" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Slayer}\n\nIncreases the Attack of a target friendly unit by 8 when battling level 7 beasts.\n\nBeasts: Behemoths, Dragons, Hydras, Firebirds, Kirins, Sea Serpents, and Couatls."
+			},
+			"basic" : {
+				"description" : "{Basic Slayer}\n\nIncreases the Attack of a target friendly unit by 8 when battling level 7 beasts.\n\nBeasts: Behemoths, Dragons, Hydras, Firebirds, Kirins, Sea Serpents, and Couatls."
+			},
+			"advanced" : {
+				"description" : "{Advanced Slayer}\n\nIncreases the Attack of a target friendly unit by 12 when battling level 7 beasts and divine beings.\n\nBeasts: Behemoths, Dragons, Hydras, Firebirds, Kirins, Sea Serpents, and Couatls.\n\nDivine Beings: Angels, Devils, and Punishers.",
+				"battleEffects" : {
+					"slayer" : {
+						"bonus" : {
+							"slayer" : {
+								"val" : 12
+							}
+						}
+					}
+				}
+			},
+			"expert" : {
+				"description" : "{Expert Slayer}\n\nIncreases the Attack of a target friendly unit by 12 when battling all level 7 creatures.\n\nBeasts: Behemoths, Dragons, Hydras, Firebirds, Kirins, Sea Serpents, and Couatls.\n\nDivine Beings: Angels, Devils, and Punishers.\n\n Constructs & Humanoids: Dragon Mechs, Dreadnoughts, Giants, and Jotunns.",
+				"range" : "X",
+				"battleEffects" : {
+					"slayer" : {
+						"bonus" : {
+							"slayer" : {
+								"val" : 12
+							}
+						}
+					}
+				}
+			}
+		}
+	},
 	"core:slow" : {
 		"counters" : {
 			"new-old-spells-plus:waspSwarm" : true
+		},
+		"levels" : {
+			"none" : {
+				"description" : "{Slow}\n\nReduces the speed of the target enemy unit by 25%."
+			},
+			"basic" : {
+				"description" : "{Basic Slow}\n\nReduces the speed of the target enemy unit by 25%."
+			},
+			"advanced" : {
+				"description" : "{Advanced Slow}\n\nReduces the speed of the target enemy unit by 50% + 1."
+			},
+			"expert" : {
+				"description" : "{Expert Slow}\n\nReduces the speed of all enemy units by 50% + 1."
+			}
 		}
 	},
 	"core:sorrow" : {
@@ -536,6 +972,38 @@
 			}
 		}
 	},
+	"core:stoneSkin" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Stone Skin}\n\nIncreases the Defense of the target friendly unit by 3."
+			},
+			"basic" : {
+				"description" : "{Basic Stone Skin}\n\nIncreases the Defense of the target friendly unit by 3."
+			},
+			"advanced" : {
+				"description" : "{Advanced Stone Skin}\n\nIncreases the Defense of the target friendly unit by 6."
+			},
+			"expert" : {
+				"description" : "{Expert Stone Skin}\n\nIncreases the Defense of all friendly units by 6."
+			}
+		}
+	},
+	"core:teleport" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Teleport}\n\nTeleports the target allied unit to an unoccupied hex on the battlefield. The unit cannot teleport over walls or moats."
+			},
+			"basic" : {
+				"description" : "{Basic Teleport}\n\nTeleports the target allied unit to an unoccupied hex on the battlefield. The unit cannot teleport over walls or moats."
+			},
+			"advanced" : {
+				"description" : "{Advanced Teleport}\n\nTeleports the target allied unit to an unoccupied hex on the battlefield. The unit can teleport over moats but not walls."
+			},
+			"expert" : {
+				"description" : "{Expert Teleport}\n\nTeleports the target allied unit to an unoccupied hex on the battlefield. The unit can teleport without any restrictions."
+			}
+		}
+	},
 	"core:townPortal" : {
 		"school" : {
 			"air" : true,
@@ -560,6 +1028,124 @@
 			"water" : true,
 			"01lightSchool" : true,
 			"02darkSchool" : true
+		}
+	},
+	"core:weakness" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Weakness}\n\nReduces the Attack of a target enemy unit by 3."
+			},
+			"basic" : {
+				"description" : "{Basic Weakness}\n\nReduces the Attack of a target enemy unit by 3."
+			},
+			"advanced" : {
+				"description" : "{Advanced Weakness}\n\nReduces the Attack of a target enemy unit by 6."
+			},
+			"expert" : {
+				"description" : "{Expert Weakness}\n\nReduces the Attack of all enemy units by 6."
+			}
+		}
+	},
+	// RESURRECTION SPELLS
+	"core:animateDead" : {
+		"levels" : {
+			"none" : {
+				"power" : 40,
+				"description" : "{Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle."
+			},
+			"basic" : {
+				"power" : 40,
+				"description" : "{Basic Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle."
+			},
+			"advanced" : {
+				"power" : 80,
+				"description" : "{Advanced Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 80) Health worth of creatures restored to life permanently."
+			},
+			"expert" : {
+				"power" : 160,
+				"description" : "{Expert Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 160) Health worth of creatures restored to life permanently."
+			}
+		}
+	},
+	"core:resurrection" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle."
+			},
+			"basic" : {
+				"description" : "{Basic Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle."
+			},
+			"advanced" : {
+				"description" : "{Advanced Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 80) Health worth of creatures restored to life permanently."
+			},
+			"expert" : {
+				"description" : "{Expert Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 160) Health worth of creatures restored to life permanently."
+			}
+		}
+	},
+	// PROTECTION SPELLS
+	"core:protectAir" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Protection from Air}\n\nProtects the target friendly unit with a mighty shield of air, reducing incoming Air Magic damage by 50%."
+			},
+			"basic" : {
+				"description" : "{Basic Protection from Air}\n\nProtects the target friendly unit with a mighty shield of air, reducing incoming Air Magic damage by 50%."
+			},
+			"advanced" : {
+				"description" : "{Advanced Protection from Air}\n\nProtects the target friendly unit with a mighty shield of air, reducing incoming Air Magic damage by 75%."
+			},
+			"expert" : {
+				"description" : "{Expert Protection from Air}\n\nProtects all friendly units with mighty shields of air, reducing incoming Air Magic damage by 75%."
+			}
+		}
+	},
+	"core:protectEarth" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Protection from Earth}\n\nProtects the target friendly unit with a stalwart shield of earth, reducing incoming Earth Magic damage by 50%."
+			},
+			"basic" : {
+				"description" : "{Basic Protection from Earth}\n\nProtects the target friendly unit with a stalwart shield of earth, reducing incoming Earth Magic damage by 50%."
+			},
+			"advanced" : {
+				"description" : "{Advanced Protection from Earth}\n\nProtects the target friendly unit with a stalwart shield of earth, reducing incoming Earth Magic damage by 75%."
+			},
+			"expert" : {
+				"description" : "{Expert Protection from Earth}\n\nProtects all friendly units with stalwart shields of earth, reducing incoming Earth Magic damage by 75%."
+			}
+		}
+	},
+	"core:protectFire" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Protection from Fire}\n\nProtects the target friendly unit with a raging shield of fire, reducing incoming Fire Magic damage by 50%."
+			},
+			"basic" : {
+				"description" : "{Basic Protection from Fire}\n\nProtects the target friendly unit with a raging shield of fire, reducing incoming Fire Magic damage by 50%."
+			},
+			"advanced" : {
+				"description" : "{Advanced Protection from Fire}\n\nProtects the target friendly unit with a raging shield of fire, reducing incoming Fire Magic damage by 75%."
+			},
+			"expert" : {
+				"description" : "{Expert Protection from Fire}\n\nProtects all friendly units with raging shields of fire, reducing incoming Fire Magic damage by 75%."
+			}
+		}
+	},
+	"core:protectWater" : {
+		"levels" : {
+			"none" : {
+				"description" : "{Protection from Water}\n\nProtects the target friendly unit with a flowing shield of water, reducing incoming Water Magic damage by 50%."
+			},
+			"basic" : {
+				"description" : "{Basic Protection from Water}\n\nProtects the target friendly unit with a flowing shield of water, reducing incoming Water Magic damage by 50%."
+			},
+			"advanced" : {
+				"description" : "{Advanced Protection from Water}\n\nProtects the target friendly unit with a flowing shield of water, reducing incoming Water Magic damage by 75%."
+			},
+			"expert" : {
+				"description" : "{Expert Protection from Water}\n\nProtects all friendly units with flowing shields of water, reducing incoming Water Magic damage by 75%."
+			}
 		}
 	},
 	// SUMMON ELEMENTAL SPELLS
@@ -741,17 +1327,17 @@
 				}
 			},
 			"none" : {
-				"description" : "{Deep Freeze}\n\nFreezes the target enemy troop with a wave of sheer cold for 3 turns.\n\nTarget enemy troop receives (Spell Power x 50 + 50) damage. It receives 20% increased damage until it is attacked or thaws out.",
+				"description" : "{Deep Freeze}\n\nFreezes the target enemy troop with a wave of sheer cold for 3 turns.\n\nTarget enemy troop receives (Spell Power x 50 + 50) damage. It receives 20% increased damage until it is attacked or thaws out.\n",
 				"cost" : 30,
 				"power" : 50
 			},
 			"basic" : {
-				"description" : "{Basic Deep Freeze}\n\nFreezes the target enemy troop with a wave of sheer cold for 3 turns.\n\nTarget enemy troop receives (Spell Power x 50 + 50) damage. It receives 20% increased damage until it is attacked or thaws out.",
+				"description" : "{Basic Deep Freeze}\n\nFreezes the target enemy troop with a wave of sheer cold for 3 turns.\n\nTarget enemy troop receives (Spell Power x 50 + 50) damage. It receives 20% increased damage until it is attacked or thaws out.\n",
 				"cost" : 25,
 				"power" : 50
 			},
 			"advanced" : {
-				"description" : "{Advanced Deep Freeze}\n\nFreezes the target enemy troop with a wave of sheer cold for 3 turns.\n\nTarget enemy troop receives (Spell Power x 50 + 100) damage. It receives 35% increased damage until it is attacked or thaws out.",
+				"description" : "{Advanced Deep Freeze}\n\nFreezes the target enemy troop with a wave of sheer cold for 3 turns.\n\nTarget enemy troop receives (Spell Power x 50 + 100) damage. It receives 35% increased damage until it is attacked or thaws out.\n",
 				"cost" : 25,
 				"power" : 100,
 				"battleEffects" : {
@@ -766,7 +1352,7 @@
 				}
 			},
 			"expert" : {
-				"description" : "{Expert Deep Freeze}\n\nFreezes the target enemy troop with a wave of sheer cold for 3 turns.\n\nTarget enemy troop receives (Spell Power x 50 + 150) damage. It receives 50% increased damage until it is attacked or thaws out.",
+				"description" : "{Expert Deep Freeze}\n\nFreezes the target enemy troop with a wave of sheer cold for 3 turns.\n\nTarget enemy troop receives (Spell Power x 50 + 150) damage. It receives 50% increased damage until it is attacked or thaws out.\n",
 				"cost" : 25,
 				"power" : 150,
 				"battleEffects" : {
@@ -884,7 +1470,7 @@
 			"02darkSchool" : true
 		},
 		"levels" : {
-			"none" : {
+			"none#override" : {
 				"description" : "{Puppet Master}\n\nPuppeteers an enemy troop under your control until they receive damage.\n\nThe affected troop has its Speed reduced by 50%. Does not affect undead or non-living units.",
 				"cost" : 40,
 				"battleEffects" : {
@@ -907,7 +1493,7 @@
 					}
 				}
 			},
-			"basic" : {
+			"basic#override" : {
 				"description" : "{Basic Puppet Master}\n\nPuppeteers an enemy troop under your control until they receive damage.\n\nThe affected troop has its Speed reduced by 50%. Does not affect undead or non-living units.",
 				"cost" : 35,
 				"battleEffects" : {
@@ -930,7 +1516,7 @@
 					}
 				}
 			},
-			"advanced" : {
+			"advanced#override" : {
 				"description" : "{Advanced Puppet Master}\n\nPuppeteers an enemy troop under your control until they receive damage.\n\nThe affected troop has its Speed reduced by 25%. Does not affect undead or non-living units.",
 				"cost" : 35,
 				"battleEffects" : {
@@ -953,7 +1539,7 @@
 					}
 				}
 			},
-			"expert" : {
+			"expert#override" : {
 				"description" : "{Expert Puppet Master}\n\nPuppeteers an enemy troop under your control until they receive damage.\n\nDoes not affect undead or non-living units.",
 				"cost" : 35,
 				"battleEffects" : {
@@ -1044,17 +1630,17 @@
 				}
 			},
 			"none" : {
-				"description" : "{Wasp Swarm}\n\nConjures a swarm of wasps to assail the target enemy.\n\nTarget enemy troop receives (Spell Power x 10 + 10) damage and has its Speed reduced by 20%. Does not affect undead or non-living units.",
+				"description" : "{Wasp Swarm}\n\nConjures a swarm of wasps to assail the target enemy.\n\nTarget enemy troop receives (Spell Power x 10 + 10) damage and has its Speed reduced by 20%. Does not affect undead or non-living units.\n",
 				"cost" : 8,
 				"power" : 10
 			},
 			"basic" : {
-				"description" : "{Basic Wasp Swarm}\n\nConjures a swarm of wasps to assail the target enemy.\n\nTarget enemy troop receives (Spell Power x 10 + 10) damage and has its Speed reduced by 20%. Does not affect undead or non-living units.",
+				"description" : "{Basic Wasp Swarm}\n\nConjures a swarm of wasps to assail the target enemy.\n\nTarget enemy troop receives (Spell Power x 10 + 10) damage and has its Speed reduced by 20%. Does not affect undead or non-living units.\n",
 				"cost" : 6,
 				"power" : 10
 			},
 			"advanced" : {
-				"description" : "{Advanced Wasp Swarm}\n\nConjures a swarm of wasps to assail the target enemy.\n\nTarget enemy troop receives (Spell Power x 10 + 15) damage and has its Speed reduced by 40%. Does not affect undead or non-living units.",
+				"description" : "{Advanced Wasp Swarm}\n\nConjures a swarm of wasps to assail the target enemy.\n\nTarget enemy troop receives (Spell Power x 10 + 15) damage and has its Speed reduced by 40%. Does not affect undead or non-living units.\n",
 				"cost" : 6,
 				"power" : 15,
 				"battleEffects" : {
@@ -1068,7 +1654,7 @@
 				}
 			},
 			"expert" : {
-				"description" : "{Expert Wasp Swarm}\n\nConjures a swarm of wasps to assail the target enemy.\n\nTarget enemy troop receives (Spell Power x 10 + 20) damage and has its Speed reduced by 60%. Does not affect undead or non-living units.",
+				"description" : "{Expert Wasp Swarm}\n\nConjures a swarm of wasps to assail the target enemy.\n\nTarget enemy troop receives (Spell Power x 10 + 20) damage and has its Speed reduced by 60%. Does not affect undead or non-living units.\n",
 				"cost" : 6,
 				"power" : 20,
 				"battleEffects" : {

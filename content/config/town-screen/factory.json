@@ -1,0 +1,23 @@
+{
+	"hota.factory:factory" : {
+		"town" : {
+			"buildings" : {
+				"dwellingUpLvl7" : {
+					"cost" : {
+						"gold" : 15000,
+						"wood" : 10,
+						"ore" : 10,
+						"crystal" : 10
+					}
+				},
+				"dwellingLvl8" : {
+					"cost" : {
+						"gold" : 10000,
+						"ore" : 20,
+						"crystal" : 10
+					}
+				}
+			}
+		}
+	}
+}
