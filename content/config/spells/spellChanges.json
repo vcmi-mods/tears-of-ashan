@@ -7,7 +7,9 @@
 				"range" : "0",
 				"cost" : 0,
 				"power" : 75,
-				"targetModifier" : {"smart":true},
+				"targetModifier" : {
+					"smart" : true
+				},
 				"battleEffects" : {
 					"heal" : {
 						"type" : "heal",
@@ -38,7 +40,7 @@
 				"power" : 150,
 				"battleEffects" : {
 					"heal" : {
-						"healLevel":"resurrect",
+						"healLevel" : "resurrect",
 						"minValue" : 100
 					}
 				}
@@ -47,7 +49,7 @@
 				"power" : 250,
 				"battleEffects" : {
 					"heal" : {
-						"healLevel":"resurrect",
+						"healLevel" : "resurrect",
 						"minValue" : 150
 					}
 				}
@@ -410,16 +412,16 @@
 	"core:fireShield" : {
 		"levels" : {
 			"none" : {
-				"description" : "{Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 20% of any melee damage dealt to it back to its attacker.",
+				"description" : "{Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 20% of any melee damage dealt to it back to its attacker."
 			},
 			"basic" : {
-				"description" : "{Basic Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 20% of any melee damage dealt to it back to its attacker.",
+				"description" : "{Basic Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 20% of any melee damage dealt to it back to its attacker."
 			},
 			"advanced" : {
-				"description" : "{Advanced Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 25% of any melee damage dealt to it back to its attacker.",
+				"description" : "{Advanced Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 25% of any melee damage dealt to it back to its attacker."
 			},
 			"expert" : {
-				"description" : "{Expert Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 30% of any melee damage dealt to it back to its attacker.",
+				"description" : "{Expert Fire Shield}\n\nEnvelops the target allied unit in a shield of fire, reflecting 30% of any melee damage dealt to it back to its attacker."
 			}
 		}
 	},
@@ -567,19 +569,19 @@
 		"levels" : {
 			"none" : {
 				"power" : 50,
-				"description" : "{Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 50) Health under your control.\n\nDoes not affect undead or non-living units.",
+				"description" : "{Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 50) Health under your control.\n\nDoes not affect undead or non-living units."
 			},
 			"basic" : {
 				"power" : 50,
-				"description" : "{Basic Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 50) Health under your control.\n\nDoes not affect undead or non-living units.",
+				"description" : "{Basic Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 50) Health under your control.\n\nDoes not affect undead or non-living units."
 			},
 			"advanced" : {
 				"power" : 150,
-				"description" : "{Advanced Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 150) Health under your control.\n\nDoes not affect undead or non-living units.",
+				"description" : "{Advanced Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 150) Health under your control.\n\nDoes not affect undead or non-living units."
 			},
 			"expert" : {
 				"power" : 250,
-				"description" : "{Expert Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 250) Health under your control.\n\nDoes not affect undead or non-living units.",
+				"description" : "{Expert Hypnotise}\n\nHypnotises an enemy troop with less than (Spell Power x 25 + 250) Health under your control.\n\nDoes not affect undead or non-living units."
 			}
 		}
 	},
@@ -632,16 +634,16 @@
 		"power" : 15,
 		"levels" : {
 			"none" : {
-				"description" : "{Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 20) damage.\n",
+				"description" : "{Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 20) damage.\n"
 			},
 			"basic" : {
-				"description" : "{Basic Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 20) damage.\n",
+				"description" : "{Basic Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 20) damage.\n"
 			},
 			"advanced" : {
-				"description" : "{Advanced Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 40) damage.\n",
+				"description" : "{Advanced Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 40) damage.\n"
 			},
 			"expert" : {
-				"description" : "{Expert Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 80) damage.\n",
+				"description" : "{Expert Inferno}\n\nCauses a huge blast of fire to strike the area.\n\nEach unit receives (Spell Power x 15 + 80) damage.\n"
 			}
 		}
 	},
@@ -649,16 +651,16 @@
 		"power" : 20,
 		"levels" : {
 			"none" : {
-				"description" : "{Land Mine}\n\nPlaces land mines on 4 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 25) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n",
+				"description" : "{Land Mine}\n\nPlaces land mines on 4 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 25) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n"
 			},
 			"basic" : {
-				"description" : "{Basic Land Mine}\n\nPlaces land mines on 4 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 25) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n",
+				"description" : "{Basic Land Mine}\n\nPlaces land mines on 4 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 25) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n"
 			},
 			"advanced" : {
-				"description" : "{Advanced Land Mine}\n\nPlaces land mines on 6 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 50) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n",
+				"description" : "{Advanced Land Mine}\n\nPlaces land mines on 6 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 50) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n"
 			},
 			"expert" : {
-				"description" : "{Expert Land Mine}\n\nPlaces land mines on 8 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 100) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n",
+				"description" : "{Expert Land Mine}\n\nPlaces land mines on 8 random hexes on the battlefield.\n\nEach Land Mine deals (Spell Power x 20 + 100) damage.\n\nEnemy creatures battling on their native terrain can see the mines and can cross them safely. The mines are invisible to all others.\n"
 			}
 		}
 	},
@@ -852,16 +854,16 @@
 		"power" : 20,
 		"levels" : {
 			"none" : {
-				"description" : "{Quicksand}\n\nPlaces patches of quicksand on 4 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n",
+				"description" : "{Quicksand}\n\nPlaces patches of quicksand on 4 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n"
 			},
 			"basic" : {
-				"description" : "{Basic Quicksand}\n\nPlaces patches of quicksand on 4 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n",
+				"description" : "{Basic Quicksand}\n\nPlaces patches of quicksand on 4 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n"
 			},
 			"advanced" : {
-				"description" : "{Advanced Quicksand}\n\nPlaces patches of quicksand on 6 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n",
+				"description" : "{Advanced Quicksand}\n\nPlaces patches of quicksand on 6 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n"
 			},
 			"expert" : {
-				"description" : "{Expert Quicksand}\n\nPlaces patches of quicksand on 8 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n",
+				"description" : "{Expert Quicksand}\n\nPlaces patches of quicksand on 8 random hexes on the battlefield.\n\nEach patch of quicksand halts the unit passing over it and renders it inactive until its next turn.\n\nEnemy creatures battling on their native terrain can see the quicksand and will avoid it. The quicksand is invisible to all others.\n"
 			}
 		}
 	},
@@ -1049,35 +1051,35 @@
 		"levels" : {
 			"none" : {
 				"power" : 40,
-				"description" : "{Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle.",
+				"description" : "{Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle."
 			},
 			"basic" : {
 				"power" : 40,
-				"description" : "{Basic Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle.",
+				"description" : "{Basic Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle."
 			},
 			"advanced" : {
 				"power" : 80,
-				"description" : "{Advanced Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 80) Health worth of creatures restored to life permanently.",
+				"description" : "{Advanced Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 80) Health worth of creatures restored to life permanently."
 			},
 			"expert" : {
 				"power" : 160,
-				"description" : "{Expert Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 160) Health worth of creatures restored to life permanently.",
+				"description" : "{Expert Animate Dead}\n\nTarget allied undead troop with destroyed creatures has (Spell Power x 50 + 160) Health worth of creatures restored to life permanently."
 			}
 		}
 	},
 	"core:resurrection" : {
 		"levels" : {
 			"none" : {
-				"description" : "{Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle.",
+				"description" : "{Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle."
 			},
 			"basic" : {
-				"description" : "{Basic Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle.",
+				"description" : "{Basic Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 40) Health worth of creatures restored to life for the duration of the current battle."
 			},
 			"advanced" : {
-				"description" : "{Advanced Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 80) Health worth of creatures restored to life permanently.",
+				"description" : "{Advanced Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 80) Health worth of creatures restored to life permanently."
 			},
 			"expert" : {
-				"description" : "{Expert Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 160) Health worth of creatures restored to life permanently.",
+				"description" : "{Expert Resurrection}\n\nTarget allied living troop with destroyed creatures has (Spell Power x 50 + 160) Health worth of creatures restored to life permanently."
 			}
 		}
 	},
