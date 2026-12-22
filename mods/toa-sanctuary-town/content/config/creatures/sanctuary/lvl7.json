@@ -31,6 +31,11 @@
 		],
 		"doubleWide" : true,
 		"abilities" : {
+			"king1" : {
+				"type" : "KING",
+				"val" : 1,
+				"valueType" : "ADDITIVE_VALUE"
+			},
 			"sanctuary" : {
 				"type" : "SANCTUARY"
 			},
