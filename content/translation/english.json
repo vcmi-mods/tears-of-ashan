@@ -1,4 +1,5 @@
 {
+	"artifact.core.angelicAlliance.description" : "{Angelic Alliance}\n\nIn addition to its component effects, this item grants you the ability to mix Good (Castle, Rampart, Tower, Sanctuary) and Neutral (Stronghold, Fortress, Conflux, Cove, Factory, Bulwark/Crownwork) creatures without incurring a morale penalty. Also casts Expert Prayer for 10 rounds at the start of combat.",
 	"artifact.core.armageddonsBlade.description" : "{Armageddon's Blade}\n\nIn addition to its component effects, this item grants you Expert Armageddon and renders your units immune to Armageddon.",
 	"artifact.core.breastplateOfBrimstone.description" : "{Breastplate of Brimstone}\n\nWorn on the torso, this item increases your Power skill by +6.",
 	"artifact.core.breastplateOfPetrifiedWood.description" : "{Breastplate of Petrified Wood}\n\nWorn on the torso, this item increases your Power skill by +2.",
