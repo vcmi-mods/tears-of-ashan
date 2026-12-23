@@ -904,7 +904,7 @@
 				}
 			},
 			"expert" : {
-				"description" : "{Expert Slayer}\n\nIncreases the Attack of a target friendly unit by 12 when battling all level 7 creatures.\n\nBeasts: Behemoths, Dragons, Hydras, Firebirds, Kirins, Sea Serpents, and Couatls.\n\nDivine Beings: Angels, Devils, and Punishers.\n\n Constructs & Humanoids: Dragon Mechs, Dreadnoughts, Giants, and Jotunns.",
+				"description" : "{Expert Slayer}\n\nIncreases the Attack of all friendly units by 12 when battling all level 7 creatures.\n\nBeasts: Behemoths, Dragons, Hydras, Firebirds, Kirins, Sea Serpents, and Couatls.\n\nDivine Beings: Angels, Devils, and Punishers.\n\n Constructs & Humanoids: Dragon Mechs, Dreadnoughts, Giants, and Jotunns.",
 				"range" : "X",
 				"battleEffects" : {
 					"slayer" : {
