@@ -50,6 +50,11 @@
 		],
 		"value" : 34000
 	},
+	"core:angelicAlliance" : {
+		"text" : {
+			"description" : "{Angelic Alliance}\n\nIn addition to its component effects, this item grants you the ability to mix Good (Castle, Rampart, Tower, Sanctuary) and Neutral (Stronghold, Fortress, Conflux, Cove, Factory, Bulwark/Crownwork) creatures without incurring a morale penalty. Also casts Expert Prayer for 10 rounds at the start of combat."
+		}
+	},
 	"core:titansThunder" : {
 		"text" : {
 			"description" : "{Titan's Thunder}\n\nIn addition to its component effects, this item grants you Titan's Lightning Bolt, a permanent Spell Book, and increases Air Magic Damage dealt by +50%."
