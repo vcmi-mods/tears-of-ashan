@@ -650,7 +650,7 @@
 					"campaignBonus" : "BoEup_6.pcx",
 					"border" : "town-screen/forge/borders/juggernaut02",
 					"area" : "town-screen/forge/areas/juggernaut02"
-				}//,
+				} //,
 				//"dwellingLvl8" : {
 				//	"animation" : "town-screen/forge/buildings/grail",
 				//	"x" : 377,
@@ -1320,7 +1320,7 @@
 					[
 						"dwellingLvl7",
 						"dwellingUpLvl7"
-					]//,
+					] //,
 					//[
 					//	"dwellingLvl8"
 					//]
@@ -1355,7 +1355,7 @@
 				[
 					"juggernautAU",
 					"dreadnoughtAU"
-				]//,
+				] //,
 				//[
 				//	"dragonMechAU"
 				//]
