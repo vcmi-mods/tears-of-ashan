@@ -14,7 +14,7 @@
 			"specialty" : {
 				"name" : "Star Scouter",
 				"tooltip" : "Secondary Skill Bonus: Star Scouter",
-				"description" : "Receives a bonus of 50 extra movement points per level. Increases Scouting radius by 1 for every 4 levels."
+				"description" : "Receives a bonus of 100 extra movement points over land per 2 levels. Increases Scouting radius by 1 for every 4 levels."
 			}
 		},
 
@@ -40,8 +40,12 @@
 			"bonuses" : {
 				"movement" : {
 					"type" : "MOVEMENT",
-					"val" : 50,
-					"updater" : "TIMES_HERO_LEVEL"
+					"subtype" : "heroMovementLand",
+					"val" : 100,
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 2
+					}
 				},
 				"scouting" : {
 					"type" : "SIGHT_RADIUS",
