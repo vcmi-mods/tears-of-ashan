@@ -1,0 +1,75 @@
+{
+	"91corak" : {
+		"class" : "guardianClass",
+		"female" : false,
+		"special" : true,
+		"spellbook" : [
+			"viewAir",
+			"viewEarth",
+			"visions"
+		],
+		"texts" : {
+			"name" : "Corak",
+			"biography" : "Corak is not known as \"the Mysterious\" for nothing: little is known about his past. He has travelled among the stars, through countless worlds, meeting their denizens and charting their lands. In truth, Corak is a guardian, an advanced being created by the Ancients to oversee their Great Experiment. Corak's journey has one secret purpose: to track down the rogue Guardian Sheltem.",
+			"specialty" : {
+				"name" : "Star Scouter",
+				"tooltip" : "Secondary Skill Bonus: Star Scouter",
+				"description" : "Receives a bonus of 50 extra movement points per level. Increases Scouting radius by 1 for every 4 levels."
+			}
+		},
+
+		"images" : {
+			"small" : "heroes/forge/corak/portraitSmall.png",
+			"large" : "heroes/forge/corak/portraitLarge.png",
+			"specialtySmall" : "heroes/specialtySmall/Logistics.png",
+			"specialtyLarge" : "heroes/specialtyLarge/Logistics.png"
+		},
+
+		"skills" : [
+			{
+				"skill" : "logistics",
+				"level" : "basic"
+			},
+			{
+				"skill" : "scouting",
+				"level" : "basic"
+			}
+		],
+
+		"specialty" : {
+			"bonuses" : {
+				"movement" : {
+					"type" : "MOVEMENT",
+					"val" : 50,
+					"updater" : "TIMES_HERO_LEVEL"
+				},
+				"scouting" : {
+					"type" : "SIGHT_RADIUS",
+					"val" : 1,
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 4
+					}
+				}
+			}
+		},
+
+		"army" : [
+			{
+				"creature" : "gruntAU",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "cyberDeadAU",
+				"min" : 3,
+				"max" : 5
+			},
+			{
+				"creature" : "pyroAU",
+				"min" : 2,
+				"max" : 4
+			}
+		]
+	}
+}

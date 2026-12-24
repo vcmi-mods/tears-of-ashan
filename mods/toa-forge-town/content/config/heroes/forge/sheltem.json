@@ -1,0 +1,77 @@
+{
+	"92sheltem" : {
+		"class" : "guardianClass",
+		"female" : false,
+		"special" : true,
+		"spellbook" : [
+			"armageddon"
+		],
+		"texts" : {
+			"name" : "Sheltem",
+			"biography" : "Sheltem is a Guardian, an android created by the mysterious Ancients to rule over the world of Terra. However Sheltem started to resent the Ancients' interference with his mission. Because of Sheltem's erratic behaviour, he was taken into custody by another Guardian, Corak. Sheltem escaped and left a trail of deceit and destruction over several different worlds on his way back to Terra. Sheltem is ruthless and tyrannical, and will stop at nothing to achieve his goals, even if it means destroying whole planets.",
+			"specialty" : {
+				"name" : "Doombringer",
+				"tooltip" : "Spell Bonus: Armageddon",
+				"description" : "Casts Expert Armageddon with damage increased by 5% for every hero level. Allied troops are immune to Armageddon."
+			}
+		},
+
+		"images" : {
+			"small" : "heroes/forge/sheltem/portraitSmall.png",
+			"large" : "heroes/forge/sheltem/portraitLarge.png",
+			"specialtySmall" : "heroes/specialtySmall/Armageddon.png",
+			"specialtyLarge" : "heroes/specialtyLarge/Armageddon.png"
+		},
+
+		"skills" : [
+			{
+				"skill" : "fireMagic",
+				"level" : "basic"
+			},
+			{
+				"skill" : "sorcery",
+				"level" : "basic"
+			}
+		],
+
+		"specialty" : {
+			"bonuses" : {
+				"armageddon" : {
+					"type" : "SPELL",
+					"subtype" : "armageddon",
+					"val" : 3,
+					"valueType" : "AT_LEAST"
+				},
+				"immnunity" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "armageddon",
+					"addInfo" : 1
+				},
+				"fireMagicDamage" : {
+					"type" : "SPECIFIC_SPELL_DAMAGE",
+					"subtype" : "armageddon",
+					"updater" : "TIMES_HERO_LEVEL",
+					"val" : 5
+				}
+			}
+		},
+
+		"army" : [
+			{
+				"creature" : "gruntAU",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "cyberDeadAU",
+				"min" : 3,
+				"max" : 5
+			},
+			{
+				"creature" : "pyroAU",
+				"min" : 2,
+				"max" : 4
+			}
+		]
+	}
+}

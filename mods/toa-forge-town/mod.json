@@ -3,12 +3,18 @@
 	"author" : "Aphra",
 	"contact" : "",
 	"description" : "The Forge faction as shown by New World Computing at E3 in 1999, with a few extras! Thank you for playing Tears of Ashan!<p>This mod used to be linked on the Tears of Ashan Discord server after it reached 50 members, as a gift to its wonderful fans and supporters.</p>",
-	"version" : "1.1.2",
+	"version" : "1.2.0",
 	"modType" : "Town",
 
 	"keepDisabled" : true,
 
 	"changelog" : {
+		"1.2.0" : [
+			"Changed Ancient class to Guardian class",
+			"Added Corak (Guardian, Star Scouter specialist)",
+			"Added Sheltem (Guardian, Doombringer specialist)",
+			"Fixed Munitions Cart icons"
+		],
 		"1.1.2" : [
 			"Fixed Xenia's specialty scaling (Tanks were erroneously counted as Level 1 units)"
 		],
@@ -48,6 +54,11 @@
 		"vcmi-extras.bonusicons.bonus icons"
 	],
 
+	"softDepends" : [
+		"hota.cove",
+		"hota.factory"
+	],
+
 	"skills" : [
 		"config/skills/ballistics.json"
 	],
@@ -69,7 +80,7 @@
 	"heroClasses" : [
 		"config/classes/cyborg.json",
 		"config/classes/technician.json",
-		"config/classes/ancient.json"
+		"config/classes/guardian.json"
 	],
 
 	"heroes" : [
@@ -91,7 +102,9 @@
 		"config/heroes/forge/rialdo.json",
 		"config/heroes/forge/sheikleen.json",
 
-		"config/heroes/forge/escaton.json"
+		"config/heroes/forge/corak.json",
+		"config/heroes/forge/escaton.json",
+		"config/heroes/forge/sheltem.json"
 	],
 
 	"creatures" : [
