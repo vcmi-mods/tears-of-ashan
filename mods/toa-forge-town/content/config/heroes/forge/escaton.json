@@ -1,6 +1,6 @@
 {
-	"99escaton" : {
-		"class" : "ancientClass",
+	"90escaton" : {
+		"class" : "guardianClass",
 		"female" : false,
 		"special" : true,
 		"spellbook" : [

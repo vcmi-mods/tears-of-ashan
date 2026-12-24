@@ -1,0 +1,14 @@
+{
+	"name" : "Enable Guardians",
+	"author" : "Aphra",
+	"contact" : "",
+	"description" : "Enables the Guardian class, featuring powerful heroes with amped-up specialties.",
+	"version" : "1.0.0",
+	"modType" : "Heroes",
+
+	"keepDisabled" : true,
+
+	"heroes" : [
+		"config/enabled.json"
+	]
+}

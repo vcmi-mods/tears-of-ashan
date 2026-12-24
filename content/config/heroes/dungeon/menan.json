@@ -36,7 +36,7 @@
 
 		"specialty" : {
 			"bonuses" : {
-				"fireMagicDamage" : {
+				"earthMagicDamage" : {
 					"type" : "SPELL_DAMAGE",
 					"subtype" : "earth",
 					"updater" : "TIMES_HERO_LEVEL",
