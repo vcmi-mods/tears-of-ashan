@@ -1,0 +1,65 @@
+{
+	"61katashi" : {
+		"class" : "monkClass",
+		"female" : true,
+		"special" : false,
+		"spellbook" : [
+			"iceBolt"
+		],
+		"texts" : {
+			"name" : "Katashi",
+			"biography" : "Nobody knows what befell Katashi's parents; she was washed up on one of the countless Naga islands in a simple wicker basket with the sea, like the babe, as calm as a summer lake. Rescued by the Pearl Priestesses, Katashi was adopted into their temple and raised as one of their own, her origins of little concern to her, for she never knew anything different. Becoming an adept priestess of Shalassa, the Dragon of Water, Katashi first began to question the fate of her parents when she overheard a Human visitor suggesting they might have been slain by Lord Okane, Daimyo of Hashima Island. Determined to find out what really happened to her father and mother, Katashi left to find Okane, only to discoved he had since been defeated by Lord Hiroshi, the new Daimyo of Hashima. To facilitate her investigation, she has hidden her true motives under a mask of obeisance and excellence, and has since risen highly in Hiroshi's army. It was during one of her private forays into her troubled past that Katashi was captured by the pirate Changbo.",
+			"specialty" : {
+				"name" : "Ice Bolt",
+				"tooltip" : "Spell Bonus: Ice Bolt",
+				"description" : "Casts Ice Bolt with damage increased by 10% for every N hero levels, where N is the level of the target creature."
+			}
+		},
+
+		"images" : {
+			"small" : "heroes/sanctuary/katashi/portraitSmall.png",
+			"large" : "heroes/sanctuary/katashi/portraitLarge.png",
+			"specialtySmall" : "heroes/specialtySmall/Ice Bolt.png",
+			"specialtyLarge" : "heroes/specialtyLarge/Ice Bolt.png"
+		},
+
+		"skills" : [
+			{
+				"skill" : "waterMagic",
+				"level" : "basic"
+			},
+			{
+				"skill" : "sorcery",
+				"level" : "basic"
+			}
+		],
+
+		"specialty" : {
+			"bonuses" : {
+				"deepFreeze" : {
+					"type" : "SPECIAL_SPELL_SCALING",
+					"subtype" : "spell.iceBolt",
+					"val" : 10
+				}
+			}
+		},
+
+		"army" : [
+			{
+				"creature" : "sharkGuardAU",
+				"min" : 12,
+				"max" : 24
+			},
+			{
+				"creature" : "kappaAU",
+				"min" : 4,
+				"max" : 6
+			},
+			{
+				"creature" : "coralPriestessAU",
+				"min" : 3,
+				"max" : 5
+			}
+		]
+	}
+}
