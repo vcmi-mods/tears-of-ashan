@@ -39,12 +39,12 @@
 		"specialty" : {
 			"bonuses" : {
 				"movement" : {
-					"type" : "MOVEMENT",					
+					"type" : "MOVEMENT",
 					"val" : 50,
 					"updater" : "TIMES_HERO_LEVEL"
 				},
 				"scouting" : {
-					"type" : "SIGHT_RADIUS",					
+					"type" : "SIGHT_RADIUS",
 					"val" : 1,
 					"updater" : {
 						"type" : "TIMES_HERO_LEVEL",
