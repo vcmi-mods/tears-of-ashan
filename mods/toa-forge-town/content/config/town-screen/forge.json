@@ -650,17 +650,17 @@
 					"campaignBonus" : "BoEup_6.pcx",
 					"border" : "town-screen/forge/borders/juggernaut02",
 					"area" : "town-screen/forge/areas/juggernaut02"
-				},
-				"dwellingLvl8" : {
-					"animation" : "town-screen/forge/buildings/grail",
-					"x" : 377,
-					"y" : 0,
-					"z" : 2,
-					"campaignBonus" : "BoEgrail.pcx",
-					"border" : "town-screen/forge/borders/grail",
-					"area" : "town-screen/forge/areas/grail",
-					"hidden" : true
-				}
+				}//,
+				//"dwellingLvl8" : {
+				//	"animation" : "town-screen/forge/buildings/grail",
+				//	"x" : 377,
+				//	"y" : 0,
+				//	"z" : 1,
+				//	"campaignBonus" : "BoEgrail.pcx",
+				//	"border" : "town-screen/forge/borders/grail",
+				//	"area" : "town-screen/forge/areas/grail",
+				//	"hidden" : true
+				//}
 
 				//SPECIAL
 				//"special1" : {
@@ -1081,18 +1081,19 @@
 						"mageGuild3"
 					]
 				},
-				"dwellingLvl8" : {
-					"cost" : {
-						"gold" : 100000,
-						"ore" : 50,
-						"mercury" : 30
-					},
-					"name" : "Upg. Tesla Coil",
-					"description" : "The Tesla Coil allows you to recruit Dragon Mechs. The presence of the Tesla Coil increases weekly creature generation by 50% and provides your kingdom with an additional 5000 gold each day.",
-					"requires" : [
-						"grail"
-					]
-				},
+				//"dwellingLvl8" : {
+				//	"cost" : {
+				//		"gold" : 100000,
+				//		"ore" : 50,
+				//		"mercury" : 30
+				//	},
+				//	"name" : "Upg. Tesla Coil",
+				//	"description" : "The Tesla Coil allows you to recruit Dragon Mechs. The presence of the Tesla Coil increases weekly creature generation by 50% and provides your kingdom with an additional 5000 gold each day.",
+				//	"upgrades" : "grail",
+				//	"requires" : [
+				//		"grail"
+				//	]
+				//},
 
 				//SPECIAL
 				//"special1" : {
@@ -1246,7 +1247,7 @@
 
 			"buildingsIcons" : "town-screen/forge/townFrames/HALLFRGE",
 
-			"hallBackground" : "town-screen/forge/buildmenu-alt",
+			"hallBackground" : "town-screen/forge/buildmenu",
 
 			"hallSlots" : [
 				[
@@ -1319,10 +1320,10 @@
 					[
 						"dwellingLvl7",
 						"dwellingUpLvl7"
-					],
-					[
-						"dwellingLvl8"
-					]
+					]//,
+					//[
+					//	"dwellingLvl8"
+					//]
 				]
 			],
 
@@ -1354,10 +1355,10 @@
 				[
 					"juggernautAU",
 					"dreadnoughtAU"
-				],
-				[
-					"dragonMechAU"
-				]
+				]//,
+				//[
+				//	"dragonMechAU"
+				//]
 			],
 
 			"horde" : [
