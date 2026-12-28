@@ -18,7 +18,7 @@
 		"aiValue" : 2250,
 		"fightValue" : 2250,
 		"cost" : {
-			"gold" : 1050
+			"gold" : 1200
 		},
 		"advMapAmount" : {
 			"min" : 5,
@@ -31,12 +31,12 @@
 		"abilities" : {
 			"spellResistAura" : {
 				"type" : "SPELL_RESISTANCE_AURA",
-				"val" : 50
+				"val" : 40
 			},
 			"blindAttack" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "blind",
-				"val" : 20,
+				"val" : 25,
 				"icon" : "zvs/Lib1.res/blindattack.png"
 			}
 		},

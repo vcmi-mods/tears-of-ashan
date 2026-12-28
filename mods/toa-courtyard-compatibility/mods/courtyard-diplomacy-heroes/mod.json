@@ -1,0 +1,16 @@
+{
+	"name" : "Courtyard Diplomacy Heroes",
+	"author" : "Aphra",
+	"contact" : "",
+	"description" : "Compatibility layer for Diplomacy Heroes submod.",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+
+	"depends" : [
+		"courtyard"
+	],
+
+	"heroes" : [
+		"config/enabled.json"
+	]
+}

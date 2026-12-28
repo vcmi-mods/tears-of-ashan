@@ -271,15 +271,30 @@
 						"gold" : 10000,
 						"ore" : 20,
 						"crystal" : 10
-					}
+					},
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl5"
+						]
+					]
 				},
 				"dwellingUpLvl7" : {
 					"description" : "The Dragon Cliffs allow you to recruit Gold Dragons and Diamond Dragons.",
 					"cost" : {
 						"gold" : 15000,
-						"ore" : 20,
+						"ore" : 15,
 						"crystal" : 15
-					}
+					},
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild2"
+						]
+					]
 				},
 				"dwellingUp2Lvl7" : {
 					"name" : "Upg. Dragon Cliffs",

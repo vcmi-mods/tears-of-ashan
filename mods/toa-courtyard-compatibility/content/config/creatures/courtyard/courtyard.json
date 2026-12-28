@@ -1,0 +1,13 @@
+{
+	"courtyard:arquebusier" : {
+		"upgrades" : [
+			"hackbutterAU",
+			"musketeer"
+		]
+	},
+	"courtyard:musketeer" : {
+		"upgrades" : [
+			"hackbutterAU"
+		]
+	}
+}

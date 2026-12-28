@@ -82,6 +82,11 @@
 		"fightValue" : 900
 	},
 	"core:dreadKnight" : {
+		"aiValue" : 2750,
+		"fightValue" : 2440,
+		"cost" : {
+			"gold" : 1400
+		},
 		"abilities" : {
 			"deathStrike" : {
 				"val" : 25
@@ -91,6 +96,10 @@
 	"core:boneDragon" : {
 		"attack" : 18,
 		"defense" : 16,
+		"damage" : {
+			"min" : 35,
+			"max" : 55
+		},
 		"aiValue" : 3450,
 		"fightValue" : 2500,
 		"cost" : {
@@ -105,6 +114,10 @@
 	"core:ghostDragon" : {
 		"attack" : 24,
 		"defense" : 18,
+		"damage" : {
+			"min" : 35,
+			"max" : 55
+		},
 		"aiValue" : 5300,
 		"fightValue" : 3750,
 		"cost" : {

@@ -209,6 +209,106 @@
 		"cost" : {
 			"gold" : 5000,
 			"gems" : 5
+		},
+		"abilities#override" : {
+			"KING_1" : {
+				"type" : "KING",
+				"val" : 1
+			},
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
+			},
+			"dragonSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
+			},
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"magicMirror" : {
+				"type" : "MAGIC_MIRROR",
+				"val" : 20
+			},
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 5
+			},
+			"spellpower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 500
+			},
+			"castsMagicArrow" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "magicArrow",
+				"addInfo" : 10,
+				"val" : 3,
+				"description" : "{Spellcaster}\nHas a 10% chance to cast Expert Magic Arrow.",
+				"icon" : "bonuses/spellBonusIcons/allMagicArrow3.png"
+			},
+			"castsIceBolt" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "iceBolt",
+				"addInfo" : 20,
+				"val" : 3,
+				"description" : "{Spellcaster}\nHas a 20% chance to cast Expert Ice Bolt.",
+				"icon" : "bonuses/spellBonusIcons/waterIceBolt3.png"
+			},
+			"castsLightningBolt" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "lightningBolt",
+				"addInfo" : 20,
+				"val" : 3,
+				"description" : "{Spellcaster}\nHas a 20% chance to cast Expert Lightning Bolt.",
+				"icon" : "bonuses/spellBonusIcons/airLightningBolt3.png"
+			},
+			"castsChainLightning" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "chainLightning",
+				"addInfo" : 5,
+				"val" : 3,
+				"description" : "{Spellcaster}\nHas a 5% chance to cast Expert Chain Lightning.",
+				"icon" : "bonuses/spellBonusIcons/airChainLightning3.png"
+			},
+			"castsFrostRing" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "frostRing",
+				"addInfo" : 10,
+				"val" : 3,
+				"description" : "{Spellcaster}\nHas a 10% chance to cast Expert Frost Ring.",
+				"icon" : "bonuses/spellBonusIcons/waterFrostRing3.png"
+			},
+			"castsFireball" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "fireball",
+				"addInfo" : 20,
+				"val" : 3,
+				"description" : "{Spellcaster}\nHas a 20% chance to cast Expert Fireball.",
+				"icon" : "bonuses/spellBonusIcons/fireFireball3.png"
+			},
+			"castsInferno" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "inferno",
+				"addInfo" : 5,
+				"val" : 3,
+				"description" : "{Spellcaster}\nHas a 5% chance to cast Expert Inferno.",
+				"icon" : "bonuses/spellBonusIcons/fireInferno3.png"
+			},
+			"castsMeteorShower" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "meteorShower",
+				"addInfo" : 5,
+				"val" : 3,
+				"description" : "{Spellcaster}\nHas a 5% chance to cast Expert Meteor Shower.",
+				"icon" : "bonuses/spellBonusIcons/earthMeteorShower3.png"
+			},
+			"castsSunBurst" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "sunBurst",
+				"addInfo" : 5,
+				"val" : 3,
+				"description" : "{Spellcaster}\nHas a 5% chance to cast Expert Sun Burst.",
+				"icon" : "bonuses/spellBonusIcons/lightSunBurst3.png"
+			}
 		}
 	},
 	"core:rustDragon" : {

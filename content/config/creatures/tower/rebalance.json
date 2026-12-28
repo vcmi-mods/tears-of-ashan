@@ -201,7 +201,7 @@
 		"speed" : 8,
 		"fightValue" : 2485,
 		"cost" : {
-			"gold" : 1450
+			"gold" : 1400
 		}
 	},
 	"core:giant" : {

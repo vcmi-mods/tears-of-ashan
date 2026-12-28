@@ -1,0 +1,61 @@
+{
+	"01gloria" : {
+		"class" : "aristocrat",
+		"female" : true,
+		"special" : false,
+		"spellbook" : [
+			"chainLightning"
+		],
+		"texts" : {
+			"name" : "Gloria",
+			"biography" : "Like many students of the Academies of magic, Gloria was not born in the Wizard lands. Hailing from the North, the fair-skinned beauty showed a keen interest for ancient artifacts and the new science of Constructs and became Masfar's disciple. Her rivals have noted that some of the stories she tells of her life before moving to Al-Imral don't really add up, but when asked about it, Gloria simply answers with her most seductive smile.",
+			"specialty" : {
+				"name" : "Jabberwocks",
+				"tooltip" : "Creature Bonus: Jabberwocks",
+				"description" : "Increases the Speed of allied Jabberwocks and Monstrous Jabberwocks by 1 and their Attack and Defense skills by 20% for every 7 levels (rounded up)."
+			}
+		},
+
+		"images" : {
+			"small" : "heroes/courtyard/gloria/portraitSmall.png",
+			"large" : "heroes/courtyard/gloria/portraitLarge.png",
+			"specialtySmall" : "heroes/specialtySmall/Jabberwocks.png",
+			"specialtyLarge" : "heroes/specialtyLarge/Jabberwocks.png"
+		},
+
+		"skills" : [
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			},
+			{
+				"skill" : "airMagic",
+				"level" : "basic"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "jabberwock",
+			"creatureLevel" : 7,
+			"stepSize" : 20
+		},
+
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		]
+	}
+}

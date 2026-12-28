@@ -1,0 +1,9 @@
+{
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"scaryCavity" : {
+				"name" : "Tulgey Caverns"				
+			}
+		}
+	}
+}

@@ -29,6 +29,11 @@
 			"gold" : 550
 		}
 	},
+	"core:unicorn" : {
+		"cost" : {
+			"gold" : 900
+		}
+	},
 	"core:warUnicorn" : {
 		"attack" : 18,
 		"defense" : 15,
@@ -40,7 +45,7 @@
 		"aiValue" : 2250,
 		"fightValue" : 2250,
 		"cost" : {
-			"gold" : 1050
+			"gold" : 1200
 		},
 		"abilities" : {
 			"blinds" : {

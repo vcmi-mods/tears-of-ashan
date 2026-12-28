@@ -1,0 +1,10 @@
+{
+	"courtyard:philosopher" : {
+		"primarySkills" : {
+			"attack" : 1,
+			"defence" : 0,
+			"spellpower" : 2,
+			"knowledge" : 3
+		}
+	}
+}
