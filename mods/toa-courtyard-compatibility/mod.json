@@ -2,7 +2,7 @@
 	"name" : "Courtyard Compatibility",
 	"author" : "Aphra",
 	"contact" : "",
-	"description" : "Compatibility layer for Courtyard mod. Changes all instances of Reconstruction the the TOA version, moves Pacifism to Light Magic, and moves Death Grasp to Dark Magic.",
+	"description" : "Compatibility layer for Courtyard mod. Changes all instances of Reconstruction the the TOA version, moves Pacifism to Light Magic, and moves Death Grasp to Dark Magic. Also rebalances the Courtyard to bring it in line with the rest of TOA.",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "",
 	"modType" : "Compatibility",
@@ -15,19 +15,49 @@
 
 	"depends" : [
 		"courtyard",
-		"hota.factory"
-	],
-
-	"heroes" : [
-		"config/heroChanges.json"
+		"hota.bulwark",
+		"hota.cove",
+		"hota.factory",
+		"hota.factory.bonuses icons",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.skills.firstaid",
+		"hota.heroes3datapatch",
+		"hota.interference",
+		"market-of-time",
+		"new-old-spells-plus",
+		"vcmi-extras.bonusicons.bonus icons"
 	],
 
 	"spells" : [
-		"config/spellChanges.json"
+		"config/spells/spellChanges.json"
+	],
+
+	"factions" : [
+		"config/town-screen/courtyard.json"
+	],
+
+	"heroClasses" : [
+		"config/classes/classChanges.json"
+	],
+
+	"heroes" : [
+		"config/heroes/courtyard/heroChanges.json",
+
+		"config/heroes/courtyard/gloria.json"
+	],
+
+	"creatures" : [
+		"config/creatures/courtyard/courtyard",
+		"config/creatures/courtyard/lvl4Alt",
+		"config/creatures/courtyard/rebalance.json"
+	],
+
+	"objects" : [
+		"config/dwellings.json"
 	],
 
 	"czech" : {
 		"name" : "Kompatibilita s Nádvořím",
-		"description" : "Zajišťuje kompatibilitu s modifikací Nádvoří. Všechny výskyty Rekonstrukce nahrazuje verzí z Tears of Ashan, Pacifismus přesouvá do magie světla a Smrtící sevření do magie temnoty."
+		"description" : "Vrstva kompatibility pro modifikaci Nádvoří. Mění všechny výskyty Rekonstrukce na verzi z Tears of Ashan."
 	}
 }

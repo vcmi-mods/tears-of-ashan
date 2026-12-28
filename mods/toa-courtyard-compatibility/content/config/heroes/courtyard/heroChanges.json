@@ -1,0 +1,554 @@
+{
+	"courtyard:00auk" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Dodos",
+				"tooltip" : "Creature Bonus: Dodos",
+				"description" : "Increases the Speed of allied Dodos, Battle Dodos, and Grand Dodos by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up)."
+			}
+		},
+		"specialty#override" : {
+			"creature" : "dodo",
+			"creatureLevel" : 5,
+			"stepSize" : 20
+		},
+		"spellbook#override" : [
+			"bloodlust"
+		],
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "dodo",
+				"min" : 2,
+				"max" : 3
+			}
+		]
+	},
+	"courtyard:01caballe" : {
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "potionCartCreature",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		]
+	},
+	"courtyard:02kanim" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Arquebusiers",
+				"tooltip" : "Creature Bonus: Arquebusiers",
+				"description" : "Increases the Speed of allied Arquebusiers, Hackbutters, and Musketeers by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up)."
+			}
+		},
+		"specialty#override" : {
+			"creature" : "arquebusier",
+			"creatureLevel" : 4,
+			"stepSize" : 20
+		},
+		"spellbook#override" : [
+			"precision"
+		],
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "arquebusier",
+				"min" : 2,
+				"max" : 3
+			},
+			{
+				"creature" : "arquebusier",
+				"min" : 2,
+				"max" : 3
+			}
+		]
+	},
+	"courtyard:03lumiere" : {
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "arquebusier",
+				"min" : 2,
+				"max" : 3
+			},
+			{
+				"creature" : "arquebusier",
+				"min" : 2,
+				"max" : 3
+			}
+		]
+	},
+	"courtyard:04dizheel" : {
+		"special" : true,
+		"texts" : {
+			"specialty" : {
+				"name" : "Diplomacy",
+				"tooltip" : "Secondary Skill Bonus: Diplomacy",
+				"description" : "Decreases the disposition of wandering creatures by 1 for every 7 hero levels."
+			}
+		},
+		"specialty#override" : {
+			"bonuses" : {
+				"diplomacy" : {
+					"targetSourceType" : "SECONDARY_SKILL",
+					"type" : "WANDERING_CREATURES_JOIN_BONUS",
+					"val" : 1,
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 7
+					}
+				}
+			}
+		},
+		"spellbook#override" : [
+			"mirth"
+		],
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		]
+	},
+	"courtyard:05raphus" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Marble Cupids",
+				"tooltip" : "Creature Bonus: Marble Cupids",
+				"description" : "Increases the Speed of allied Marble Cupids and Granite Cupids by 1 and their Attack and Defense skills by 10% for every level (rounded up)."
+			}
+		},
+		"specialty#override" : {
+			"creature" : "cupid",
+			"creatureLevel" : 1,
+			"stepSize" : 10
+		},
+		"spellbook#override" : [
+			"reconstructionTOA"
+		],
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			}
+		]
+	},
+	"courtyard:06ophrys" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Mandrakes",
+				"tooltip" : "Creature Bonus: Mandrakes",
+				"description" : "Increases the Speed of allied Mandrakes and Regal Mandrakes by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up)."
+			}
+		},
+		"specialty#override" : {
+			"creature" : "mandrake",
+			"creatureLevel" : 6,
+			"stepSize" : 20
+		},
+		"spellbook#override" : [
+			"pacifism"
+		],
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "mandrake",
+				"min" : 1,
+				"max" : 1
+			}
+		]
+	},
+	"courtyard:07teophrast" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Wood & Ore",
+				"tooltip" : "Resource Bonus: Wood & Ore",
+				"description" : "Increases kingdom's wood & ore production by 1 per day for every 4 levels."
+			}
+		},
+		"specialty#override" : {
+			"bonuses" : {
+				"wood" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.wood",
+					"val" : 1,
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 4
+					}
+				},
+				"ore" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.ore",
+					"val" : 1,
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 4
+					}
+				}
+			}
+		},
+		"spellbook#override" : [
+			"visions"
+		],
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		]
+	},
+	"courtyard:08audred" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Homunculi",
+				"tooltip" : "Creature Bonus: Homunculi",
+				"description" : "Increases the Speed of allied Homunculi and Gilded Homunculi by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded up)."
+			}
+		},
+		"specialty#override" : {
+			"creature" : "homunculus",
+			"creatureLevel" : 2,
+			"stepSize" : 20
+		},
+		"army" : [
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			}
+		]
+	},
+	"courtyard:09migdigravia" : {
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "cameraObscuraCreature",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		]
+	},
+	"courtyard:10vogundessi" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Estates",
+				"tooltip" : "Secondary Skill Bonus: Estates",
+				"description" : "Receives a 5% per level bonus to Estates skill."
+			}
+		},
+		"specialty#override" : {
+			"secondary" : "estates"
+		},
+		"spellbook#override" : [
+			"viewEarth"
+		],
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"images" : {
+			"small" : "courtyard/heroes/Vogundessi/portraitsmall.png",
+			"large" : "courtyard/heroes/Vogundessi/portraitlarge.png",
+			"specialtySmall" : "heroes/specialtySmall/Estates.png",
+			"specialtyLarge" : "heroes/specialtyLarge/Estates.png"
+		}
+	},
+	"courtyard:11nefefareen" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Salamanders",
+				"tooltip" : "Creature Bonus: Salamanders",
+				"description" : "Increases the Speed of allied Salamanders and Shiny Salamanders by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up)."
+			}
+		},
+		"specialty#override" : {
+			"creature" : "fireNewt",
+			"creatureLevel" : 3,
+			"stepSize" : 20
+		},
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "fireMagic",
+				"level" : "basic"
+			}
+		]
+	},
+	"courtyard:12hanester" : {
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "interference",
+				"level" : "basic"
+			},
+			{
+				"skill" : "intelligence",
+				"level" : "basic"
+			}
+		]
+	},
+	"courtyard:13dictamnus" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Fire Disciple",
+				"tooltip" : "Secondary Skill Bonus: Fire Magic",
+				"description" : "Increases the damage of Fire Magic spells by 5% per level."
+			}
+		},
+		"specialty#override" : {
+			"bonuses" : {
+				"fireMagic" : {
+					"type" : "SPELL_DAMAGE",
+					"subtype" : "fire",
+					"val" : 5,
+					"valueType" : "BASE_NUMBER",
+					"updater" : "TIMES_HERO_LEVEL"
+				}
+			}
+		},
+		"spellbook#override" : [
+			"immolationCurse"
+		],
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"images" : {
+			"small" : "courtyard/heroes/Dictamnus/portraitsmall.png",
+			"large" : "courtyard/heroes/Dictamnus/portraitlarge.png",
+			"specialtySmall" : "courtyard/heroes/Dictamnus/specsmall1.png",
+			"specialtyLarge" : "courtyard/heroes/Dictamnus/speclarge1.png"
+			//"specialtySmall" : "heroes/specialtySmall/Fire Magic.png",
+			//"specialtyLarge" : "heroes/specialtyLarge/Fire Magic.png"
+		}
+	},
+	"courtyard:14zana" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Scouting",
+				"tooltip" : "Secondary Skill Bonus: Scouting",
+				"description" : "Increases the scouting range by 1 for every 6 levels."
+			}
+		},
+		"specialty#override" : {
+			"bonuses" : {
+				"sight" : {
+					"type" : "SIGHT_RADIUS",
+					"val" : 0,
+					"valueType" : "BASE_NUMBER",
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 20,
+						"stepSize" : 6
+					}
+				}
+			}
+		},
+		"spellbook#override" : [
+			"haste"
+		],
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "scouting",
+				"level" : "basic"
+			},
+			{
+				"skill" : "pathfinding",
+				"level" : "basic"
+			}
+		],
+		"images" : {
+			"small" : "courtyard/heroes/Zana/portraitsmall.png",
+			"large" : "courtyard/heroes/Zana/portraitlarge.png",
+			"specialtySmall" : "heroes/specialtySmall/Scouting.png",
+			"specialtyLarge" : "heroes/specialtyLarge/Scouting.png"
+		}
+	},
+	"courtyard:15zazzerpan" : {
+		"army" : [
+			{
+				"creature" : "cupid",
+				"min" : 10,
+				"max" : 20
+			},
+			{
+				"creature" : "homunculus",
+				"min" : 6,
+				"max" : 8
+			},
+			{
+				"creature" : "fireNewt",
+				"min" : 3,
+				"max" : 5
+			}
+		]
+	}
+}

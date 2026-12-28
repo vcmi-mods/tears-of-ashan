@@ -1,0 +1,101 @@
+{
+	"hackbutterAU" : {
+		"name" : {
+			"singular" : "Hackbutter",
+			"plural" : "Hackbutters"
+		},
+		"faction" : "courtyard",
+		"level" : 4,
+		"attack" : 12,
+		"defense" : 10,
+		"shots" : 24,
+		"damage" : {
+			"min" : 6,
+			"max" : 12
+		},
+		"hitPoints" : 35,
+		"speed" : 7,
+		"growth" : 4,
+		"aiValue" : 685,
+		"fightValue" : 565,
+		"cost" : {
+			"gold" : 375
+		},
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 16
+		},
+		"upgrades" : [
+			"musketeer"
+		],
+		"doubleWide" : false,
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"reduceDefence" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 20
+			},
+			"castsDisruptingRay" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.disruptingRay",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					0,
+					1
+				],
+				"description" : "{Cast After Attack}\nHas a 100% chance to cast Basic Disrupting Ray after attacking.",
+				"icon" : "bonuses/spellBonusIcons/airDisruptingRay1"
+			}
+		},
+		"graphics" : {
+			"animation" : "courtyard/battle/CCommander",
+			"map" : "courtyard/map/mapCommander",
+			"mapMask" : [
+				"VV",
+				"VA"
+			],
+			"iconSmall" : "courtyard/icons/units/IsCommander",
+			"iconLarge" : "courtyard/icons/units/IcCommander",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.4,
+				"idle" : 10.0,
+				"attack" : 1.0
+			},
+			"missile" : {
+				"attackClimaxFrame" : 10,
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				],
+				"offset" : {
+					"lowerX" : 11,
+					"lowerY" : -46,
+					"middleX" : 37,
+					"middleY" : -62,
+					"upperX" : 32,
+					"upperY" : -82
+				},
+				"projectile" : "courtyard/battle/projectile/PMusket.def"
+			}
+		},
+		"sound" : {
+			"attack" : "courtyard/lvl3/MusketeerATTK.wav",
+			"defend" : "courtyard/lvl3/MusketeerDFND.wav",
+			"killed" : "courtyard/lvl3/MusketeerDEAD.wav",
+			"move" : "courtyard/lvl3/MusketeerMOVE.wav",
+			"shoot" : "courtyard/lvl3/MusketeerSHOT.wav",
+			"wince" : "courtyard/lvl3/MusketeerWNCE.wav"
+		}
+	}
+}

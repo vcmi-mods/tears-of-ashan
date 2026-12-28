@@ -2,13 +2,24 @@
 	"name" : "Tears of Ashan",
 	"author" : "Aphra; see website for full list of credits!",
 	"contact" : "https://sites.google.com/view/tearsofashan/home",
-	"version" : "1.8.01",
+	"version" : "1.8.02",
 	"modType" : "Expansion",
 	"compatibility" : {
 		"min" : "1.7.3"
 	},
 
 	"changelog" : {
+		"Public Beta 1.8.02" : [
+			"Unicorn Cost 850 → 900",
+			"Pristine Unicorn Magic Resist Aura 50% → 40%; Blinding Attack 20% → 25%",
+			"War Unicorn & Pristine Unicorn Cost 1050 → 1200",
+			"Naga Queen & Naga Rani Cost 1450 → 1400",
+			"Dread Knight & Dreadtaur Cost 1500 → 1400",
+			"Faerie Dragons cast Advanced → Expert level spells; gains a 5% chance to cast Sun Burst",
+			"Dragon Cliffs require Mage Guild Level 2 → 1",
+			"Upg. Dragon Cliffs require Mage Guild Level 3 → 2; fixed cost",
+			"Updated various AI & Fight Values"
+		],
 		"Public Beta 1.8.01" : [
 			"HOTFIX: Temporarily disabled Upg. Tesla Coil dwelling in Forge to prevent AI player issues"
 		],
@@ -600,6 +611,7 @@
 		"hota.cove.bonuses icons",
 		"hota.factory",
 		"hota.factory.bonuses icons",
+		"hota.gamebalance.factions",
 		"hota.gamebalance.heroes",
 		"hota.gamebalance.skills.firstaid",
 		"hota.heroes3datapatch",
@@ -618,6 +630,7 @@
 
 	"softDepends" : [
 		"hota.gamebalance.creatures",
+		"hota.gamebalance.factions",
 		"hota.gamebalance.heroes",
 		"hota.gamebalance.skills.firstaid",
 		"hota.gamebalance.spells",

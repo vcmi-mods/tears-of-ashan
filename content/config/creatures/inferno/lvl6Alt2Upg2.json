@@ -45,7 +45,9 @@
 			"fireShield" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "fireShield",
-				"val" : 20
+				"val" : 20,
+				"description" : "{Natural Fire Shield}\nReflects 20% of incoming melee damage back to the attacker.",
+				"icon" : "bonuses/spellBonusIcons/fireFireShield1.png"
 			},
 			"fireBreath" : {
 				"type" : "TWO_HEX_ATTACK_BREATH"

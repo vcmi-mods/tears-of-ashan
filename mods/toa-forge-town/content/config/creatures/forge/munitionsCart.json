@@ -5,7 +5,7 @@
 			"plural" : "Munitions Carts"
 		},
 		"faction" : "neutral",
-		"level" : 4,
+		"level" : 1,
 		"attack" : 0,
 		"defense" : 10,
 		"damage" : {

@@ -1,0 +1,606 @@
+{
+	"courtyard:cupid" : {
+		"attack" : 3,
+		"defense" : 4,
+		"aiValue" : 85,
+		"fightValue" : 70,
+		"cost" : {
+			"gold" : 65
+		},
+		"advMapAmount" : {
+			"min" : 20,
+			"max" : 50
+		},
+		"abilities#override" : {
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"nonLiving" : {
+				"type" : "GARGOYLE"
+			},
+			"stun" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.stunAbility",
+				"val" : 15,
+				"addInfo" : [
+					2,
+					2
+				],
+				"description" : "{Stunning Blow}\nHas a 15% chance to stun the target for 2 turns after attacking.",
+				"icon" : "bonuses/stunningBlow"
+			}
+		}
+	},
+	"courtyard:graniteCupid" : {
+		"attack" : 4,
+		"defense" : 4,
+		"aiValue" : 120,
+		"fightValue" : 110,
+		"hitPoints" : 10,
+		"speed" : 9,
+		"cost" : {
+			"gold" : 85
+		},
+		"advMapAmount" : {
+			"min" : 20,
+			"max" : 30
+		},
+		"abilities#override" : {
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"nonLiving" : {
+				"type" : "GARGOYLE"
+			},
+			"stun" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.stunAbility",
+				"val" : 25,
+				"addInfo" : [
+					2,
+					2
+				],
+				"description" : "{Stunning Blow}\nHas a 25% chance to stun the target for 2 turns after attacking.",
+				"icon" : "bonuses/stunningBlow"
+			}
+		}
+	},
+	"courtyard:homunculus" : {
+		"attack" : 6,
+		"damage" : {
+			"min" : 2,
+			"max" : 3
+		},
+		"hitPoints" : 15,
+		"aiValue" : 155,
+		"fightValue" : 135,
+		"cost" : {
+			"gold" : 115
+		},
+		"advMapAmount" : {
+			"min" : 16,
+			"max" : 30
+		},
+		"abilities#override" : {
+			"regenerate" : {
+				"type" : "HP_REGENERATION",
+				"val" : 50
+			},
+			"increasedSpellDamage" : {
+				"type" : "SPELL_DAMAGE",
+				"subtype" : "any",
+				"val" : 1,
+				"propagator" : "HERO",
+				"updater" : {
+					"type" : "TIMES_ARMY_SIZE",
+					"stepSize" : 5,
+					"filteredCreature" : "courtyard:homunculus"
+				},
+				"stacking" : "Homunculi",
+				"description" : "{Magic Amplifier}\nIncreases hero spell damage by 1% for every 5 Homunculi in the army.",
+				"icon" : "courtyard/icons/bonuses/sp_boost.png"
+			}
+		}
+	},
+	"courtyard:gildedHomunculus" : {
+		"attack" : 8,
+		"damage" : {
+			"min" : 2,
+			"max" : 4
+		},
+		"hitPoints" : 15,
+		"speed" : 6,
+		"aiValue" : 235,
+		"fightValue" : 195,
+		"cost" : {
+			"gold" : 160
+		},
+		"advMapAmount" : {
+			"min" : 16,
+			"max" : 25
+		},
+		"abilities#override" : {
+			"regenerate" : {
+				"type" : "HP_REGENERATION",
+				"val" : 50
+			},
+			"increasedSpellDamage" : {
+				"type" : "SPELL_DAMAGE",
+				"subtype" : "any",
+				"val" : 1,
+				"propagator" : "HERO",
+				"updater" : {
+					"type" : "TIMES_ARMY_SIZE",
+					"stepSize" : 3,
+					"filteredCreature" : "courtyard:gildedHomunculus"
+				},
+				"stacking" : "Homunculi",
+				"description" : "{Magic Amplifier}\nIncreases hero spell damage by 1% for every 3 Gilded Homunculi in the army.",
+				"icon" : "courtyard/icons/bonuses/sp_boost.png"
+			}
+		}
+	},
+	"courtyard:fireNewt" : {
+		"attack" : 8,
+		"damage" : {
+			"min" : 4,
+			"max" : 7
+		},
+		"hitPoints" : 20,
+		"speed" : 5,
+		"growth" : 7,
+		"aiValue" : 290,
+		"fightValue" : 250,
+		"cost" : {
+			"gold" : 200
+		},
+		"advMapAmount" : {
+			"min" : 12,
+			"max" : 25
+		},
+		"abilities" : {
+			"longWeapon" : {
+				"type" : "LONG_WEAPON"
+			}
+		}
+	},
+	"courtyard:salamander" : {
+		"attack" : 8,
+		"defense" : 8,
+		"damage" : {
+			"min" : 5,
+			"max" : 7
+		},
+		"hitPoints" : 25,
+		"growth" : 7,
+		"aiValue" : 320,
+		"fightValue" : 285,
+		"cost" : {
+			"gold" : 250
+		},
+		"advMapAmount" : {
+			"min" : 12,
+			"max" : 20
+		},
+		"abilities" : {
+			"longWeapon" : {
+				"type" : "LONG_WEAPON"
+			},
+			"receptive" : {
+				"type" : "RECEPTIVE"
+			}
+		}
+	},
+	"courtyard:arquebusier" : {
+		"shots" : 12,
+		"damage" : {
+			"min" : 5,
+			"max" : 10
+		},
+		"hitPoints" : 30,
+		"speed" : 5,
+		"growth" : 4,
+		"aiValue" : 520,
+		"fightValue" : 365,
+		"cost" : {
+			"gold" : 275
+		},
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 20
+		},
+		"abilities#override" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"reduceDefence" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 20
+			}
+		}
+	},
+	"courtyard:musketeer" : {
+		"attack" : 14,
+		"defense" : 8,
+		"shots" : 24,
+		"damage" : {
+			"min" : 8,
+			"max" : 10
+		},
+		"hitPoints" : 30,
+		"speed" : 7,
+		"growth" : 4,
+		"aiValue" : 685,
+		"fightValue" : 565,
+		"cost" : {
+			"gold" : 375
+		},
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 16
+		},
+		"abilities#override" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			},
+			"reduceDefence" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 35
+			},
+			"noDistancePenalty" : {
+				"type" : "NO_DISTANCE_PENALTY"
+			}
+		}
+	},
+	"courtyard:dodo" : {
+		"attack" : 9,
+		"defense" : 12,
+		"damage" : {
+			"min" : 10,
+			"max" : 16
+		},
+		"hitPoints" : 45,
+		"speed" : 6,
+		"aiValue" : 905,
+		"fightValue" : 890,
+		"cost" : {
+			"gold" : 500
+		},
+		"advMapAmount" : {
+			"min" : 8,
+			"max" : 16
+		},
+		"abilities#override" : {
+			"slayer" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "slayer"
+				},
+				"val" : 1,
+				"description" : "{Enchanted}\nPermanently affected by Basic Slayer.",
+				"icon" : "bonuses/spellBonusIcons/fireSlayer1.png"
+			},
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0,
+				"description" : "{Fearless}\nUnaffected by Fear.",
+				"icon" : "zvs/Lib1.res/e_fearl.png"
+			},
+			"fearlessBonus" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 0,
+				"description" : "{Fearless}\nUnaffected by Fear",
+				"icon" : "zvs/Lib1.res/e_fearl.png"
+			}
+		}
+	},
+	"courtyard:battleDodo" : {
+		"attack" : 10,
+		"defense" : 15,
+		"damage" : {
+			"min" : 10,
+			"max" : 16
+		},
+		"hitPoints" : 65,
+		"speed" : 7,
+		"cost" : {
+			"gold" : 650
+		},
+		"advMapAmount" : {
+			"min" : 8,
+			"max" : 12
+		},
+		"abilities#override" : {
+			"slayer" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "slayer"
+				},
+				"val" : 2,
+				"description" : "{Enchanted}\nPermanently affected by Advanced Slayer.",
+				"icon" : "bonuses/spellBonusIcons/fireSlayer2.png"
+			},
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0,
+				"description" : "{Fearless}\nUnaffected by Fear.",
+				"icon" : "zvs/Lib1.res/e_fearl.png"
+			},
+			"fearlessBonus" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 0,
+				"description" : "{Fearless}\nUnaffected by Fear",
+				"icon" : "zvs/Lib1.res/e_fearl.png"
+			},
+			"damageReduction" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeAll",
+				"val" : 20
+			},
+			"magicDamageReduction" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "any",
+				"val" : 20
+			},
+			"magicDamageReductionAura" : {
+				"type" : "SPELL_RESISTANCE_AURA",
+				"val" : 20
+			}
+		}
+	},
+	"courtyard:greaterDodo" : {
+		"attack" : 13,
+		"defense" : 12,
+		"damage" : {
+			"min" : 12,
+			"max" : 16
+		},
+		"hitPoints" : 55,
+		"speed" : 8,
+		"cost" : {
+			"gold" : 650
+		},
+		"advMapAmount" : {
+			"min" : 8,
+			"max" : 12
+		},
+		"abilities#override" : {
+			"slayer" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "slayer"
+				},
+				"val" : 3,
+				"description" : "{Enchanted}\nPermanently affected by Expert Slayer.",
+				"icon" : "bonuses/spellBonusIcons/fireSlayer3.png"
+			},
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0,
+				"description" : "{Fearless}\nUnaffected by Fear.",
+				"icon" : "zvs/Lib1.res/e_fearl.png"
+			},
+			"fearlessBonus" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 0,
+				"description" : "{Fearless}\nUnaffected by Fear",
+				"icon" : "zvs/Lib1.res/e_fearl.png"
+			},
+			"noRetaliation" : {
+				"type" : "BLOCKS_RETALIATION"
+			}
+		}
+	},
+	"courtyard:mandrake" : {
+		"attack" : 16,
+		"defense" : 12,
+		"damage" : {
+			"min" : 18,
+			"max" : 22
+		},
+		"hitPoints" : 75,
+		"speed" : 6,
+		"aiValue" : 1880,
+		"fightValue" : 1690,
+		"cost" : {
+			"gold" : 900
+		},
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 12
+		},
+		"abilities#override" : {
+			"poison" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "poison",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					0
+				],
+				"icon" : "zvs/Lib1.res/poison.png"
+			},
+			"summonGuardians" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "summonGuardians",
+				"val" : 200,
+				"addInfo" : {
+					"creature" : "tangleVine"
+				}
+			}
+		}
+	},
+	"courtyard:regalMandrake" : {
+		"attack" : 18,
+		"defense" : 14,
+		"damage" : {
+			"min" : 18,
+			"max" : 26
+		},
+		"hitPoints" : 90,
+		"speed" : 8,
+		"aiValue" : 2380,
+		"fightValue" : 2130,
+		"cost" : {
+			"gold" : 1200
+		},
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 10
+		},
+		"abilities#override" : {
+			"poison" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "poison",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					0
+				],
+				"icon" : "zvs/Lib1.res/poison.png"
+			},
+			"summonGuardians" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "summonGuardians",
+				"val" : 400,
+				"addInfo" : {
+					"creature" : "strangleVine"
+				}
+			},
+			"reviveVines" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "vinesRevive",
+				"val" : 0,
+				"description" : "{Vine Mother}\nCan revive fallen allied Tangle Vines and Strangle Vines thrice per battle."
+			},
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 3
+			},
+			"spellPower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
+			}
+		}
+	},
+	"courtyard:jabberwock" : {
+		"attack" : 20,
+		"defense" : 16,
+		"damage" : {
+			"min" : 30,
+			"max" : 60
+		},
+		"hitPoints" : 175,
+		"speed" : 9,
+		"aiValue" : 4355,
+		"fightValue" : 3565,
+		"cost" : {
+			"gold" : 2200,
+			"mercury" : 1
+		},
+		"advMapAmount" : {
+			"min" : 3,
+			"max" : 10
+		},
+		"abilities#override" : {
+			"KING_1" : {
+				"type" : "KING",
+				"val" : 0
+			},
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
+			}
+		}
+	},
+	"courtyard:monstrousJabberwock" : {
+		"attack" : 26,
+		"defense" : 22,
+		"damage" : {
+			"min" : 30,
+			"max" : 60
+		},
+		"hitPoints" : 250,
+		"speed" : 14,
+		"aiValue" : 7110,
+		"fightValue" : 5260,
+		"cost" : {
+			"gold" : 4000,
+			"mercury" : 2
+		},
+		"advMapAmount" : {
+			"min" : 3,
+			"max" : 8
+		},
+		"abilities#override" : {
+			"KING_1" : {
+				"type" : "KING",
+				"val" : 0
+			},
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
+			},
+			"fearsome" : {
+				"type" : "FEARFUL",
+				"val" : 10,
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : [
+					"OPPOSITE_SIDE",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LIVING"
+					}
+				],
+				"description" : "{Fearsome}\nHas a 10% chance to inflict enemies with Fear.",
+				"icon" : "zvs/Lib1.res/e_fear.png"
+			},
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "INDEPENDENT_MIN",
+				"val" : 0,
+				"description" : "{Fearless}\nUnaffected by Fear",
+				"icon" : "zvs/Lib1.res/e_fearl.png"
+			},
+			"fearsomeBonus" : {
+				"type" : "NONE",
+				"description" : "{Fearsome}\nHas a 10% chance to inflict enemies with Fear.",
+				"icon" : "zvs/Lib1.res/e_fear.png"
+			},
+			"fearlessBonus" : {
+				"type" : "ENEMY_DEFENCE_REDUCTION",
+				"val" : 0,
+				"description" : "{Fearless}\nUnaffected by Fear",
+				"icon" : "zvs/Lib1.res/e_fearl.png"
+			},
+			"lightningOnAttack" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "lightningBreath",
+				"val" : 100,
+				"description" : "{Lightning Breath}\nStrikes up to 3 enemy targets with Lightning Breath after attacking (20 > 10 > 5 Damage).",
+				"icon" : "zvs/Lib1.res/PrismBreath.png"
+			},
+			"spellPower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 2000
+			}
+		}
+	}
+}

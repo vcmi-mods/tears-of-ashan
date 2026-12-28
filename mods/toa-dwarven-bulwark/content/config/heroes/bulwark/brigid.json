@@ -12,7 +12,7 @@
 			"specialty" : {
 				"name" : "Crystal",
 				"tooltip" : "Resource Bonus: Crystal",
-				"description" : "Increases kingdom's crystal production by 1 for every 4 levels per day."
+				"description" : "Increases kingdom's crystal production by 1 per day for every 4 levels."
 			}
 		},
 

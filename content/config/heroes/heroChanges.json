@@ -1340,7 +1340,7 @@
 			"specialty" : {
 				"name" : "Gems",
 				"tooltip" : "Resource Bonus: Gems",
-				"description" : "Increases kingdom's gem production by 1 for every 4 levels per day."
+				"description" : "Increases kingdom's gem production by 1 per day for every 4 levels."
 			}
 		},
 		"specialty#override" : {
@@ -2091,7 +2091,7 @@
 			"specialty" : {
 				"name" : "Mercury",
 				"tooltip" : "Resource Bonus: Mercury",
-				"description" : "Increases kingdom's mercury production by 1 for every 4 levels per day."
+				"description" : "Increases kingdom's mercury production by 1 per day for every 4 levels."
 			}
 		},
 		"specialty#override" : {
@@ -2445,9 +2445,9 @@
 		"special" : false,
 		"texts" : {
 			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Estates skill.",
 				"name" : "Estates",
-				"tooltip" : "Secondary Skill Bonus: Estates"
+				"tooltip" : "Secondary Skill Bonus: Estates",
+				"description" : "Receives a 5% per level bonus to Estates skill."
 			}
 		},
 		"specialty#override" : {
@@ -3197,7 +3197,7 @@
 			"specialty" : {
 				"name" : "Sulfur",
 				"tooltip" : "Resource Bonus: Sulfur",
-				"description" : "Increases kingdom's sulfur production by 1 for every 4 levels per day."
+				"description" : "Increases kingdom's sulfur production by 1 per day for every 4 levels."
 			}
 		},
 		"specialty#override" : {
@@ -3866,7 +3866,7 @@
 			"specialty" : {
 				"name" : "Crystal",
 				"tooltip" : "Resource Bonus: Crystal",
-				"description" : "Increases kingdom's crystal production by 1 for every 4 levels per day."
+				"description" : "Increases kingdom's crystal production by 1 per day for every 4 levels."
 			}
 		},
 		"specialty#override" : {
@@ -4954,7 +4954,7 @@
 			"specialty" : {
 				"name" : "Mercury",
 				"tooltip" : "Resource Bonus: Mercury",
-				"description" : "Increases kingdom's mercury production by 1 for every 4 levels per day."
+				"description" : "Increases kingdom's mercury production by 1 per day for every 4 levels."
 			}
 		},
 		"specialty#override" : {
@@ -5207,7 +5207,7 @@
 			"specialty" : {
 				"name" : "Sulfur",
 				"tooltip" : "Resource Bonus: Sulfur",
-				"description" : "Increases kingdom's sulfur production by 1 for every 4 levels per day."
+				"description" : "Increases kingdom's sulfur production by 1 per day for every 4 levels."
 			}
 		},
 		"specialty#override" : {

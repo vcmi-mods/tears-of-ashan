@@ -16,7 +16,7 @@
 		"speed" : 6,
 		"growth" : 4,
 		"aiValue" : 1150,
-		"fightValue" : 780,
+		"fightValue" : 980,
 		"cost" : {
 			"gold" : 650
 		},

@@ -9,8 +9,8 @@
 		"attack" : 21,
 		"defense" : 21,
 		"damage" : {
-			"min" : 25,
-			"max" : 50
+			"min" : 35,
+			"max" : 55
 		},
 		"hitPoints" : 200,
 		"speed" : 14,
@@ -63,7 +63,8 @@
 				"addInfo" : {
 					"situation" : "melee"
 				},
-				"val" : 10
+				"val" : 10,
+				"icon" : "zvs/Lib1.res/e_death.png"
 			},
 			"dragonSkeleton" : {
 				"type" : "SKELETON_TRANSFORMER_TARGET",

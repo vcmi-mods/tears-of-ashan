@@ -43,7 +43,8 @@
 					"limiters" : [
 						"allOf",
 						"IS_UNDEAD"
-					]
+					],
+					"icon" : "zvs/Lib1.res/ageattack"
 				}
 			}
 		},

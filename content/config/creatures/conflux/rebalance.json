@@ -343,7 +343,9 @@
 			"fireShield" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "fireShield",
-				"val" : 20
+				"val" : 20,
+				"description" : "{Natural Fire Shield}\nReflects 20% of incoming melee damage back to the attacker.",
+				"icon" : "bonuses/spellBonusIcons/fireFireShield1.png"
 			}
 		}
 	},
@@ -424,7 +426,7 @@
 		},
 		"hitPoints" : 50,
 		"aiValue" : 825,
-		"fightValue" : 600,
+		"fightValue" : 710,
 		"cost" : {
 			"gold" : 500
 		},
@@ -478,7 +480,7 @@
 		},
 		"hitPoints" : 60,
 		"aiValue" : 1150,
-		"fightValue" : 780,
+		"fightValue" : 980,
 		"cost" : {
 			"gold" : 650
 		},

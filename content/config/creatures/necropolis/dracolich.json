@@ -62,7 +62,8 @@
 				"addInfo" : {
 					"situation" : "melee"
 				},
-				"val" : 10
+				"val" : 10,
+				"icon" : "zvs/Lib1.res/e_death.png"
 			},
 			"dragonSkeleton" : {
 				"type" : "SKELETON_TRANSFORMER_TARGET",
