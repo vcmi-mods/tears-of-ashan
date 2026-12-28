@@ -44,7 +44,7 @@
 					"y" : 183,
 					"z" : 2,
 					"border" : "courtyard/town/border/TBCrtDwUp3",
-					"area" : "courtyard/town/area/TBCrtDwUp3",
+					"area" : "courtyard/town/area/TBCrtDwUp3"
 				},
 				"dwellingUp2Lvl5" : {
 					"animation" : "courtyard/buildings/TBCrtDwUp6",
@@ -54,8 +54,9 @@
 					"border" : "courtyard/town/border/TBCrtDwUp6",
 					"area" : "courtyard/town/area/TBCrtDwUp6"
 				},
-				"dwellingAltUpLvl5" : { //Disabled
-					"z" : -10,
+				"dwellingAltUpLvl5" : {
+					//Disabled
+					"z" : -10
 				}
 			},
 
@@ -209,7 +210,7 @@
 					"description" : "The Arsenal allows you to recruit Hackbutters and Musketeers.",
 					"cost#override" : {
 						"gold" : 2000,
-						"wood" : 5,						
+						"wood" : 5,
 						"ore" : 5
 					},
 					"requires#override" : [
@@ -263,7 +264,8 @@
 						]
 					]
 				},
-				"dwellingAltUpLvl5#override" : { //Disabled
+				"dwellingAltUpLvl5#override" : {
+					//Disabled
 					"id" : 55,
 					"mode" : "special"
 				},
@@ -330,7 +332,7 @@
 					"cost#override" : {
 						"gold" : 20000,
 						"ore" : 15,
-						"mercury" : 15,
+						"mercury" : 15
 					},
 					"requires" : [
 						"allOf",

@@ -42,7 +42,7 @@
 
 	"heroes" : [
 		"config/heroes/courtyard/heroChanges.json",
-		
+
 		"config/heroes/courtyard/gloria.json"
 	],
 
