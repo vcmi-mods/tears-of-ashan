@@ -38,7 +38,8 @@
 				"type" : "UNDEAD"
 			},
 			"dragon" : {
-				"type" : "DRAGON_NATURE"
+				"type" : "DRAGON_NATURE",
+				"icon" : "bonuses/creatureSkillsSOD/dragon.png"
 			},
 			"flying" : {
 				"type" : "FLYING",
@@ -63,7 +64,7 @@
 					"situation" : "melee"
 				},
 				"val" : 10,
-				"icon" : "zvs/Lib1.res/e_death.png"
+				"icon" : "bonuses/creatureSkillsSOD/deathStare.png"
 			},
 			"dragonSkeleton" : {
 				"type" : "SKELETON_TRANSFORMER_TARGET",
@@ -75,12 +76,13 @@
 			"deathCloud" : {
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "deathCloud",
-				"icon" : "zvs/Lib1.res/deathcloudattack.png"
+				"icon" : "bonuses/creatureSkillsSOD/deathCloud.png"
 			},
 			"magicResistance" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "any",
-				"val" : 20
+				"val" : 20,
+				"icon" : "bonuses/creatureSkillsSOD/magicResist.png"
 			},
 			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"

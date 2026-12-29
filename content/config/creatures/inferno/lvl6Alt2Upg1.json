@@ -38,7 +38,7 @@
 				"val" : 25,
 				"hidden" : true
 			},
-			"magicResistance" : {
+			"fireReduction" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "fire",
 				"val" : 50
@@ -50,7 +50,7 @@
 					"situation" : "melee"
 				},
 				"val" : 10,
-				"icon" : "zvs/Lib1.res/e_death.png"
+				"icon" : "bonuses/creatureSkillsSOD/deathStare.png"
 			},
 			"fearsome" : {
 				"type" : "FEARFUL",
@@ -65,12 +65,12 @@
 					}
 				],
 				"description" : "{Fearsome}\nHas a 10% chance to inflict enemies with Fear.",
-				"icon" : "zvs/Lib1.res/e_fear.png"
+				"icon" : "bonuses/creatureSkillsSOD/fear.png"
 			},
 			"fearsomeBonus" : {
 				"type" : "NONE",
 				"description" : "{Fearsome}\nHas a 10% chance to inflict enemies with Fear.",
-				"icon" : "zvs/Lib1.res/e_fear.png"
+				"icon" : "bonuses/creatureSkillsSOD/fear.png"
 			},
 			"fearless" : {
 				"type" : "FEARFUL",

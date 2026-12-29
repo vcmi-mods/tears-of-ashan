@@ -244,7 +244,8 @@
 		"fightValue" : 5600,
 		"abilities" : {
 			"poisonous" : {
-				"val" : 100
+				"val" : 100,
+				"icon" : "bonuses/creatureSkillsSOD/poison.png"
 			}
 		}
 	}

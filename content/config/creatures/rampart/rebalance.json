@@ -1,4 +1,18 @@
 {
+	"core:dwarf" : {
+		"abilities" : {
+			"magicResistance" : {
+				"icon" : "bonuses/creatureSkillsSOD/magicResist.png"
+			}
+		}
+	},
+	"core:battleDwarf" : {
+		"abilities" : {
+			"magicResistance" : {
+				"icon" : "bonuses/creatureSkillsSOD/magicResist.png"
+			}
+		}
+	},
 	"core:pegasus" : {
 		"damage" : {
 			"min" : 6,
@@ -19,6 +33,13 @@
 			"gold" : 350
 		}
 	},
+	"core:dendroidGuard" : {
+		"abilities" : {
+			"binds" : {
+				"icon" : "bonuses/creatureSkillsSOD/bind.png"
+			}
+		}
+	},
 	"core:dendroidSoldier" : {
 		"attack" : 12,
 		"defense" : 12,
@@ -27,11 +48,21 @@
 		"fightValue" : 820,
 		"cost" : {
 			"gold" : 550
+		},
+		"abilities" : {
+			"binds" : {
+				"icon" : "bonuses/creatureSkillsSOD/bind.png"
+			}
 		}
 	},
 	"core:unicorn" : {
 		"cost" : {
 			"gold" : 900
+		},
+		"abilities" : {
+			"blinds" : {
+				"icon" : "bonuses/creatureSkillsSOD/blind.png"
+			}
 		}
 	},
 	"core:warUnicorn" : {
@@ -49,7 +80,8 @@
 		},
 		"abilities" : {
 			"blinds" : {
-				"val" : 30
+				"val" : 30,
+				"icon" : "bonuses/creatureSkillsSOD/blind.png"
 			}
 		}
 	},
@@ -61,6 +93,9 @@
 				"propagator" : "ARMY",
 				"description" : "Green Dragons and Gold Dragons raise allied units' Luck by 1.",
 				"stacking" : "Dragons"
+			},
+			"dragon" : {
+				"icon" : "bonuses/creatureSkillsSOD/dragon.png"
 			}
 		}
 	},
@@ -75,6 +110,9 @@
 				"propagator" : "ARMY",
 				"description" : "Green Dragons and Gold Dragons raise allied units' Luck by 1.",
 				"stacking" : "Dragons"
+			},
+			"dragon" : {
+				"icon" : "bonuses/creatureSkillsSOD/dragon.png"
 			}
 		}
 	}

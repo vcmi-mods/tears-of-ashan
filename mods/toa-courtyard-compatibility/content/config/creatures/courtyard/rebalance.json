@@ -30,7 +30,7 @@
 					2
 				],
 				"description" : "{Stunning Blow}\nHas a 15% chance to stun the target for 2 turns after attacking.",
-				"icon" : "bonuses/stunningBlow"
+				"icon" : "bonuses/creatureSkillsTOA/stunningBlow"
 			}
 		}
 	},
@@ -67,7 +67,7 @@
 					2
 				],
 				"description" : "{Stunning Blow}\nHas a 25% chance to stun the target for 2 turns after attacking.",
-				"icon" : "bonuses/stunningBlow"
+				"icon" : "bonuses/creatureSkillsTOA/stunningBlow"
 			}
 		}
 	},
@@ -90,7 +90,8 @@
 		"abilities#override" : {
 			"regenerate" : {
 				"type" : "HP_REGENERATION",
-				"val" : 50
+				"val" : 50,
+				"icon" : "bonuses/creatureSkillsSOD/regenerate.png"
 			},
 			"increasedSpellDamage" : {
 				"type" : "SPELL_DAMAGE",
@@ -128,7 +129,8 @@
 		"abilities#override" : {
 			"regenerate" : {
 				"type" : "HP_REGENERATION",
-				"val" : 50
+				"val" : 50,
+				"icon" : "bonuses/creatureSkillsSOD/regenerate.png"
 			},
 			"increasedSpellDamage" : {
 				"type" : "SPELL_DAMAGE",
@@ -430,7 +432,7 @@
 					1,
 					0
 				],
-				"icon" : "zvs/Lib1.res/poison.png"
+				"icon" : "bonuses/creatureSkillsSOD/poison.png"
 			},
 			"summonGuardians" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
@@ -438,7 +440,9 @@
 				"val" : 200,
 				"addInfo" : {
 					"creature" : "tangleVine"
-				}
+				},
+				"description" : "{Vine Maiden}\nSummons Tangle Vines at the start of combat (200% Power).",
+				"icon" : "bonuses/creatureSkillsTOA/vineMaiden.png"
 			}
 		}
 	},
@@ -469,7 +473,7 @@
 					1,
 					0
 				],
-				"icon" : "zvs/Lib1.res/poison.png"
+				"icon" : "bonuses/creatureSkillsSOD/poison.png"
 			},
 			"summonGuardians" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
@@ -477,21 +481,25 @@
 				"val" : 400,
 				"addInfo" : {
 					"creature" : "strangleVine"
-				}
+				},
+				"description" : "{Vine Mother}\nSummons Strangle Vines at the start of combat (400% Power).",
+				"icon" : "bonuses/creatureSkillsTOA/vineMother.png"
 			},
-			"reviveVines" : {
+			"resurrects" : {
 				"type" : "SPELLCASTER",
-				"subtype" : "vinesRevive",
-				"val" : 0,
-				"description" : "{Vine Mother}\nCan revive fallen allied Tangle Vines and Strangle Vines thrice per battle."
+				"subtype" : "spell.resurrection",
+				"val" : 2,
+				"description" : "{Spellcaster}\nCan cast Advanced Resurrection (40% Power).",
+				"icon" : "bonuses/spellBonusIcons/earthResurrection2.png"
 			},
-			"casts" : {
+			"resurrectionPower" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "spell.resurrection",
+				"val" : 40
+			},
+			"spellpoints" : {
 				"type" : "CASTS",
-				"val" : 3
-			},
-			"spellPower" : {
-				"type" : "CREATURE_SPELL_POWER",
-				"val" : 100
+				"val" : 2
 			}
 		}
 	},
@@ -570,7 +578,7 @@
 					}
 				],
 				"description" : "{Fearsome}\nHas a 10% chance to inflict enemies with Fear.",
-				"icon" : "zvs/Lib1.res/e_fear.png"
+				"icon" : "bonuses/creatureSkillsSOD/fear.png"
 			},
 			"fearless" : {
 				"type" : "FEARFUL",
@@ -582,7 +590,7 @@
 			"fearsomeBonus" : {
 				"type" : "NONE",
 				"description" : "{Fearsome}\nHas a 10% chance to inflict enemies with Fear.",
-				"icon" : "zvs/Lib1.res/e_fear.png"
+				"icon" : "bonuses/creatureSkillsSOD/fear.png"
 			},
 			"fearlessBonus" : {
 				"type" : "ENEMY_DEFENCE_REDUCTION",
@@ -602,5 +610,5 @@
 				"val" : 2000
 			}
 		}
-	}
+	},
 }

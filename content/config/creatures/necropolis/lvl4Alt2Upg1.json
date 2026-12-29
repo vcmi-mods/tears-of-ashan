@@ -42,7 +42,8 @@
 			},
 			"deathStrike" : {
 				"type" : "DOUBLE_DAMAGE_CHANCE",
-				"val" : 20
+				"val" : 20,
+				"icon" : "bonuses/creatureSkillsSOD/deathBlow.png"
 			}
 		},
 		"graphics" : {

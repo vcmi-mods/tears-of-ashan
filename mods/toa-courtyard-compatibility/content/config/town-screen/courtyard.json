@@ -57,6 +57,24 @@
 				"dwellingAltUpLvl5" : {
 					//Disabled
 					"z" : -10
+				},
+				"horde2#override" : {
+					"animation" : "courtyard/buildings/TBCrtDwHr4",
+					"x" : 193,
+					"y" : 269,
+					"z" : 4,
+					"border" : "courtyard/town/border/TBCrtHr61",
+					"area" : "courtyard/town/area/TBCrtDwH41",
+					"hidden" : true
+				},
+				"horde2Upgr" : {
+					"animation" : "courtyard/buildings/TBCrtDwHr4",
+					"x" : 193,
+					"y" : 269,
+					"z" : 4,
+					"border" : "courtyard/town/border/TBCrtHr61",
+					"area" : "courtyard/town/area/TBCrtDwH41",
+					"hidden" : true
 				}
 			},
 
@@ -105,7 +123,8 @@
 						"horde1Upgr"
 					],
 					[
-						"horde2"
+						"horde2",
+						"horde2Upgr"
 					],
 					[
 						"special3"
@@ -273,8 +292,7 @@
 					"cost#override" : {
 						"gold" : 4500,
 						"wood" : 10,
-						"crystal" : 5,
-						"gems" : 5
+						"crystal" : 5
 					},
 					"requires#override" : [
 						"allOf",
@@ -290,7 +308,6 @@
 					"cost#override" : {
 						"gold" : 3500,
 						"wood" : 5,
-						"crystal" : 5,
 						"gems" : 5
 					},
 					"requires#override" : [
@@ -302,12 +319,24 @@
 				},
 				"horde2#override" : {
 					"name" : "Hanging Gardens",
-					"description" : "The Hanging Gardens increases Regal Mandrakes production by 1 per week.",
+					"description" : "The Hanging Gardens increase Mandrake production by 1 per week.",
 					"cost" : {
 						"gold" : 2000,
-						"crystal" : 5
+						"wood" : 5
 					},
-					"upgrades" : "dwellingUpLvl6"
+					"upgrades" : "dwellingLvl6"
+				},
+				"horde2Upgr" : {
+					"name" : "Hanging Gardens",
+					"description" : "The Hanging Gardens increase Regal Mandrake production by 1 per week.",
+					"cost" : {
+						"gold" : 2000,
+						"wood" : 5
+					},
+					"requires" : [
+						"horde2"
+					],
+					"upgrades" : "horde2"
 				},
 				"dwellingLvl7" : {
 					"name" : "Tulgey Caverns",

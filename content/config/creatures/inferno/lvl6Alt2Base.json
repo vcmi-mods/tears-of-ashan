@@ -39,10 +39,11 @@
 				"val" : 25,
 				"hidden" : true
 			},
-			"magicResistance" : {
+			"fireReduction" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "fire",
-				"val" : 50
+				"val" : 50,
+				"icon" : "bonuses/creatureSkillsSOD/magicResist.png"
 			},
 			"fireShield" : {
 				"type" : "BATTLE_EVENT_TRIGGER",

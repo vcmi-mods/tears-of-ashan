@@ -37,11 +37,13 @@
 			},
 			"regenerate" : {
 				"type" : "HP_REGENERATION",
-				"val" : 50
+				"val" : 50,
+				"icon" : "bonuses/creatureSkillsSOD/regenerate.png"
 			},
 			"drainsMana" : {
 				"type" : "MANA_DRAIN",
-				"val" : 2
+				"val" : 2,
+				"icon" : "bonuses/creatureSkillsSOD/manaDrain.png"
 			},
 			"deathRipple" : {
 				"type" : "SPELL_BEFORE_ATTACK",

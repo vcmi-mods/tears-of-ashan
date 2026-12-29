@@ -51,7 +51,7 @@
 				"subtype" : "DEMONIC",
 				"val" : 50,
 				"description" : "{Hates Demons}\nDeals 50% increased damage to Demonic units.",
-				"icon" : "bonuses/bonusDemonic.png"
+				"icon" : "bonuses/creatureSkillsTOA/bonusDemonic.png"
 			},
 			"immuneToMind" : {
 				"type" : "MIND_IMMUNITY"

@@ -7,7 +7,7 @@
 		"description" : "{Forbearance}\nUnder the effect of Forbearance.",
 
 		"graphics" : {
-			"icon" : "bonuses/forbearance.png"
+			"icon" : "bonuses/creatureSkillsTOA/forbearance.png"
 		}
 	}
 }

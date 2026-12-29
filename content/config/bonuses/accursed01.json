@@ -7,7 +7,7 @@
 		"description" : "{Accursed}\nEffects of debuffing spells on this creature are increased by 50% (Basic).",
 
 		"graphics" : {
-			"icon" : "bonuses/accursed01.png"
+			"icon" : "bonuses/secondarySkills/accursed01.png"
 		}
 	}
 }

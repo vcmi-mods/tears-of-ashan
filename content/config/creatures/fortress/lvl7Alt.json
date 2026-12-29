@@ -44,7 +44,8 @@
 			},
 			"regenerates" : {
 				"type" : "HP_REGENERATION",
-				"val" : 55
+				"val" : 55,
+				"icon" : "bonuses/creatureSkillsSOD/regenerate.png"
 			},
 			"dragonSkeleton" : {
 				"type" : "SKELETON_TRANSFORMER_TARGET",

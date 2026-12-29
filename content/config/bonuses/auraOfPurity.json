@@ -7,7 +7,7 @@
 		"description" : "{Aura of Purity}\nImmune to debuffing spells.",
 
 		"graphics" : {
-			"icon" : "bonuses/auraOfPurity.png"
+			"icon" : "bonuses/creatureSkillsTOA/auraOfPurity.png"
 		}
 	}
 }

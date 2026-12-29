@@ -7,7 +7,7 @@
 		"description" : "{Marked for Death}\nReceives additional damage as an enemy of Sylanna.",
 
 		"graphics" : {
-			"icon" : "bonuses/markedForDeath.png"
+			"icon" : "bonuses/heroSkills/markedForDeath.png"
 		}
 	}
 }

@@ -61,6 +61,10 @@
 			"gold" : 360
 		}
 	},
+	"core:minotaur" : {
+		"aiValue" : 865,
+		"fightValue" : 815,
+	},
 	"core:minotaurKing" : {
 		"attack" : 17,
 		"defense" : 13,
@@ -88,7 +92,7 @@
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.paralyze",
 				"val" : 15,
-				"icon" : "zvs/Lib1.res/paralysisattack.png"
+				"icon" : "bonuses/creatureSkillsSOD/paralyse.png"
 			}
 		}
 	},
@@ -109,16 +113,19 @@
 			"canFly" : {
 				"type" : "FLYING"
 			},
-			"paralize" : {
+			"paralyze" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.paralyze",
 				"val" : 30,
-				"icon" : "zvs/Lib1.res/paralysisattack.png"
+				"icon" : "bonuses/creatureSkillsSOD/paralyse.png"
 			}
 		}
 	},
 	"core:redDragon" : {
 		"abilities" : {
+			"dragon" : {
+				"icon" : "bonuses/creatureSkillsSOD/dragon.png"
+			},
 			"hateGiants" : {
 				"type" : "HATE",
 				"subtype" : "giant",
@@ -142,6 +149,9 @@
 	},
 	"core:blackDragon" : {
 		"abilities" : {
+			"dragon" : {
+				"icon" : "bonuses/creatureSkillsSOD/dragon.png"
+			},
 			"hateGiants" : {
 				"type" : "HATE",
 				"subtype" : "giant",

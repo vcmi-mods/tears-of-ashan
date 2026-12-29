@@ -7,7 +7,7 @@
 		"description" : "{Accursed}\nEffects of debuffing spells on this creature are increased by 100% (Expert).",
 
 		"graphics" : {
-			"icon" : "bonuses/accursed03.png"
+			"icon" : "bonuses/secondarySkills/accursed03.png"
 		}
 	}
 }

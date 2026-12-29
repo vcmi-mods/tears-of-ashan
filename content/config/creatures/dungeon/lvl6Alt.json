@@ -37,7 +37,7 @@
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.paralyze",
 				"val" : 15,
-				"icon" : "zvs/Lib1.res/paralysisattack.png"
+				"icon" : "bonuses/creatureSkillsSOD/paralyse.png"
 			},
 			"threeHeads" : {
 				"type" : "THREE_HEADED_ATTACK"

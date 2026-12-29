@@ -37,7 +37,7 @@
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "blind",
 				"val" : 25,
-				"icon" : "zvs/Lib1.res/blindattack.png"
+				"icon" : "bonuses/creatureSkillsSOD/blind.png"
 			}
 		},
 		"graphics" : {

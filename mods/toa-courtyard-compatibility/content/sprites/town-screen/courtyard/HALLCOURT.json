@@ -94,6 +94,10 @@
 			"file" : "lv6hr"
 		},
 		{
+			"frame" : 25,
+			"file" : "lv6hr"
+		},
+		{
 			"frame" : 26,
 			"file" : "grail"
 		},

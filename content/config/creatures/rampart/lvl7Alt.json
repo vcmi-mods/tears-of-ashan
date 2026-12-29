@@ -43,7 +43,8 @@
 				"stacking" : "Dragons"
 			},
 			"dragon" : {
-				"type" : "DRAGON_NATURE"
+				"type" : "DRAGON_NATURE",
+				"icon" : "bonuses/creatureSkillsSOD/dragon.png"
 			},
 			"dragonSkeleton" : {
 				"type" : "SKELETON_TRANSFORMER_TARGET",
