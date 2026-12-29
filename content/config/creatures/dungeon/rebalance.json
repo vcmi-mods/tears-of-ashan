@@ -63,7 +63,7 @@
 	},
 	"core:minotaur" : {
 		"aiValue" : 865,
-		"fightValue" : 815,
+		"fightValue" : 815
 	},
 	"core:minotaurKing" : {
 		"attack" : 17,

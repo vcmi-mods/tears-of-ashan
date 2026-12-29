@@ -39,7 +39,7 @@
 					2
 				],
 				"description" : "{Cast After Attack}\nHas a 30% chance to cast Poison after attacking.",
-				"icon" : "bonuses/creatureSkillsSOD/poison.png"				
+				"icon" : "bonuses/creatureSkillsSOD/poison.png"
 			},
 			"cursing" : {
 				"type" : "SPELL_AFTER_ATTACK",
