@@ -2,14 +2,22 @@
 	"name" : "Tears of Ashan",
 	"author" : "Aphra; see website for full list of credits!",
 	"contact" : "https://sites.google.com/view/tearsofashan/home",
-	"version" : "1.8.02",
+	"version" : "1.8.03",
 	"modType" : "Expansion",
 	"compatibility" : {
 		"min" : "1.7.3"
 	},
 
 	"changelog" : {
+		"Public Beta 1.8.03" : [
+			"Regal Mandrakes now cast 2x Advanced Resurrection (40% Power) instead of reviving Vines",
+			"Fixed Arbours dwelling & horde building displaying incorrectly",
+			"Fixed incorrect Courtyard building costs",
+			"Updated various bonus icons"
+		],
 		"Public Beta 1.8.02" : [
+			"Courtyard Compatibility submod now rebalances the Courtyard entirely",
+			"Bone Dragon line Damage 25–50 → 35–55",
 			"Unicorn Cost 850 → 900",
 			"Pristine Unicorn Magic Resist Aura 50% → 40%; Blinding Attack 20% → 25%",
 			"War Unicorn & Pristine Unicorn Cost 1050 → 1200",
@@ -18,6 +26,7 @@
 			"Faerie Dragons cast Advanced → Expert level spells; gains a 5% chance to cast Sun Burst",
 			"Dragon Cliffs require Mage Guild Level 2 → 1",
 			"Upg. Dragon Cliffs require Mage Guild Level 3 → 2; fixed cost",
+			"Updated various bonus icons",
 			"Updated various AI & Fight Values"
 		],
 		"Public Beta 1.8.01" : [

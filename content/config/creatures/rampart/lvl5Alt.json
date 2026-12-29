@@ -34,7 +34,7 @@
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "bind",
 				"val" : 100,
-				"icon" : "zvs/Lib1.res/sticky.png"
+				"icon" : "bonuses/creatureSkillsSOD/bind.png"
 			},
 			"resurrects" : {
 				"type" : "SPELLCASTER",

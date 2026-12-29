@@ -7,7 +7,7 @@
 		"description" : "{Avenger}\nCreature suffers 10% more damage from the mark of the Avenger.",
 
 		"graphics" : {
-			"icon" : "bonuses/avenger01.png"
+			"icon" : "bonuses/secondarySkills/avenger01.png"
 		}
 	}
 }

@@ -44,7 +44,7 @@
 						"allOf",
 						"IS_UNDEAD"
 					],
-					"icon" : "zvs/Lib1.res/ageattack"
+					"icon" : "bonuses/creatureSkillsSOD/age.png"
 				}
 			}
 		},

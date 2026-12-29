@@ -42,7 +42,7 @@
 				"subtype" : "holyWord",
 				"val" : 3,
 				"description" : "{Spellcaster}\nCan cast Expert Holy Word (25% Power).",
-				"icon" : "bonuses/holyWord.png"
+				"icon" : "bonuses/spellBonusIcons/lightHolyWord3.png"
 			},
 			"holyWordPower" : {
 				"type" : "CREATURE_SPELL_POWER",
@@ -93,7 +93,8 @@
 				"description" : "{Raises Morale}\nAngels, Archangels, and Seraphim raise allied units' Morale by 1."
 			},
 			"resurrects" : {
-				"description" : "{Spellcaster}\nCan cast Resurrection (100 Health per Archangel)"
+				"description" : "{Spellcaster}\nCan cast Resurrection (100 Health per Archangel)",
+				"icon" : "bonuses/spellBonusIcons/earthResurrection3.png"
 			}
 		}
 	}

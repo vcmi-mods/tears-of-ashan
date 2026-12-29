@@ -16,7 +16,7 @@
 				"subtype" : "spell.disease",
 				"val" : 40,
 				"description" : "{Cast After Attack}\nHas a 40% chance to cast Disease after attacking (3 Power).",
-				"icon" : "zvs/Lib1.res/diseaseattack.png"
+				"icon" : "bonuses/creatureSkillsSOD/disease.png"
 			}
 		}
 	},
@@ -25,7 +25,8 @@
 		"abilities" : {
 			"drainsMana" : {
 				"type" : "MANA_DRAIN",
-				"val" : 2
+				"val" : 2,
+				"icon" : "bonuses/creatureSkillsSOD/manaDrain.png"
 			}
 		}
 	},
@@ -41,7 +42,11 @@
 			"drainsLife" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "lifeDrain",
-				"val" : 50
+				"val" : 50,
+				"icon" : "bonuses/creatureSkillsSOD/lifeDrain.png"
+			},
+			"drainsMana" : {
+				"icon" : "bonuses/creatureSkillsSOD/manaDrain.png"
 			}
 		}
 	},
@@ -62,13 +67,26 @@
 			"drainsLife" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "lifeDrain",
-				"val" : 50
+				"val" : 50,
+				"icon" : "bonuses/creatureSkillsSOD/lifeDrain.png"
 			}
 		}
 	},
 	"core:vampireLord" : {
 		"attack" : 12,
-		"defense" : 8
+		"defense" : 8,
+		"abilities" : {
+			"drainsLife" : {
+				"icon" : "bonuses/creatureSkillsSOD/lifeDrain.png"
+			}
+		}
+	},
+	"core:lich" : {
+		"abilities" : {
+			"deathCloud" : {
+				"icon" : "bonuses/creatureSkillsSOD/deathCloud.png"
+			}
+		}
 	},
 	"core:powerLich" : {
 		"damage" : {
@@ -79,7 +97,12 @@
 			"gold" : 650
 		},
 		"aiValue" : 1100,
-		"fightValue" : 900
+		"fightValue" : 900,
+		"abilities" : {
+			"deathCloud" : {
+				"icon" : "bonuses/creatureSkillsSOD/deathCloud.png"
+			}
+		}
 	},
 	"core:dreadKnight" : {
 		"aiValue" : 2750,
@@ -89,7 +112,8 @@
 		},
 		"abilities" : {
 			"deathStrike" : {
-				"val" : 25
+				"val" : 25,
+				"icon" : "bonuses/creatureSkillsSOD/deathBlow.png"
 			}
 		}
 	},
@@ -108,6 +132,9 @@
 		"abilities" : {
 			"decreaseMorale" : {
 				"description" : "{Lowers Morale}\nBone Dragons, Ghost Dragons, and Spectral Dragons lower enemy units' Morale by -1."
+			},
+			"dragon" : {
+				"icon" : "bonuses/creatureSkillsSOD/dragon.png"
 			}
 		}
 	},
@@ -138,6 +165,12 @@
 			},
 			"decreaseMorale" : {
 				"description" : "{Lowers Morale}\nBone Dragons, Ghost Dragons, and Spectral Dragons lower enemy units' Morale by -1."
+			},
+			"dragon" : {
+				"icon" : "bonuses/creatureSkillsSOD/dragon.png"
+			},
+			"age" : {
+				"icon" : "bonuses/creatureSkillsSOD/age.png"
 			}
 		}
 	}

@@ -7,7 +7,7 @@
 		"description" : "{Battlecry}\nUnder the effect of Battlecry.",
 
 		"graphics" : {
-			"icon" : "bonuses/bonusDemonic.png"
+			"icon" : "bonuses/creatureSkillsTOA/bonusDemonic.png"
 		}
 	}
 }

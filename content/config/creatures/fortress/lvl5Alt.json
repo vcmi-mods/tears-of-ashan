@@ -37,7 +37,7 @@
 				"subtype" : "spell.acidBreath",
 				"val" : 100,
 				"description" : "{Erode Defense}\nTemporarily reduces the target's Defense by 3 after attacking.",
-				"icon" : "zvs/Lib1.res/acidattack.png"
+				"icon" : "bonuses/creatureSkillsSOD/acidDefense.png"
 			},
 			"acidBreathDamage" : {
 				"type" : "SPELL_AFTER_ATTACK",

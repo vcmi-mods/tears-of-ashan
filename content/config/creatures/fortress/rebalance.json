@@ -35,7 +35,7 @@
 					1,
 					0
 				],
-				"icon" : "zvs/Lib1.res/poison.png"
+				"icon" : "bonuses/creatureSkillsSOD/poison.png"
 			}
 		}
 	},
@@ -68,7 +68,12 @@
 	"core:mightyGorgon" : {
 		"attack" : 12,
 		"aiValue" : 1040,
-		"fightValue" : 1040
+		"fightValue" : 1040,
+		"abilities" : {
+			"deathStare" : {
+				"icon" : "bonuses/creatureSkillsSOD/deathStare.png"
+			}
+		}
 	},
 	"core:wyvern" : {
 		"aiValue" : 1425,
@@ -79,7 +84,8 @@
 		"abilities" : {
 			"regenerates" : {
 				"type" : "HP_REGENERATION",
-				"val" : 35
+				"val" : 35,
+				"icon" : "bonuses/creatureSkillsSOD/regenerate.png"
 			}
 		}
 	},
@@ -98,10 +104,12 @@
 		"abilities" : {
 			"regenerates" : {
 				"type" : "HP_REGENERATION",
-				"val" : 50
+				"val" : 50,
+				"icon" : "bonuses/creatureSkillsSOD/regenerate.png"
 			},
 			"poison" : {
-				"val" : 50
+				"val" : 50,
+				"icon" : "bonuses/creatureSkillsSOD/poison.png"
 			}
 		}
 	},
@@ -134,7 +142,8 @@
 			},
 			"regenerates" : {
 				"type" : "HP_REGENERATION",
-				"val" : 45
+				"val" : 45,
+				"icon" : "bonuses/creatureSkillsSOD/regenerate.png"
 			}
 		}
 	},
@@ -155,7 +164,8 @@
 			},
 			"regenerates" : {
 				"type" : "HP_REGENERATION",
-				"val" : 75
+				"val" : 75,
+				"icon" : "bonuses/creatureSkillsSOD/regenerate.png"
 			},
 			"additionalRetal" : {
 				"type" : "ADDITIONAL_RETALIATION",

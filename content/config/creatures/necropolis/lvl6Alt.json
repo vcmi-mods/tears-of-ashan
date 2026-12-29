@@ -36,7 +36,7 @@
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.curse",
 				"val" : 50,
-				"icon" : "zvs/Lib1.res/curseattack"
+				"icon" : "bonuses/creatureSkillsSOD/curse.png"
 			},
 			"ignoreDefense" : {
 				"type" : "ENEMY_DEFENCE_REDUCTION",

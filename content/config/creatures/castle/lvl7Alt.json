@@ -97,7 +97,7 @@
 					}
 				],
 				"description" : "{Aura of Purity}\nSeraphim and adjacent friendly units are immune to debuffing spells.",
-				"icon" : "bonuses/auraOfPurity.png"
+				"icon" : "bonuses/creatureSkillsTOA/auraOfPurity.png"
 			}
 		},
 		"graphics" : {

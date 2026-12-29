@@ -64,7 +64,8 @@
 							"manaBonus01" : {
 								"type" : "MANA_DRAIN",
 								"val" : 4,
-								"duration" : "N_TURNS"
+								"duration" : "N_TURNS",
+								"icon" : "bonuses/creatureSkillsSOD/manaDrain.png"
 							}
 						}
 					}

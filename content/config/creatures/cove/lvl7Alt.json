@@ -38,8 +38,8 @@
 					0,
 					2
 				],
-				"icon" : "zvs/Lib1.res/poison",
-				"description" : "{Cast After Attack}\nHas a 30% chance to cast Poison after attacking."
+				"description" : "{Cast After Attack}\nHas a 30% chance to cast Poison after attacking.",
+				"icon" : "bonuses/creatureSkillsSOD/poison.png"
 			},
 			"cursing" : {
 				"type" : "SPELL_AFTER_ATTACK",
@@ -49,8 +49,8 @@
 					0,
 					2
 				],
-				"icon" : "bonuses/spellBonusIcons/fireCurse2",
-				"description" : "{Cast After Attack}\nHas a 30% chance to cast Advanced Curse after attacking."
+				"description" : "{Cast After Attack}\nHas a 30% chance to cast Advanced Curse after attacking.",
+				"icon" : "bonuses/spellBonusIcons/fireCurse2"
 			},
 			"fearsome" : {
 				"type" : "FEARFUL",
@@ -65,7 +65,7 @@
 					}
 				],
 				"description" : "{Fearsome}\nHas a 10% chance to inflict enemies with Fear.",
-				"icon" : "zvs/Lib1.res/e_fear.png"
+				"icon" : "bonuses/creatureSkillsSOD/fear.png"
 			},
 			"fearless" : {
 				"type" : "FEARFUL",
@@ -77,7 +77,7 @@
 			"fearsomeBonus" : {
 				"type" : "NONE",
 				"description" : "{Fearsome}\nHas a 10% chance to inflict enemies with Fear.",
-				"icon" : "zvs/Lib1.res/e_fear.png"
+				"icon" : "bonuses/creatureSkillsSOD/fear.png"
 			},
 			"fearlessBonus" : {
 				"type" : "ENEMY_DEFENCE_REDUCTION",

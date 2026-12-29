@@ -53,6 +53,9 @@
 			},
 			"strikeReturn" : {
 				"type" : "RETURN_AFTER_STRIKE"
+			},
+			"manaChannel" : {
+				"icon" : "bonuses/creatureSkillsSOD/magicChannel.png"
 			}
 		}
 	},

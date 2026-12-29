@@ -35,7 +35,8 @@
 			},
 			"regenerates" : {
 				"type" : "HP_REGENERATION",
-				"val" : 40
+				"val" : 40,
+				"icon" : "bonuses/creatureSkillsSOD/regenerate.png"
 			},
 			"lightningOnAttack" : {
 				"type" : "SPELL_AFTER_ATTACK",

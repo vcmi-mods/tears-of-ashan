@@ -8,10 +8,10 @@
 
 		"graphics" : {
 			"valueIcons" : {
-				"0" : "bonuses/weHunt",
-				"1" : "bonuses/weHunt",
-				"2" : "bonuses/weHunt",
-				"3" : "bonuses/weHunt"
+				"0" : "bonuses/heroSkills/weHunt",
+				"1" : "bonuses/heroSkills/weHunt",
+				"2" : "bonuses/heroSkills/weHunt",
+				"3" : "bonuses/heroSkills/weHunt"
 			}
 		},
 
