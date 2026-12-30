@@ -581,7 +581,6 @@
 	"creatures.tears-of-ashan.swashbucklerAU.bonus.generateGold": "{Дань}\nКаждый Мореход в армии платит по 15 Монет герою",
 	"creatures.tears-of-ashan.swashbucklerAU.name.plural": "Мореходы",
 	"creatures.tears-of-ashan.swashbucklerAU.name.singular": "Мореход",
-	"creatures.tears-of-ashan.tidecallerAU.bonus.castHornSpell": "{Заклинатель}\nМожет использовать Призыв Фангармов (50% Силы Заклинаний)",
 	"creatures.tears-of-ashan.tidecallerAU.bonus.castsDisruptingRay": "{Заклинание после атаки}\nИмеет 100% шанс нанести Разрушающий Луч после атаки",
 	"creatures.tears-of-ashan.tidecallerAU.bonus.castsWeakness": "{Заклинание после атаки}\nИмеет 100% шанс нанести Слабость после атаки",
 	"creatures.tears-of-ashan.tidecallerAU.name.plural": "Жрицы Окена",

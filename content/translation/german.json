@@ -705,7 +705,6 @@
 	"hero.hota.cove.03illor.specialty.description": "Erhöht die Geschwindigkeit verbündeter Sturmvögel, Assiden und Halcyons um 1, sowie deren Angriff und Verteidigung um 20% für je 4 Stufen (aufgerundet).",
 	"building.hota.cove.cove.dwellingUpLvl5.description": "Der Aufg. Turm der Meere dient zur Rekrutierung von Zauberinnen und Gezeitenrufern.",
 	"building.tears-of-ashan.cove.dwellingUp2Lvl5.description": "Der Aufg. Turm der Meere dient zur Rekrutierung von Zauberinnen und Gezeitenrufern.",
-	"creatures.tears-of-ashan.tidecallerAU.bonus.castHornSpell": "{Zauberer}\nKann 'Fangarme herbeirufen' zaubern (50% Zauberkraft)",
 	"creatures.tears-of-ashan.tidecallerAU.bonus.castsDisruptingRay": "{Nach Angriff zaubern}\n100% Chance, nach Angriff 'Zertrümmern einfach' zu zaubern",
 	"creatures.tears-of-ashan.tidecallerAU.bonus.castsWeakness": "{Nach Angriff zaubern}\n100% Chance, nach Angriff 'Schwäche einfach' zu zaubern",
 	"creatures.tears-of-ashan.tidecallerAU.name.plural": "Gezeitenrufer",
