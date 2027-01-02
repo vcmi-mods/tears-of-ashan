@@ -5,19 +5,15 @@
 	"description" : "The Fortress faction from Heroes V, ported over to replace the Bulwark and renamed as the Crownwork!<p>This mod's state is <b>WORK IN PROGRESS</b> as it lacks assets for alternate upgrades and several map sprites.</p>",
 	"version" : "1.0.0",
 	"modType" : "Town",
-
 	"keepDisabled" : true,
-
 	"changelog" : {
 		"1.0.0" : [
 			"Initial release"
 		]
 	},
-
 	"conflicts" : [
 		"highlands-town"
 	],
-
 	"depends" : [
 		"hota.bulwark",
 		"hota.cove",
@@ -31,12 +27,10 @@
 		"new-old-spells-plus",
 		"vcmi-extras.bonusicons.bonus icons"
 	],
-
 	"skills" : [
 		"config/skills/runeloreChances.json",
 		"config/skills/runeloreIngaSpec.json"
 	],
-
 	"spells" : [
 		"config/spells/bearRoar.json",
 		"config/spells/berserkerRage.json",
@@ -45,20 +39,16 @@
 		"config/spells/liquidFlameBreathTrigger.json",
 		"config/spells/markOfFire.json"
 	],
-
 	"factions" : [
 		"config/town-screen/dwarvenBulwark.json"
 	],
-
 	"heroClasses" : [
 		"config/classes/jarl.json",
 		"config/classes/runemage.json",
 		"config/classes/runemageIngaSpec.json"
 	],
-
 	"heroes" : [
 		"config/heroes/bulwarkHeroChanges.json",
-
 		"config/heroes/bulwark/aslaug.json",
 		"config/heroes/bulwark/bart.json",
 		"config/heroes/bulwark/brigid.json",
@@ -79,7 +69,6 @@
 		"config/heroes/bulwark/tolghar.json",
 		"config/heroes/bulwark/vilma.json"
 	],
-
 	"creatures" : [
 		"config/creatures/dwarvenBulwark/banDefault",
 		"config/creatures/dwarvenBulwark/lvl1",
@@ -104,17 +93,13 @@
 		"config/creatures/dwarvenBulwark/lvl7Upg1",
 		"config/creatures/dwarvenBulwark/lvl7Upg2"
 	],
-
 	"objects" : [
 		"config/dwellings.json",
-
 		"config/banks/azureDragonBank.json"
 	],
-
 	"scripts" : [
 		"config/crownworkScriptBindings.json"
 	],
-
 	"settings" : {
 		"combat" : {
 			"layouts" : {
@@ -151,12 +136,16 @@
 			}
 		}
 	},
-
 	"czech" : {
 		"name" : "Trpasličí bašta",
 		"description" : "Trpasličí frakce z Heroes V nahrazuje původní Baštu z Horn of the Abyss a nově nese název Trpasličí bašta!<p>Tato modifikace je stále <b>VE VÝVOJI</b>. Dosud chybí grafické podklady pro alternativní vylepšení a několik mapových animací.</p>",
 		"translations" : [
 			"translation/czech.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
 		]
 	}
 }
