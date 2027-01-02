@@ -5,9 +5,7 @@
 	"description" : "The Forge faction as shown by New World Computing at E3 in 1999, with a few extras! Thank you for playing Tears of Ashan!<p>This mod used to be linked on the Tears of Ashan Discord server after it reached 50 members, as a gift to its wonderful fans and supporters.</p>",
 	"version" : "1.2.0",
 	"modType" : "Town",
-
 	"keepDisabled" : true,
-
 	"changelog" : {
 		"1.2.0" : [
 			"Changed Ancient class to Guardian class",
@@ -32,13 +30,11 @@
 			"Initial release"
 		]
 	},
-
 	"conflicts" : [
 		"farriery-town",
 		"forge",
 		"forge2k"
 	],
-
 	"depends" : [
 		"asphalt-terrain",
 		"hota.bulwark",
@@ -53,36 +49,29 @@
 		"new-old-spells-plus",
 		"vcmi-extras.bonusicons.bonus icons"
 	],
-
 	"softDepends" : [
 		"hota.cove",
 		"hota.factory"
 	],
-
 	"skills" : [
 		"config/skills/ballistics.json"
 	],
-
 	"bonuses" : [
 		"config/bonuses/incendiaryShellBonus.json",
 		"config/bonuses/munitionsCartBonus.json"
 	],
-
 	"spells" : [
 		"config/spells/incendiaryShell.json",
 		"config/spells/reconstruction.json"
 	],
-
 	"factions" : [
 		"config/town-screen/forge.json"
 	],
-
 	"heroClasses" : [
 		"config/classes/cyborg.json",
 		"config/classes/technician.json",
 		"config/classes/guardian.json"
 	],
-
 	"heroes" : [
 		"config/heroes/forge/carvas.json",
 		"config/heroes/forge/cistrict.json",
@@ -92,7 +81,6 @@
 		"config/heroes/forge/tybold.json",
 		"config/heroes/forge/vaathon.json",
 		"config/heroes/forge/xenia.json",
-
 		"config/heroes/forge/charity.json",
 		"config/heroes/forge/codgur.json",
 		"config/heroes/forge/gurvich.json",
@@ -101,12 +89,10 @@
 		"config/heroes/forge/leanne.json",
 		"config/heroes/forge/rialdo.json",
 		"config/heroes/forge/sheikleen.json",
-
 		"config/heroes/forge/corak.json",
 		"config/heroes/forge/escaton.json",
 		"config/heroes/forge/sheltem.json"
 	],
-
 	"creatures" : [
 		"config/creatures/forge/lvl1",
 		"config/creatures/forge/lvl1Up",
@@ -125,16 +111,13 @@
 		"config/creatures/forge/dragonMech",
 		"config/creatures/forge/munitionsCart"
 	],
-
 	"artifacts" : [
 		"config/artifacts/munitionsCart"
 	],
-
 	"objects" : [
 		"config/dwellings.json",
 		"config/banks/dragonMechBank.json"
 	],
-
 	"settings" : {
 		"combat" : {
 			"layouts" : {
@@ -171,12 +154,16 @@
 			}
 		}
 	},
-
 	"czech" : {
 		"name" : "Kovárna",
 		"description" : "Kovárna, jak ji společnost New World Computing představila na E3 v roce 1999 — a ještě něco navíc! Děkujeme, že hraješ Tears of Ashan!<p>Tato modifikace byla původně zveřejněna na discordovém serveru Tears of Ashan poté, co počet jeho členů dosáhl padesáti, jako poděkování všem fanouškům a podporovatelům.</p>",
 		"translations" : [
 			"translation/czech.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
 		]
 	}
 }
