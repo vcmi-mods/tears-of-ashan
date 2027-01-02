@@ -1352,5 +1352,15 @@
 	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.mageGuild4.description": "Добавляет каждому посетившему город герою заклинания 4 уровня.",
 	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.mageGuild4.name": "Гильдия Магов 4 уровня",
 	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.mageGuild5.description": "Добавляет каждому посетившему город герою заклинания 5 уровня.",
-	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.mageGuild5.name": "Гильдия Магов 5 уровня"
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.mageGuild5.name": "Гильдия Магов 5 уровня",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.marketplace.description": "Позволяет покупать, продавать и менять ресурсы, курс обмена зависит от количества Ваших городов, которые имеют рынок. Также позволяет передавать ресурсы другим игрокам.",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.marketplace.name": "Рынок",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.resourceSilo.description": "Приносит +1 кристалл в день.",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.resourceSilo.name": "Хранилище Ресурсов",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.tavern.description": "Позволяет нанимать героев, узнавать слухи и посетить Гильдию воров для того, чтобы узнать основную информацию о противнике.",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.tavern.name": "Таверна",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.townHall.description": "Префектура приносит вам 1000 золота в день.",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.townHall.name": "Префектура",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.villageHall.description": "Сельская Управа приносит вам 500 золота в день.",
+	"building.tears-of-ashan.toa-cathedral-town.cathedralTOA.villageHall.name": "Сельская Управа"
 }
